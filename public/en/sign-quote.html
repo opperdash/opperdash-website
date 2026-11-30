@@ -58,7 +58,7 @@
 <section class="sectie sectie--zwart">
   <div class="container midden">
     <h1>Sign your quote.</h1>
-    <p>Check your quote, tick that you agree and add your name. I will then email you the signed quote and the event plan.</p>
+    <p>Check your quote, tick that you agree and add your name. After signing, you will receive an email confirming that your quote was signed successfully.</p>
   </div>
 </section>
 <section class="sectie">
@@ -92,7 +92,7 @@
       <p class="verborgen"><label>Do not fill in: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div><label for="naam">First and last name <span class="verplicht" aria-hidden="true">*</span></label><input id="naam" name="naam" type="text" required autocomplete="name"></div>
       <div><label for="functie">Job title <span class="verplicht" aria-hidden="true">*</span></label><input id="functie" name="functie" type="text" required autocomplete="organization-title"></div>
-      <div class="vol"><label for="email">Your email <span class="verplicht" aria-hidden="true">*</span></label><input id="email" name="email" type="email" required autocomplete="email"><p class="teken__hint">I will send the signed quote to this address.</p></div>
+      <div class="vol"><label for="email">Your email <span class="verplicht" aria-hidden="true">*</span></label><input id="email" name="email" type="email" required autocomplete="email"><p class="teken__hint">I will send the confirmation to this address.</p></div>
       <div class="vol">
         <span class="label" id="hand-label">Sign here <span class="teken__optioneel">(optional)</span></span>
         <div class="teken__vlak"><canvas id="teken-canvas" role="img" aria-label="Signature box"></canvas><button type="button" class="teken__wis" id="teken-wis">Clear</button></div>
@@ -108,10 +108,10 @@
     <div class="teken__klaar midden" id="teken-klaar" hidden>
       <h2 tabindex="-1">Signed, thank you!</h2>
       <p id="teken-klaar-tekst"></p>
-      <p>I will send you the deposit invoice shortly.</p>
+      <p>That email also includes the deposit invoice.</p>
       <a class="knop knop--vol" href="/en/">Go to the home page</a>
     </div>
-    <script type="application/json" id="teken-tekst">{"knop": "Sign the quote", "bezig": "One moment…", "klaar_p": "I received your approval on {tijd}. I will send the signed quote and the event plan to {email}.", "locale": "en-GB", "ev_kop": "The event", "personen_tekst": "approx. {n} guests"}</script>
+    <script type="application/json" id="teken-tekst">{"knop": "Sign the quote", "bezig": "One moment…", "klaar_p": "I received your approval on {tijd}. You will receive a confirmation by email at {email}.", "locale": "en-GB", "ev_kop": "The event", "personen_tekst": "approx. {n} guests"}</script>
   </div>
 </section>
 <script src="/assets/js/offerte-tekenen.js?v=dc166eed" defer></script>

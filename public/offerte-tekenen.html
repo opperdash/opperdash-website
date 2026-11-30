@@ -58,7 +58,7 @@
 <section class="sectie sectie--zwart">
   <div class="container midden">
     <h1>Offerte tekenen.</h1>
-    <p>Kijk je offerte na, vink aan dat je akkoord gaat en zet je naam eronder. Daarna stuur ik je de getekende offerte en het draaiboek per mail.</p>
+    <p>Kijk je offerte na, vink aan dat je akkoord gaat en zet je naam eronder. Na het tekenen krijg je een mail die bevestigt dat je offerte succesvol getekend is.</p>
   </div>
 </section>
 <section class="sectie">
@@ -92,7 +92,7 @@
       <p class="verborgen"><label>Niet invullen: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div><label for="naam">Voornaam en naam <span class="verplicht" aria-hidden="true">*</span></label><input id="naam" name="naam" type="text" required autocomplete="name"></div>
       <div><label for="functie">Functie <span class="verplicht" aria-hidden="true">*</span></label><input id="functie" name="functie" type="text" required autocomplete="organization-title"></div>
-      <div class="vol"><label for="email">Je e-mail <span class="verplicht" aria-hidden="true">*</span></label><input id="email" name="email" type="email" required autocomplete="email"><p class="teken__hint">Hier stuur ik de getekende offerte naartoe.</p></div>
+      <div class="vol"><label for="email">Je e-mail <span class="verplicht" aria-hidden="true">*</span></label><input id="email" name="email" type="email" required autocomplete="email"><p class="teken__hint">Hier stuur ik de bevestiging naartoe.</p></div>
       <div class="vol">
         <span class="label" id="hand-label">Teken hier <span class="teken__optioneel">(niet verplicht)</span></span>
         <div class="teken__vlak"><canvas id="teken-canvas" role="img" aria-label="Handtekeningvak"></canvas><button type="button" class="teken__wis" id="teken-wis">Wissen</button></div>
@@ -108,10 +108,10 @@
     <div class="teken__klaar midden" id="teken-klaar" hidden>
       <h2 tabindex="-1">Getekend, bedankt!</h2>
       <p id="teken-klaar-tekst"></p>
-      <p>Ik stuur je binnenkort de voorschotfactuur.</p>
+      <p>In die mail vind je ook de voorschotfactuur.</p>
       <a class="knop knop--vol" href="/">Naar de startpagina</a>
     </div>
-    <script type="application/json" id="teken-tekst">{"knop": "Offerte tekenen", "bezig": "Even geduld…", "klaar_p": "Ik heb je akkoord ontvangen op {tijd}. De getekende offerte en het draaiboek stuur ik je naar {email}.", "locale": "nl-BE", "ev_kop": "Het event", "personen_tekst": "ca. {n} personen"}</script>
+    <script type="application/json" id="teken-tekst">{"knop": "Offerte tekenen", "bezig": "Even geduld…", "klaar_p": "Ik heb je akkoord ontvangen op {tijd}. Je krijgt een bevestiging per mail op {email}.", "locale": "nl-BE", "ev_kop": "Het event", "personen_tekst": "ca. {n} personen"}</script>
   </div>
 </section>
 <script src="/assets/js/offerte-tekenen.js?v=dc166eed" defer></script>

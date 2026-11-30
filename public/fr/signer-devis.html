@@ -58,7 +58,7 @@
 <section class="sectie sectie--zwart">
   <div class="container midden">
     <h1>Signer votre devis.</h1>
-    <p>Vérifiez votre devis, cochez votre accord et indiquez votre nom. Je vous envoie ensuite le devis signé et le déroulé par e-mail.</p>
+    <p>Vérifiez votre devis, cochez votre accord et indiquez votre nom. Après la signature, vous recevez un e-mail qui confirme que votre devis a bien été signé.</p>
   </div>
 </section>
 <section class="sectie">
@@ -92,7 +92,7 @@
       <p class="verborgen"><label>Ne pas remplir : <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div><label for="naam">Prénom et nom <span class="verplicht" aria-hidden="true">*</span></label><input id="naam" name="naam" type="text" required autocomplete="name"></div>
       <div><label for="functie">Fonction <span class="verplicht" aria-hidden="true">*</span></label><input id="functie" name="functie" type="text" required autocomplete="organization-title"></div>
-      <div class="vol"><label for="email">Votre e-mail <span class="verplicht" aria-hidden="true">*</span></label><input id="email" name="email" type="email" required autocomplete="email"><p class="teken__hint">J’envoie le devis signé à cette adresse.</p></div>
+      <div class="vol"><label for="email">Votre e-mail <span class="verplicht" aria-hidden="true">*</span></label><input id="email" name="email" type="email" required autocomplete="email"><p class="teken__hint">J’envoie la confirmation à cette adresse.</p></div>
       <div class="vol">
         <span class="label" id="hand-label">Signez ici <span class="teken__optioneel">(facultatif)</span></span>
         <div class="teken__vlak"><canvas id="teken-canvas" role="img" aria-label="Zone de signature"></canvas><button type="button" class="teken__wis" id="teken-wis">Effacer</button></div>
@@ -108,10 +108,10 @@
     <div class="teken__klaar midden" id="teken-klaar" hidden>
       <h2 tabindex="-1">Signé, merci !</h2>
       <p id="teken-klaar-tekst"></p>
-      <p>Je vous envoie prochainement la facture d’acompte.</p>
+      <p>Cet e-mail contient aussi la facture d’acompte.</p>
       <a class="knop knop--vol" href="/fr/">Retour à l’accueil</a>
     </div>
-    <script type="application/json" id="teken-tekst">{"knop": "Signer le devis", "bezig": "Un instant…", "klaar_p": "J’ai bien reçu votre accord le {tijd}. Je vous envoie le devis signé et le déroulé à {email}.", "locale": "fr-BE", "ev_kop": "L’événement", "personen_tekst": "env. {n} personnes"}</script>
+    <script type="application/json" id="teken-tekst">{"knop": "Signer le devis", "bezig": "Un instant…", "klaar_p": "J’ai bien reçu votre accord le {tijd}. Vous recevez une confirmation par e-mail à {email}.", "locale": "fr-BE", "ev_kop": "L’événement", "personen_tekst": "env. {n} personnes"}</script>
   </div>
 </section>
 <script src="/assets/js/offerte-tekenen.js?v=dc166eed" defer></script>
