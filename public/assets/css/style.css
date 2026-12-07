@@ -373,6 +373,10 @@ h1, h2, h3, .hero__kop { overflow-wrap: break-word; hyphens: auto; }
   .citaat--groot img { width: 140px; }
 }
 
+/* Home: logo's van klanten onder "Met trots gekookt voor" (originele kleuren, gelijke hoogte) */
+.logos { list-style: none; margin: clamp(32px, 4vw, 56px) 0 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 6vw, 96px); }
+.logos img { display: block; height: clamp(56px, 7vw, 88px); width: auto; }
+
 /* ===== Stappen ===== */
 /* Mijn aanpak: drie stappen naast elkaar op eco-green (zoals Sweetgreen) */
 .stappen { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(32px, 4vw, 64px); margin: clamp(40px, 5vw, 72px) 0 0; }
@@ -677,13 +681,16 @@ main .duo__beeld.onthul.is-zichtbaar { transform: none; }
 @media (max-width: 768px) {
   body { font-size: 17px; }
   .sectie { padding: 72px 0; }
-  h1 { font-size: clamp(3rem, 14vw, 4.2rem); }
+  /* Titels op gsm: schalen mee met de schermbreedte, zodat lange woorden (mediterranean, méditerranéenne) niet middenin afbreken */
+  h1 { font-size: clamp(2.4rem, 14vw, 4.2rem); }
+  h2 { font-size: clamp(2.2rem, 11vw, 3rem); }
+  h1, h2, h3, .hero__kop, .kop-groot, .anders__kop { text-wrap: balance; }
   .hero { min-height: 72svh; }
   .hero__tekst { padding-bottom: 36px; }
   .hero p { font-size: 17px; }
   .hero--home { height: auto; min-height: 82svh; }
   .hero--home > img { object-position: 45% 100%; }
-  .hero h1, .hero .hero__kop { font-size: clamp(3rem, 14vw, 4.6rem); }
+  .hero h1, .hero .hero__kop { font-size: clamp(2.4rem, 14vw, 4.6rem); }
   .beeld { height: 46svh; min-height: 260px; }
   .duo { gap: 28px; }
   .duo__beeld--hoog img { aspect-ratio: 4 / 5; max-height: 520px; }
