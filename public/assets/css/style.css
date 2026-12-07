@@ -374,8 +374,10 @@ h1, h2, h3, .hero__kop { overflow-wrap: break-word; hyphens: auto; }
 }
 
 /* Home: logo's van klanten onder "Met trots gekookt voor" (originele kleuren, gelijke hoogte) */
-.logos { list-style: none; margin: clamp(32px, 4vw, 56px) 0 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 6vw, 96px); }
+.logos { list-style: none; margin: clamp(32px, 4vw, 56px) 0 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(24px, 6vw, 96px); }
 .logos img { display: block; height: clamp(56px, 7vw, 88px); width: auto; }
+.logos__m img { height: clamp(40px, 5vw, 62px); }
+.logos__s img { height: clamp(28px, 3.4vw, 42px); }
 
 /* ===== Stappen ===== */
 /* Mijn aanpak: drie stappen naast elkaar op eco-green (zoals Sweetgreen) */
