@@ -361,16 +361,14 @@ h1, h2, h3, .hero__kop { overflow-wrap: break-word; hyphens: auto; }
 .citaat__functie { display: block; font-size: 15px; color: var(--grijs); margin-top: 4px; }
 .citaat__functie a { color: inherit; }
 .citaat__noot { display: block; margin-top: 10px; font-size: 14px; color: var(--grijs); }
-/* Home: foto links in een cirkel, citaat rechts */
-.citaat--groot {
-  max-width: 1200px; margin: clamp(36px, 5vw, 64px) 0 0; text-align: left;
-  display: grid; grid-template-columns: minmax(150px, 300px) 1fr; gap: clamp(28px, 5vw, 72px); align-items: center;
-}
-.citaat--groot img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
-.citaat--groot blockquote { font-size: clamp(1.15rem, 1.8vw, 1.45rem); line-height: 1.5; margin-bottom: 22px; }
-@media (max-width: 700px) {
-  .citaat--groot { grid-template-columns: 1fr; gap: 24px; }
-  .citaat--groot img { width: 140px; }
+/* Home: getuigenissen naast elkaar, foto bovenaan in een cirkel; op gsm onder elkaar (07/12/2026) */
+.citaten { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 5vw, 80px); margin-top: clamp(36px, 5vw, 64px); align-items: start; }
+.citaat--groot { max-width: none; margin: 0; text-align: left; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.citaat--groot img { width: clamp(120px, 12vw, 170px); aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.citaat--groot blockquote { font-size: clamp(1.05rem, 1.35vw, 1.25rem); line-height: 1.55; margin-bottom: 22px; }
+@media (max-width: 800px) {
+  .citaten { grid-template-columns: 1fr; gap: 48px; }
+  .citaat--groot img { width: 120px; }
 }
 
 /* Home: logo's van klanten onder "Met trots gekookt voor" (originele kleuren, gelijke hoogte) */

@@ -1342,6 +1342,7 @@ for L in TALEN:
 <section class="sectie sectie--eco">
   <div class="container">
     <h2 class="kop-groot">{t["k3"]}</h2>
+    <div class="citaten">
     <figure class="citaat citaat--groot">
       {img("testimonial-3e.webp", "Stef Goossens, CEO 3E", 960, 960)}
       <div>
@@ -1356,6 +1357,7 @@ for L in TALEN:
         <figcaption><span class="citaat__naam">Caroline Van Vyve</span><span class="citaat__functie">{t["functie2"]} <a href="https://be.asmodee.com/" target="_blank" rel="noopener">Asmodee</a></span>{vert}</figcaption>
       </div>
     </figure>
+    </div>
   </div>
 </section>
 
