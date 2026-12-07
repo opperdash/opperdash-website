@@ -374,7 +374,17 @@ h1, h2, h3, .hero__kop { overflow-wrap: break-word; hyphens: auto; }
 }
 
 /* Home: logo's van klanten onder "Met trots gekookt voor" (originele kleuren, gelijke hoogte) */
-.logos { list-style: none; margin: clamp(32px, 4vw, 56px) 0 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(24px, 6vw, 96px); }
+/* Klantlogo's: band die heel traag naar rechts schuift en naadloos terugkomt (07/12/2026) */
+.logoband { --logo-gap: clamp(40px, 6vw, 96px); margin-top: clamp(32px, 4vw, 56px); overflow: hidden; -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); }
+.logoband__spoor { display: flex; width: max-content; animation: logoband 80s linear infinite; }
+@keyframes logoband { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+.logos { list-style: none; margin: 0; padding: 0 var(--logo-gap) 0 0; display: flex; flex-wrap: nowrap; align-items: center; gap: var(--logo-gap); }
+@media (prefers-reduced-motion: reduce) {
+  .logoband { -webkit-mask-image: none; mask-image: none; }
+  .logoband__spoor { animation: none; width: auto; }
+  .logoband .logos { flex-wrap: wrap; padding-right: 0; }
+  .logoband .logos[aria-hidden] { display: none; }
+}
 .logos img { display: block; height: clamp(56px, 7vw, 88px); width: auto; }
 .logos__m img { height: clamp(40px, 5vw, 62px); }
 .logos__s img { height: clamp(28px, 3.4vw, 42px); }
