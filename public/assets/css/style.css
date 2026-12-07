@@ -58,8 +58,14 @@ h3 { font-size: 1.9rem; font-weight: 700; line-height: .95; }
 .kop-groot { font-size: clamp(3.2rem, 8.4vw, 7.6rem); font-weight: 700; line-height: .84; letter-spacing: -.005em; }
 .kop-klein { font-size: clamp(2rem, 4vw, 2.5rem) !important; }
 
-h1, h2, h3, .hero__kop { overflow-wrap: break-word; hyphens: auto; }
+h1, h2, h3, .hero__kop { overflow-wrap: normal; hyphens: none; } /* woorden in koppen nooit afbreken; elke kop moet passen (Elias, 07/12/2026) */
 .duo > * { min-width: 0; }
+/* EN en FR: lange woorden (Mediterranean, méditerranéenne) passen anders niet in de halve kolom naast een foto */
+@media (min-width: 801px) {
+  .duo h2 { font-size: clamp(3rem, 6.6vw, 5.8rem); }
+  .duo h2:lang(en) { font-size: clamp(2.6rem, 4.9vw, 4.7rem); }
+  .duo h2:lang(fr) { font-size: clamp(2.4rem, 4.8vw, 4.4rem); }
+}
 .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .sectie { padding: clamp(80px, 11vw, 160px) 0; }
 .sectie--zwart { background: var(--zwart); color: var(--wit); }
@@ -603,6 +609,7 @@ main .duo__beeld.onthul.is-zichtbaar { transform: none; }
 .case-kaart:hover, .case-kaart:focus-within { transform: translateY(-6px); box-shadow: 0 22px 44px rgba(16,14,10,.12); }
 .case-kaart__beeld { overflow: hidden; aspect-ratio: 3 / 2; }
 .case-kaart__beeld img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+.case-kaart__beeld--drie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; aspect-ratio: 9 / 4; }
 .case-kaart:hover .case-kaart__beeld img { transform: scale(1.06); }
 .case-kaart__tekst { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
 .case-kaart__meta, .case-hero__meta { font-family: "Teko", sans-serif; font-size: 1.2rem; letter-spacing: .05em; text-transform: uppercase; color: var(--grijs); margin: 0 0 6px; }
@@ -651,7 +658,7 @@ main .duo__beeld.onthul.is-zichtbaar { transform: none; }
 .teken__offerte { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 0; }
 .teken__offerte div { background: var(--linnen); border-radius: 12px; padding: 14px 16px 10px; }
 .teken__offerte dt { font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--grijs); }
-.teken__offerte dd { margin: 4px 0 0; font-family: "Teko", sans-serif; font-size: 1.9rem; font-weight: 600; line-height: 1; text-transform: uppercase; overflow-wrap: break-word; hyphens: auto; }
+.teken__offerte dd { margin: 4px 0 0; font-family: "Teko", sans-serif; font-size: 1.9rem; font-weight: 600; line-height: 1; text-transform: uppercase; overflow-wrap: normal; hyphens: none; }
 .teken__overzicht { display: grid; gap: 12px; margin: 0 0 40px; }
 .teken__event { background: var(--zwart); color: var(--wit); border-radius: 12px; padding: 20px 22px; text-align: left; }
 .teken__eventlabel { font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tennis); margin: 0 0 4px; }

@@ -1240,6 +1240,17 @@ for c in ZICHTBARE_CASES:
 # Korte cases: alleen een kaart op de cases-pagina (foto, bedrijf, wat we serveerden), zonder eigen pagina.
 # Nieuwste eerst. nb verschijnt alleen in de conceptpreview, als extra uitleg in de conceptband.
 KORTE_CASES = [
+ dict(id="aexis-medical", publiceren=True, nb="", beeld=("case-aexis.webp", 1500, 1000),
+      beelden=[("case-aexis-1.webp", 900, 1200), ("case-aexis-2.webp", 900, 1200), ("case-aexis-3.webp", 900, 1200)],
+      nl=dict(naam="Aexis Medical", meta="Buffet · Bouge · ± 35 gasten", alt="Focaccia met basilicumpesto, Parmaham, komkommer en rucola",
+              alts=["Focaccia met Parmaham en basilicumpesto, van bovenaf", "Focaccia met basilicumpesto, Parmaham, komkommer en rucola", "Twee stukken belegde focaccia in de hand"],
+              tekst="Voor een opleidingsdag van Franstalige verpleegkundigen in Bouge zette ik van 8 uur tot de laatste pauze koffie, thee en huisgemaakte limonade klaar. ’s Middags een focaccialunch à volonté: Parmaham met huisbereide basilicumpesto en gepekelde komkommer, comté met olijvenpesto en gegrilde courgette, en gerookte zalm met kruidenkaas en venkel. Alle kaartjes in het Frans, met de allergenen erbij."),
+      en=dict(naam="Aexis Medical", meta="Buffet · Bouge · ± 35 guests", alt="Focaccia with basil pesto, Parma ham, cucumber and rocket",
+              alts=["Focaccia with Parma ham and basil pesto, from above", "Focaccia with basil pesto, Parma ham, cucumber and rocket", "Two pieces of filled focaccia held in a hand"],
+              tekst="For a training day for French-speaking nurses in Bouge, I had coffee, tea and homemade lemonade ready from 8 am until the last break. At lunchtime, all-you-can-eat focaccia: Parma ham with homemade basil pesto and pickled cucumber, Comté with olive pesto and grilled courgette, and smoked salmon with herb cheese and fennel. Every label in French, with the allergens listed."),
+      fr=dict(naam="Aexis Medical", meta="Buffet · Bouge · ± 35 invités", alt="Focaccia au pesto de basilic, jambon de Parme, concombre et roquette",
+              alts=["Focaccia au jambon de Parme et pesto de basilic, vue de dessus", "Focaccia au pesto de basilic, jambon de Parme, concombre et roquette", "Deux morceaux de focaccia garnie tenus en main"],
+              tekst="Pour une journée de formation d’infirmiers et d’infirmières à Bouge, j’ai préparé café, thé et limonade maison de 8 h jusqu’à la dernière pause. À midi, un lunch focaccia à volonté : jambon de Parme, pesto de basilic maison et concombre au vinaigre, comté, pesto d’olives et courgette grillée, et saumon fumé, fromage aux herbes et fenouil. Toutes les étiquettes en français, avec les allergènes.")),
  dict(id="asmodee", publiceren=True, nb="", beeld=("case-asmodee.webp", 1200, 800),
       nl=dict(naam="Asmodee", meta="Foodtruck · Kortenberg · ± 160 gasten", alt="De rode foodtruck van Opperdash ’s avonds bij Asmodee, met twee koks aan het werk",
               tekst="Voor de showroomavond serveerde ik citroen-tijm kippendij of curryseitan met kruidige bulgur, geroosterde pompoen, champignonduxelles, rodekoolsalade en za’atar-yoghurt."),
@@ -1420,6 +1431,14 @@ PIJL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=
 PIJL_TERUG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>'
 
 
+def kort_beeld(k, L):
+    """Beeld van een korte case: één foto, of drie foto's naast elkaar als de case 'beelden' heeft (07/12/2026)."""
+    if k.get("beelden"):
+        fotos = "".join(img(n, a, w, h, sizes="(max-width: 800px) 34vw, 17vw") for (n, w, h), a in zip(k["beelden"], k[L]["alts"]))
+        return f'<div class="case-kaart__beeld case-kaart__beeld--drie">{fotos}</div>'
+    return f'<div class="case-kaart__beeld">{img(k["beeld"][0], k[L]["alt"], k["beeld"][1], k["beeld"][2], sizes="(max-width: 800px) 100vw, 50vw")}</div>'
+
+
 def case_meta(c, L):
     t = CASES[L]
     gasten = dict(c[L]["feiten"]).get({"nl": "Gasten", "en": "Guests", "fr": "Invités"}[L], "")
@@ -1459,7 +1478,7 @@ for L in TALEN:
       </article>''' for c in ZICHTBARE_CASES)
     kort = "".join(f'''
       <article class="case-kaart case-kaart--kort">
-        <div class="case-kaart__beeld">{img(k["beeld"][0], k[L]["alt"], k["beeld"][1], k["beeld"][2], sizes="(max-width: 800px) 100vw, 50vw")}</div>
+        {kort_beeld(k, L)}
         <div class="case-kaart__tekst">
           {concept_band(k, L)}<p class="case-kaart__meta">{k[L]["meta"]}</p>
           <h2 class="case-kaart__titel">{k[L]["naam"]}</h2>
