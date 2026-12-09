@@ -23,6 +23,14 @@
 /website/social/facebook   https://www.facebook.com/profile.php?id=61572850222575  301
 /website/social/linkedin   https://www.linkedin.com/in/elias-nys-a01702294/  301
 
+# Foodtruckpagina's verwijderd (9 december 2026)
+/foodtruck                     /catering                      301
+/offerte-aanvragen-foodtruck   /offerte-aanvragen-catering    301
+/en/food-truck                 /en/catering                   301
+/en/quote-food-truck           /en/quote-catering             301
+/fr/food-truck                 /fr/traiteur                   301
+/fr/devis-food-truck           /fr/devis-traiteur             301
+
 # Taalspecifieke 404-pagina's
 /en/*                 /en/404.html                   404
 /fr/*                 /fr/404.html                   404
