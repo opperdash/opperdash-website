@@ -283,11 +283,11 @@ def img(naam, alt, w, h, lazy=True, sizes="100vw"):
 
 KLANTLOGOS = [  # (bestand, sleutel alt-tekst, breedte, hoogte, extra klasse)
     ("logo-klant-asmodee.webp", "alt_logo_asm", 614, 240, ""),
-    ("logo-klant-3e.svg", "alt_logo_3e", 58, 36, "logos__m"),
     ("logo-klant-kuleuven-feb.webp", "alt_logo_kul", 448, 240, ""),
     ("logo-klant-xandres.webp", "alt_logo_xan", 398, 240, ""),
     ("logo-klant-edp.webp", "alt_logo_edp", 652, 240, "logos__m"),
     ("logo-klant-gimv.svg", "alt_logo_gimv", 115, 38, "logos__s"),
+    ("logo-klant-veritas.png", "alt_logo_ver", 90, 30, "logos__s"),
 ]
 
 
@@ -402,7 +402,7 @@ HOME = {
     p2=["Ik heb Opperdash opgericht vanuit een passie voor smaak en gezondheid. Daarom zijn mijn gerechten mediterraan geïnspireerd. Deze keuken staat bekend om zijn verse producten, intense smaken en voedzaamheid."],
     k3="Wat klanten zeggen", functie="CEO van", vertaald="",
     quote="We hebben Opperdash uitgenodigd voor een personeelsevenement bij 3E, en dat was een heel fijne ervaring. De gerechten waren gezond, smaakvol en met zorg gebracht. Je merkt dat Elias veel aandacht heeft voor kwaliteit, service en de juiste energie op zo’n moment. Ik zou Opperdash zeker aanraden aan andere bedrijven.",
-    quote2="Vlotte en duidelijke communicatie met Elias in voorbereiding en ook tijdens het event. Het bedienen van onze grote groep mensen ging ook supervlot. Ze moesten nauwelijks wachten aan de foodtruck en dat is heel erg fijn. Lekkere maaltijden, netjes geserveerd en royale porties. Het serveren van de maaltijden in echte borden zorgde voor een klassevolle uitstraling en ook voor veel minder afval. Op een event waar mensen vaak pizza of frietjes verwachten waren sommige mensen wat terughoudend, maar zijn heel wat bezoekers overtuigd geraakt van gezonde en lekkere voeding.", functie2="Event coordinator bij", k_trots="Met trots gekookt voor", alt_logo_asm="Logo van Asmodee", alt_logo_kul="Logo van KU Leuven, Faculteit Economie en Bedrijfswetenschappen", alt_logo_xan="Logo van Xandres", alt_logo_3e="Logo van 3E", alt_logo_edp="Logo van EDP", alt_logo_gimv="Logo van Gimv",
+    quote2="Vlotte en duidelijke communicatie met Elias in voorbereiding en ook tijdens het event. Het bedienen van onze grote groep mensen ging ook supervlot. Ze moesten nauwelijks wachten aan de foodtruck en dat is heel erg fijn. Lekkere maaltijden, netjes geserveerd en royale porties. Het serveren van de maaltijden in echte borden zorgde voor een klassevolle uitstraling en ook voor veel minder afval. Op een event waar mensen vaak pizza of frietjes verwachten waren sommige mensen wat terughoudend, maar zijn heel wat bezoekers overtuigd geraakt van gezonde en lekkere voeding.", functie2="Event coordinator bij", functie3="Retail learning &amp; development bij", quote3="Supertevreden! We hebben voor ons bedrijfsevent samengewerkt en alles is heel vlot verlopen. Van de eerste afspraken tot het event zelf was alles goed geregeld. Het eten was heerlijk en alles was tot in de puntjes verzorgd. Bedankt voor de fijne samenwerking!", alt_logo_ver="Logo van Veritas", k_trots="Met trots gekookt voor", alt_logo_asm="Logo van Asmodee", alt_logo_kul="Logo van KU Leuven, Faculteit Economie en Bedrijfswetenschappen", alt_logo_xan="Logo van Xandres", alt_logo_3e="Logo van 3E", alt_logo_edp="Logo van EDP", alt_logo_gimv="Logo van Gimv",
     k4="Catering voor bedrijven",
     p4="Een bedrijfslunch, teamevent of personeelsfeest: ik kom met de foodtruck, zet een buffet of verzorg catering in de vorm die bij je event past.",
     alt_bedr="Gerecht met mediterrane invloeden op een keramisch bord", b_truck="Foodtruck", b_cat="Catering",
@@ -420,7 +420,7 @@ HOME = {
     p2=["I founded Opperdash out of a passion for flavour and health. That is why my dishes are Mediterranean-inspired. This cuisine is known for its fresh produce, intense flavours and nourishment."],
     k3="What clients say", functie="CEO of", vertaald="Translated from Dutch",
     quote="We invited Opperdash for a staff event at 3E, and it was a really pleasant experience. The dishes were healthy, full of flavour and served with care. You can tell Elias pays close attention to quality, service and the right energy for the occasion. I would certainly recommend Opperdash to other companies.",
-    quote2="Smooth and clear communication with Elias during the preparation and during the event itself. Serving our large group of people went very smoothly too. They hardly had to wait at the food truck, which is really great. Tasty meals, neatly served and generous portions. Serving the meals on real plates gave it a classy look and also meant much less waste. At an event where people often expect pizza or fries, some were a little hesitant, but plenty of visitors were won over by healthy and tasty food.", functie2="Event coordinator at", k_trots="Proudly cooked for", alt_logo_asm="Asmodee logo", alt_logo_kul="Logo of KU Leuven, Faculty of Economics and Business", alt_logo_xan="Xandres logo", alt_logo_3e="3E logo", alt_logo_edp="EDP logo", alt_logo_gimv="Gimv logo",
+    quote2="Smooth and clear communication with Elias during the preparation and during the event itself. Serving our large group of people went very smoothly too. They hardly had to wait at the food truck, which is really great. Tasty meals, neatly served and generous portions. Serving the meals on real plates gave it a classy look and also meant much less waste. At an event where people often expect pizza or fries, some were a little hesitant, but plenty of visitors were won over by healthy and tasty food.", functie2="Event coordinator at", functie3="Retail learning &amp; development at", quote3="Very happy! We worked together for our company event and everything went very smoothly. From the first arrangements to the event itself, everything was well organised. The food was delicious and everything was taken care of down to the last detail. Thank you for the great collaboration!", alt_logo_ver="Veritas logo", k_trots="Proudly cooked for", alt_logo_asm="Asmodee logo", alt_logo_kul="Logo of KU Leuven, Faculty of Economics and Business", alt_logo_xan="Xandres logo", alt_logo_3e="3E logo", alt_logo_edp="EDP logo", alt_logo_gimv="Gimv logo",
     k4="Catering for companies",
     p4="A company lunch, team event or staff party: I bring the food truck, set up a buffet or cater in the format that suits your event.",
     alt_bedr="Dish with Mediterranean influences on a ceramic plate", b_truck="Food truck", b_cat="Catering",
@@ -438,7 +438,7 @@ HOME = {
     p2=["J’ai fondé Opperdash par passion pour le goût et la santé. C’est pourquoi mes plats sont d’inspiration méditerranéenne. Cette cuisine est connue pour ses produits frais, ses saveurs intenses et son caractère nourrissant."],
     k3="Ce que disent mes clients", functie="CEO de", vertaald="Traduit du néerlandais",
     quote="Nous avons invité Opperdash pour un événement du personnel chez 3E, et ce fut une très belle expérience. Les plats étaient sains, savoureux et servis avec soin. On sent qu’Elias accorde beaucoup d’attention à la qualité, au service et à la bonne énergie du moment. Je recommande vivement Opperdash à d’autres entreprises.",
-    quote2="Une communication fluide et claire avec Elias pendant la préparation et pendant l’événement. Le service de notre grand groupe s’est aussi déroulé de manière très fluide. Les gens n’ont presque pas dû attendre au food truck, et c’est vraiment agréable. Des repas savoureux, joliment servis et des portions généreuses. Servir les repas dans de vraies assiettes a donné une allure élégante et a aussi permis de réduire fortement les déchets. Lors d’un événement où l’on s’attend souvent à de la pizza ou des frites, certains étaient un peu réticents, mais de nombreux visiteurs ont été conquis par une cuisine saine et savoureuse.", functie2="Event coordinator chez", k_trots="Cuisiné avec fierté pour", alt_logo_asm="Logo d’Asmodee", alt_logo_kul="Logo de la KU Leuven, Faculté d’économie et de gestion", alt_logo_xan="Logo de Xandres", alt_logo_3e="Logo de 3E", alt_logo_edp="Logo d’EDP", alt_logo_gimv="Logo de Gimv",
+    quote2="Une communication fluide et claire avec Elias pendant la préparation et pendant l’événement. Le service de notre grand groupe s’est aussi déroulé de manière très fluide. Les gens n’ont presque pas dû attendre au food truck, et c’est vraiment agréable. Des repas savoureux, joliment servis et des portions généreuses. Servir les repas dans de vraies assiettes a donné une allure élégante et a aussi permis de réduire fortement les déchets. Lors d’un événement où l’on s’attend souvent à de la pizza ou des frites, certains étaient un peu réticents, mais de nombreux visiteurs ont été conquis par une cuisine saine et savoureuse.", functie2="Event coordinator chez", functie3="Retail learning &amp; development chez", quote3="Très satisfaite ! Nous avons travaillé ensemble pour notre événement d’entreprise et tout s’est très bien déroulé. Des premiers échanges jusqu’à l’événement lui-même, tout était bien organisé. Le repas était délicieux et tout était soigné dans les moindres détails. Merci pour cette belle collaboration !", alt_logo_ver="Logo de Veritas", k_trots="Cuisiné avec fierté pour", alt_logo_asm="Logo d’Asmodee", alt_logo_kul="Logo de la KU Leuven, Faculté d’économie et de gestion", alt_logo_xan="Logo de Xandres", alt_logo_3e="Logo de 3E", alt_logo_edp="Logo d’EDP", alt_logo_gimv="Logo de Gimv",
     k4="Traiteur pour entreprises",
     p4="Un lunch d’entreprise, un événement d’équipe ou une fête du personnel : je viens avec le food truck, j’installe un buffet ou j’assure le traiteur dans la formule qui convient à votre événement.",
     alt_bedr="Plat aux influences méditerranéennes sur une assiette en céramique", b_truck="Food truck", b_cat="Traiteur",
@@ -1366,6 +1366,13 @@ for L in TALEN:
       <div>
         <blockquote>“{t["quote2"]}”</blockquote>
         <figcaption><span class="citaat__naam">Caroline Van Vyve</span><span class="citaat__functie">{t["functie2"]} <a href="https://be.asmodee.com/" target="_blank" rel="noopener">Asmodee</a></span>{vert}</figcaption>
+      </div>
+    </figure>
+    <figure class="citaat citaat--groot">
+      <span class="citaat__initialen" aria-hidden="true">ZE</span>
+      <div>
+        <blockquote>“{t["quote3"]}”</blockquote>
+        <figcaption><span class="citaat__naam">Zarah El Yousfi</span><span class="citaat__functie">{t["functie3"]} <a href="https://www.veritas.be/" target="_blank" rel="noopener">Veritas</a></span>{vert}</figcaption>
       </div>
     </figure>
     </div>
