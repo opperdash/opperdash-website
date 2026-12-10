@@ -1,19 +1,19 @@
 # Engelse NL-adressen hernoemd naar Nederlands (20 oktober 2026)
-/our-story            /ons-verhaal                   301
-/how-we-do-it         /onze-aanpak                   301
+/our-story            /                              301
+/how-we-do-it         /                              301
 /contactus            /contact                       301
 /contactus-thank-you  /bedankt                       301
 
 # Oude Odoo-adressen die niet meer bestaan
-/menu                 /catering                      301
+/menu                 /                              301
 /boek-opperdash       /contact                       301
-/coming-soon          /cases/                        301
+/coming-soon          /                              301
 /web/image/website/1/favicon  /favicon.ico          301
 /nl                   /                              301
 /nl/*                 /:splat                        301
 /nl_BE/*              /:splat                        301
 /en_US/*              /en/                           301
-/faq                  /veelgestelde-vragen           301
+/faq                  /                             301
 /terms                /                              302
 /blog                 /                              302
 /blog/*               /                              302
@@ -24,12 +24,32 @@
 /website/social/linkedin   https://www.linkedin.com/in/elias-nys-a01702294/  301
 
 # Foodtruckpagina's verwijderd (9 december 2026)
-/foodtruck                     /catering                      301
+/foodtruck                     /                              301
 /offerte-aanvragen-foodtruck   /offerte-aanvragen-catering    301
-/en/food-truck                 /en/catering                   301
+/en/food-truck                 /en/                           301
 /en/quote-food-truck           /en/quote-catering             301
-/fr/food-truck                 /fr/traiteur                   301
+/fr/food-truck                 /fr/                           301
 /fr/devis-food-truck           /fr/devis-traiteur             301
+
+# Eén landingspagina rond de focaccia (10 december 2026): de andere pagina's wijzen naar de startpagina
+/catering                /        301
+/onze-aanpak             /        301
+/ons-verhaal             /        301
+/veelgestelde-vragen     /        301
+/cases                   /        301
+/cases/*                 /        301
+/en/catering             /en/     301
+/en/how-we-work          /en/     301
+/en/our-story            /en/     301
+/en/faq                  /en/     301
+/en/cases                /en/     301
+/en/cases/*              /en/     301
+/fr/traiteur             /fr/     301
+/fr/notre-approche       /fr/     301
+/fr/notre-histoire       /fr/     301
+/fr/questions-frequentes /fr/     301
+/fr/references           /fr/     301
+/fr/references/*         /fr/     301
 
 # Taalspecifieke 404-pagina's
 /en/*                 /en/404.html                   404

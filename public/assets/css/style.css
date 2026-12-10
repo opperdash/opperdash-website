@@ -780,3 +780,7 @@ main .duo__beeld.onthul.is-zichtbaar { transform: none; }
   .faq-raster { grid-template-columns: 1fr; }
   .faq-nav { position: static; flex-direction: row; flex-wrap: wrap; gap: 4px 20px; }
 }
+
+/* Landingspagina: een menulink springt naar een blok, net onder de vaste header (10/12/2026) */
+.anker { scroll-margin-top: var(--header-h); }
+.duo__beeld--boven img { object-position: 50% 15%; }
