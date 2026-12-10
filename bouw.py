@@ -393,10 +393,10 @@ HOME = {
     h1="Opperdash: mediterraan geïnspireerde focaccialunch voor bedrijven en events, vanuit Leuven",
     alt_tuin="Chef Elias Nys ruikt aan verse tijm in een zonnige tuin",
     k1="Persoonlijk.<br>Voedend.<br>Mediterraan.", k_seizoen="Welkom bij Opperdash",
-    p1=["Mijn naam is Elias. Ik ben chef en oprichter van Opperdash. Ik verzorg mediterraan geïnspireerde focaccialunches voor bedrijven.",
-        "Ik werk met pure producten en met leveranciers uit Leuven, zoals Zout Bakery, Vishandel Wouters en Elsen Kaasambacht."],
-    alt_visie="Geroosterde perzik met romige kaas, geroosterde amandel en erwtenscheuten in een witte kom van Opperdash", k2="Waarom mediterraan?",
-    p2=["Ik heb Opperdash opgericht vanuit een passie voor smaak en gezondheid. Daarom zijn mijn gerechten mediterraan geïnspireerd. Deze keuken staat bekend om zijn verse producten, intense smaken en voedzaamheid."],
+    p1=["Ik bereid mediterraan geïnspireerde gerechten met producten van het seizoen.",
+        "Ik werk uitsluitend met whole foods en pure producten."],
+    alt_visie="Een hand houdt twee driehoeken focaccia vast, belegd met Parmaham, komkommer en rucola", k2="Aanbod",
+    p2=["Ik verzorg mediterrane focaccia’s, eventueel met sides zoals een bietensalade, huisbereide limonades en een dessert."],
     k3="Wat klanten zeggen", functie="CEO van", vertaald="",
     quote="We hebben Opperdash uitgenodigd voor een personeelsevenement bij 3E, en dat was een heel fijne ervaring. De gerechten waren gezond, smaakvol en met zorg gebracht. Je merkt dat Elias veel aandacht heeft voor kwaliteit, service en de juiste energie op zo’n moment. Ik zou Opperdash zeker aanraden aan andere bedrijven.",
     quote2="Vlotte en duidelijke communicatie met Elias in voorbereiding en ook tijdens het event. Het bedienen van onze grote groep mensen ging ook supervlot. Ze moesten nauwelijks wachten aan de foodtruck en dat is heel erg fijn. Lekkere maaltijden, netjes geserveerd en royale porties. Het serveren van de maaltijden in echte borden zorgde voor een klassevolle uitstraling en ook voor veel minder afval. Op een event waar mensen vaak pizza of frietjes verwachten waren sommige mensen wat terughoudend, maar zijn heel wat bezoekers overtuigd geraakt van gezonde en lekkere voeding.", functie2="Event coordinator bij", functie3="Retail learning &amp; development bij", quote3="Supertevreden! We hebben voor ons bedrijfsevent samengewerkt en alles is heel vlot verlopen. Van de eerste afspraken tot het event zelf was alles goed geregeld. Het eten was heerlijk en alles was tot in de puntjes verzorgd. Bedankt voor de fijne samenwerking!", alt_logo_ver="Logo van Veritas", k_trots="Met trots gekookt voor", alt_logo_asm="Logo van Asmodee", alt_logo_kul="Logo van KU Leuven, Faculteit Economie en Bedrijfswetenschappen", alt_logo_xan="Logo van Xandres", alt_logo_3e="Logo van 3E", alt_logo_edp="Logo van EDP", alt_logo_gimv="Logo van Gimv",
@@ -409,10 +409,10 @@ HOME = {
     h1="Opperdash: Mediterranean-inspired focaccia lunches for companies and events, from Leuven, Belgium",
     alt_tuin="Chef Elias Nys smelling fresh thyme in a sunny garden",
     k1="Personal.<br>Nourishing.<br>Mediterranean.", k_seizoen="Welcome to Opperdash",
-    p1=["My name is Elias. I am the chef and founder of Opperdash. I cater Mediterranean-inspired focaccia lunches for companies.",
-        "I work with pure produce and with suppliers from Leuven, such as Zout Bakery, Vishandel Wouters and Elsen Kaasambacht."],
-    alt_visie="Roasted peach with creamy cheese, toasted almonds and pea shoots in a white Opperdash bowl", k2="Why Mediterranean?",
-    p2=["I founded Opperdash out of a passion for flavour and health. That is why my dishes are Mediterranean-inspired. This cuisine is known for its fresh produce, intense flavours and nourishment."],
+    p1=["I prepare Mediterranean-inspired dishes with seasonal produce.",
+        "I work exclusively with whole foods and pure produce."],
+    alt_visie="A hand holding two triangles of focaccia filled with Parma ham, cucumber and rocket", k2="What I offer",
+    p2=["I cater Mediterranean focaccias, served if you like with sides such as a beetroot salad, homemade lemonades and a dessert."],
     k3="What clients say", functie="CEO of", vertaald="Translated from Dutch",
     quote="We invited Opperdash for a staff event at 3E, and it was a really pleasant experience. The dishes were healthy, full of flavour and served with care. You can tell Elias pays close attention to quality, service and the right energy for the occasion. I would certainly recommend Opperdash to other companies.",
     quote2="Smooth and clear communication with Elias during the preparation and during the event itself. Serving our large group of people went very smoothly too. They hardly had to wait at the food truck, which is really great. Tasty meals, neatly served and generous portions. Serving the meals on real plates gave it a classy look and also meant much less waste. At an event where people often expect pizza or fries, some were a little hesitant, but plenty of visitors were won over by healthy and tasty food.", functie2="Event coordinator at", functie3="Retail learning &amp; development at", quote3="Very happy! We worked together for our company event and everything went very smoothly. From the first arrangements to the event itself, everything was well organised. The food was delicious and everything was taken care of down to the last detail. Thank you for the great collaboration!", alt_logo_ver="Veritas logo", k_trots="Proudly cooked for", alt_logo_asm="Asmodee logo", alt_logo_kul="Logo of KU Leuven, Faculty of Economics and Business", alt_logo_xan="Xandres logo", alt_logo_3e="3E logo", alt_logo_edp="EDP logo", alt_logo_gimv="Gimv logo",
@@ -425,10 +425,10 @@ HOME = {
     h1="Opperdash : lunch focaccia d’inspiration méditerranéenne pour entreprises et événements, depuis Louvain",
     alt_tuin="Le chef Elias Nys sent du thym frais dans un jardin ensoleillé",
     k1="Personnel.<br>Nourrissant.<br>Méditerranéen.", k_seizoen="Bienvenue chez Opperdash",
-    p1=["Je m’appelle Elias. Je suis chef et fondateur d’Opperdash. Je prépare des lunchs focaccia d’inspiration méditerranéenne pour les entreprises.",
-        "Je travaille des produits purs, avec des fournisseurs de Louvain, comme Zout Bakery, la poissonnerie Wouters et Elsen Kaasambacht."],
-    alt_visie="Pêche rôtie au fromage crémeux, amandes grillées et pousses de pois dans un bol blanc d’Opperdash", k2="Pourquoi méditerranéen ?",
-    p2=["J’ai fondé Opperdash par passion pour le goût et la santé. C’est pourquoi mes plats sont d’inspiration méditerranéenne. Cette cuisine est connue pour ses produits frais, ses saveurs intenses et son caractère nourrissant."],
+    p1=["Je prépare des plats d’inspiration méditerranéenne avec des produits de saison.",
+        "Je travaille exclusivement avec des produits bruts et purs."],
+    alt_visie="Une main tient deux triangles de focaccia garnis de jambon de Parme, de concombre et de roquette", k2="L’offre",
+    p2=["Je prépare des focaccias méditerranéennes, servies si vous le souhaitez avec des accompagnements comme une salade de betteraves, des limonades maison et un dessert."],
     k3="Ce que disent mes clients", functie="CEO de", vertaald="Traduit du néerlandais",
     quote="Nous avons invité Opperdash pour un événement du personnel chez 3E, et ce fut une très belle expérience. Les plats étaient sains, savoureux et servis avec soin. On sent qu’Elias accorde beaucoup d’attention à la qualité, au service et à la bonne énergie du moment. Je recommande vivement Opperdash à d’autres entreprises.",
     quote2="Une communication fluide et claire avec Elias pendant la préparation et pendant l’événement. Le service de notre grand groupe s’est aussi déroulé de manière très fluide. Les gens n’ont presque pas dû attendre au food truck, et c’est vraiment agréable. Des repas savoureux, joliment servis et des portions généreuses. Servir les repas dans de vraies assiettes a donné une allure élégante et a aussi permis de réduire fortement les déchets. Lors d’un événement où l’on s’attend souvent à de la pizza ou des frites, certains étaient un peu réticents, mais de nombreux visiteurs ont été conquis par une cuisine saine et savoureuse.", functie2="Event coordinator chez", functie3="Retail learning &amp; development chez", quote3="Très satisfaite ! Nous avons travaillé ensemble pour notre événement d’entreprise et tout s’est très bien déroulé. Des premiers échanges jusqu’à l’événement lui-même, tout était bien organisé. Le repas était délicieux et tout était soigné dans les moindres détails. Merci pour cette belle collaboration !", alt_logo_ver="Logo de Veritas", k_trots="Cuisiné avec fierté pour", alt_logo_asm="Logo d’Asmodee", alt_logo_kul="Logo de la KU Leuven, Faculté d’économie et de gestion", alt_logo_xan="Logo de Xandres", alt_logo_3e="Logo de 3E", alt_logo_edp="Logo d’EDP", alt_logo_gimv="Logo de Gimv",
@@ -1220,10 +1220,11 @@ for L in TALEN:
 
 <section class="sectie sectie--split">
   <div class="duo">
-    <div class="duo__beeld">{img("home-gerecht.webp", t["alt_visie"], 2000, 1333,sizes="(max-width: 800px) 100vw, 50vw")}</div>
+    <div class="duo__beeld">{img("home-focaccia-hand.webp", t["alt_visie"], 1500, 2000, sizes="(max-width: 800px) 100vw, 50vw")}</div>
     <div class="duo__tekst">
       <h2>{t["k2"]}</h2>
       {"".join(f"<p>{p}</p>" for p in t["p2"])}
+      <div class="knoppen"><a class="knop knop--vol knop--klein" href="{url("off_cat", L)}">{C[L]["knop_off"]}</a></div>
     </div>
   </div>
 </section>
@@ -1264,8 +1265,6 @@ for L in TALEN:
     {logoband(t)}
   </div>
 </section>
-
-{keuze_blok(L, "sectie sectie--split sectie--zand")}
 
 <section class="sectie">
   <div class="container">
