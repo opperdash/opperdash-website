@@ -1,6 +1,6 @@
 # Engelse NL-adressen hernoemd naar Nederlands (20 oktober 2026)
-/our-story            /ons-verhaal                   301
-/how-we-do-it         /onze-aanpak                   301
+/our-story            /                              302
+/how-we-do-it         /                              302
 /contactus            /contact                       301
 /contactus-thank-you  /bedankt                       301
 
@@ -30,6 +30,14 @@
 /en/quote-food-truck           /en/quote-catering             301
 /fr/food-truck                 /fr/traiteur                   301
 /fr/devis-food-truck           /fr/devis-traiteur             301
+
+# Mijn verhaal en Mijn aanpak voorlopig niet online (10 december 2026), tot er nieuwe foto's zijn
+/ons-verhaal          /        302
+/onze-aanpak          /        302
+/en/our-story         /en/     302
+/en/how-we-work       /en/     302
+/fr/notre-histoire    /fr/     302
+/fr/notre-approche    /fr/     302
 
 # Taalspecifieke 404-pagina's
 /en/*                 /en/404.html                   404

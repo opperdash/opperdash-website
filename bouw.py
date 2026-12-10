@@ -35,7 +35,15 @@ HTML_LANG = {"nl": "nl-BE", "en": "en", "fr": "fr-BE"}
 OG_LOCALE = {"nl": "nl_BE", "en": "en_GB", "fr": "fr_BE"}
 
 
+# Voorlopig niet online (Elias, 10/12/2026): Mijn verhaal en Mijn aanpak, tot er nieuwe foto's zijn.
+# De teksten en opbouw blijven hieronder volledig staan. Terugzetten: haal de pagina uit PAUZE,
+# zet ze terug in "nav" (C, drie talen) en in INDEX_PAGES, en verwijder de 302-regels in public/_redirects.
+PAUZE = {"verhaal", "aanpak"}
+
+
 def url(page, L):
+    if page in PAUZE:
+        return "/" + PAD["home"][L]
     return "/" + PAD[page][L]
 
 
@@ -51,7 +59,7 @@ def bestand(page, L):
 C = {  # gedeelde teksten
  "nl": {"slot": "Plan je event met Opperdash", "skip": "Naar de inhoud", "menu_open": "Menu openen", "menu_dicht": "Menu sluiten", "hoofdmenu": "Hoofdmenu", "mobiel": "Mobiel menu",
         "logo": "Opperdash, naar de startpagina", "door": "door", "taal": "Taal kiezen",
-        "nav": [("verhaal", "Mijn verhaal"), ("catering", "Focaccia"), ("aanpak", "Mijn aanpak")],
+        "nav": [("catering", "Focaccia"), ("cases", "Cases")],
         "band": "• Whole foods • Verse kruiden • Levendig",
         "f_tag": "Focaccialunch voor bedrijven en events, vanuit Leuven.", "f_aanbod": "Aanbod", "f_links": [("catering", "Focaccialunch"), ("cases", "Cases"), ("faq", "Veelgestelde vragen")], "f_volg": "Volg Opperdash", "f_contact": "Contact",
         "f_off": "Offerte aanvragen", "knop_off": "Gratis offerte", "op": "Opperdash op",
@@ -61,7 +69,7 @@ C = {  # gedeelde teksten
         "tb_cases": "Cases", "tb_faq": "Meest gestelde vragen", "tb_label": "Extra menu"},
  "en": {"slot": "Plan your event with Opperdash", "skip": "Skip to content", "menu_open": "Open menu", "menu_dicht": "Close menu", "hoofdmenu": "Main menu", "mobiel": "Mobile menu",
         "logo": "Opperdash, go to the home page", "door": "by", "taal": "Choose language",
-        "nav": [("verhaal", "My story"), ("catering", "Focaccia"), ("aanpak", "How I work")],
+        "nav": [("catering", "Focaccia"), ("cases", "Cases")],
         "band": "• Whole foods • Fresh herbs • Vibrant",
         "f_tag": "Focaccia lunches for companies and events, from Leuven.", "f_aanbod": "What I offer", "f_links": [("catering", "Focaccia lunch"), ("cases", "Cases"), ("faq", "FAQ")], "f_volg": "Follow Opperdash", "f_contact": "Contact",
         "f_off": "Request a quote", "knop_off": "Free quote", "op": "Opperdash on",
@@ -71,7 +79,7 @@ C = {  # gedeelde teksten
         "tb_cases": "Cases", "tb_faq": "Frequently asked questions", "tb_label": "Extra menu"},
  "fr": {"slot": "Organisez votre événement avec Opperdash", "skip": "Aller au contenu", "menu_open": "Ouvrir le menu", "menu_dicht": "Fermer le menu", "hoofdmenu": "Menu principal", "mobiel": "Menu mobile",
         "logo": "Opperdash, retour à l’accueil", "door": "par", "taal": "Choisir la langue",
-        "nav": [("verhaal", "Mon histoire"), ("catering", "Focaccia"), ("aanpak", "Mon approche")],
+        "nav": [("catering", "Focaccia"), ("cases", "Références")],
         "band": "• Produits bruts • Herbes fraîches • Plein de vie",
         "f_tag": "Lunch focaccia pour entreprises et événements, depuis Louvain.", "f_aanbod": "L’offre", "f_links": [("catering", "Lunch focaccia"), ("cases", "Références"), ("faq", "Questions fréquentes")], "f_volg": "Suivre Opperdash", "f_contact": "Contact",
         "f_off": "Demander un devis", "knop_off": "Devis gratuit", "op": "Opperdash sur",
@@ -315,6 +323,8 @@ def met_punt(html):
 
 
 def pagina(page, L, titel, beschrijving, inhoud, index=True, schema=None, ogbeeld="og-opperdash.jpg", hero=None, ogalt="Opperdash: mediterraan geïnspireerde catering"):
+    if page in PAUZE:
+        return
     canon = SITE + url(page, L)
     robots = '<meta name="robots" content="index, follow, max-image-preview:large">' if index else '<meta name="robots" content="noindex">'
     alt_links = ""
@@ -1603,7 +1613,7 @@ for L in TALEN:
 </section>''', schema=[breadcrumbs("faq", L, t["crumb"]), faq_schema(alle)])
 
 # ============================================================ SITEMAP
-INDEX_PAGES = ["home", "catering", "aanpak", "verhaal", "faq", "contact", "off_cat"]
+INDEX_PAGES = ["home", "catering", "faq", "contact", "off_cat"]
 if any(c["publiceren"] for c in CASES_LIJST + KORTE_CASES):
     INDEX_PAGES += ["cases"] +["case_" + c["id"] for c in CASES_LIJST if c["publiceren"]]
 prio = {"home": "1.0", "catering": "0.9", "cases": "0.7"}
