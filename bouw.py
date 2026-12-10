@@ -35,10 +35,12 @@ HTML_LANG = {"nl": "nl-BE", "en": "en", "fr": "fr-BE"}
 OG_LOCALE = {"nl": "nl_BE", "en": "en_GB", "fr": "fr_BE"}
 
 
-# Voorlopig niet online (Elias, 10/12/2026): Mijn verhaal en Mijn aanpak, tot er nieuwe foto's zijn.
+# Voorlopig niet online (Elias, 10/12/2026): Mijn verhaal, Mijn aanpak en de focacciapagina ("catering"),
+# tot er nieuwe foto's zijn. Herstelpunten in git: tag bewaard-volledig-2026-12-10 (alle pagina's) en
+# bewaard-live-2026-12-10 (de site zoals ze toen live stond).
 # De teksten en opbouw blijven hieronder volledig staan. Terugzetten: haal de pagina uit PAUZE,
 # zet ze terug in "nav" (C, drie talen) en in INDEX_PAGES, en verwijder de 302-regels in public/_redirects.
-PAUZE = {"verhaal", "aanpak"}
+PAUZE = {"verhaal", "aanpak", "catering"}
 
 
 def url(page, L):
@@ -59,9 +61,9 @@ def bestand(page, L):
 C = {  # gedeelde teksten
  "nl": {"slot": "Plan je event met Opperdash", "skip": "Naar de inhoud", "menu_open": "Menu openen", "menu_dicht": "Menu sluiten", "hoofdmenu": "Hoofdmenu", "mobiel": "Mobiel menu",
         "logo": "Opperdash, naar de startpagina", "door": "door", "taal": "Taal kiezen",
-        "nav": [("catering", "Focaccia"), ("cases", "Cases")],
+        "nav": [("cases", "Cases"), ("faq", "Veelgestelde vragen")],
         "band": "• Whole foods • Verse kruiden • Levendig",
-        "f_tag": "Focaccialunch voor bedrijven en events, vanuit Leuven.", "f_aanbod": "Aanbod", "f_links": [("catering", "Focaccialunch"), ("cases", "Cases"), ("faq", "Veelgestelde vragen")], "f_volg": "Volg Opperdash", "f_contact": "Contact",
+        "f_tag": "Focaccialunch voor bedrijven en events, vanuit Leuven.", "f_aanbod": "Aanbod", "f_links": [("cases", "Cases"), ("faq", "Veelgestelde vragen")], "f_volg": "Volg Opperdash", "f_contact": "Contact",
         "f_off": "Offerte aanvragen", "knop_off": "Gratis offerte", "op": "Opperdash op",
         "home": "Home", "boek_cat": "Vraag een offerte aan", "verstuur": "Verstuur", "niet_invullen": "Niet invullen:",
         "ck_tekst": "Ik gebruik analytische cookies (Google Analytics) om te zien hoe bezoekers deze site gebruiken. Zo kan ik ze verbeteren. Ga je akkoord?",
@@ -69,9 +71,9 @@ C = {  # gedeelde teksten
         "tb_cases": "Cases", "tb_faq": "Meest gestelde vragen", "tb_label": "Extra menu"},
  "en": {"slot": "Plan your event with Opperdash", "skip": "Skip to content", "menu_open": "Open menu", "menu_dicht": "Close menu", "hoofdmenu": "Main menu", "mobiel": "Mobile menu",
         "logo": "Opperdash, go to the home page", "door": "by", "taal": "Choose language",
-        "nav": [("catering", "Focaccia"), ("cases", "Cases")],
+        "nav": [("cases", "Cases"), ("faq", "FAQ")],
         "band": "• Whole foods • Fresh herbs • Vibrant",
-        "f_tag": "Focaccia lunches for companies and events, from Leuven.", "f_aanbod": "What I offer", "f_links": [("catering", "Focaccia lunch"), ("cases", "Cases"), ("faq", "FAQ")], "f_volg": "Follow Opperdash", "f_contact": "Contact",
+        "f_tag": "Focaccia lunches for companies and events, from Leuven.", "f_aanbod": "What I offer", "f_links": [("cases", "Cases"), ("faq", "FAQ")], "f_volg": "Follow Opperdash", "f_contact": "Contact",
         "f_off": "Request a quote", "knop_off": "Free quote", "op": "Opperdash on",
         "home": "Home", "boek_cat": "Request a quote", "verstuur": "Send", "niet_invullen": "Do not fill in:",
         "ck_tekst": "I use analytics cookies (Google Analytics) to see how visitors use this site, so I can improve it. Do you agree?",
@@ -79,9 +81,9 @@ C = {  # gedeelde teksten
         "tb_cases": "Cases", "tb_faq": "Frequently asked questions", "tb_label": "Extra menu"},
  "fr": {"slot": "Organisez votre événement avec Opperdash", "skip": "Aller au contenu", "menu_open": "Ouvrir le menu", "menu_dicht": "Fermer le menu", "hoofdmenu": "Menu principal", "mobiel": "Menu mobile",
         "logo": "Opperdash, retour à l’accueil", "door": "par", "taal": "Choisir la langue",
-        "nav": [("catering", "Focaccia"), ("cases", "Références")],
+        "nav": [("cases", "Références"), ("faq", "Questions fréquentes")],
         "band": "• Produits bruts • Herbes fraîches • Plein de vie",
-        "f_tag": "Lunch focaccia pour entreprises et événements, depuis Louvain.", "f_aanbod": "L’offre", "f_links": [("catering", "Lunch focaccia"), ("cases", "Références"), ("faq", "Questions fréquentes")], "f_volg": "Suivre Opperdash", "f_contact": "Contact",
+        "f_tag": "Lunch focaccia pour entreprises et événements, depuis Louvain.", "f_aanbod": "L’offre", "f_links": [("cases", "Références"), ("faq", "Questions fréquentes")], "f_volg": "Suivre Opperdash", "f_contact": "Contact",
         "f_off": "Demander un devis", "knop_off": "Devis gratuit", "op": "Opperdash sur",
         "home": "Accueil", "boek_cat": "Demander un devis", "verstuur": "Envoyer", "niet_invullen": "Ne pas remplir :",
         "ck_tekst": "J’utilise des cookies analytiques (Google Analytics) pour comprendre comment les visiteurs utilisent ce site et l’améliorer. Êtes-vous d’accord ?",
@@ -942,9 +944,9 @@ BEDANKT = {
  "fr": ("Merci pour votre message | Opperdash", "Merci !", "Votre message a bien été envoyé. Je vous recontacte dans les 24 heures.", "Retour à l’accueil"),
 }
 NIETGEVONDEN = {
- "nl": ("Pagina niet gevonden | Opperdash", "Pagina niet gevonden", 'Deze pagina bestaat niet (meer). Bekijk de <a href="/catering">catering</a> of <a href="/contact">neem contact op</a>.', "Ga naar de startpagina"),
- "en": ("Page not found | Opperdash", "Page not found", 'This page does not exist (anymore). Have a look at the <a href="/en/catering">catering</a> or <a href="/en/contact">get in touch</a>.', "Go to the home page"),
- "fr": ("Page introuvable | Opperdash", "Page introuvable", 'Cette page n’existe pas (ou plus). Découvrez le <a href="/fr/traiteur">service traiteur</a> ou <a href="/fr/contact">contactez-moi</a>.', "Retour à l’accueil"),
+ "nl": ("Pagina niet gevonden | Opperdash", "Pagina niet gevonden", 'Deze pagina bestaat niet (meer). Bekijk de <a href="/cases/">cases</a> of <a href="/contact">neem contact op</a>.', "Ga naar de startpagina"),
+ "en": ("Page not found | Opperdash", "Page not found", 'This page does not exist (anymore). Have a look at the <a href="/en/cases/">cases</a> or <a href="/en/contact">get in touch</a>.', "Go to the home page"),
+ "fr": ("Page introuvable | Opperdash", "Page introuvable", 'Cette page n’existe pas (ou plus). Découvrez les <a href="/fr/references/">références</a> ou <a href="/fr/contact">contactez-moi</a>.', "Retour à l’accueil"),
 }
 for L in TALEN:
     ti, h, p, k = BEDANKT[L]
@@ -1215,7 +1217,7 @@ for L in TALEN:
     <h1 class="visueel-verborgen">{t["h1"]}</h1>
     <p class="hero__kop">{t["k1"]}</p>
     <div class="knoppen">
-      <a class="knop knop--groen knop--klein" href="{url("catering", L)}">{t["b_cat"]}</a>
+      <a class="knop knop--groen knop--klein" href="{url("off_cat", L)}">{C[L]["knop_off"]}</a>
       <a class="knop knop--accent knop--klein" href="{url("cases", L)}">{AANPAK[L]["c_knop"]}</a>
     </div>
   </div>
@@ -1613,7 +1615,7 @@ for L in TALEN:
 </section>''', schema=[breadcrumbs("faq", L, t["crumb"]), faq_schema(alle)])
 
 # ============================================================ SITEMAP
-INDEX_PAGES = ["home", "catering", "faq", "contact", "off_cat"]
+INDEX_PAGES = ["home", "faq", "contact", "off_cat"]
 if any(c["publiceren"] for c in CASES_LIJST + KORTE_CASES):
     INDEX_PAGES += ["cases"] +["case_" + c["id"] for c in CASES_LIJST if c["publiceren"]]
 prio = {"home": "1.0", "catering": "0.9", "cases": "0.7"}
