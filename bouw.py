@@ -35,18 +35,7 @@ HTML_LANG = {"nl": "nl-BE", "en": "en", "fr": "fr-BE"}
 OG_LOCALE = {"nl": "nl_BE", "en": "en_GB", "fr": "fr_BE"}
 
 
-# Sinds 10/12/2026 is de site één landingspagina rond de focaccia (Elias). Deze pagina's worden niet meer
-# geschreven; een link ernaar komt uit op de landingspagina, bij het passende blok.
-WEG = {"catering": "#focaccia", "aanpak": "#aanpak", "faq": "#vragen", "cases": "", "verhaal": ""}
-
-
-def is_weg(page):
-    return page in WEG or page.startswith("case_")
-
-
 def url(page, L):
-    if is_weg(page):
-        return "/" + PAD["home"][L] + WEG.get(page, "")
     return "/" + PAD[page][L]
 
 
@@ -62,9 +51,9 @@ def bestand(page, L):
 C = {  # gedeelde teksten
  "nl": {"slot": "Plan je event met Opperdash", "skip": "Naar de inhoud", "menu_open": "Menu openen", "menu_dicht": "Menu sluiten", "hoofdmenu": "Hoofdmenu", "mobiel": "Mobiel menu",
         "logo": "Opperdash, naar de startpagina", "door": "door", "taal": "Taal kiezen",
-        "nav": [("catering", "Focaccia"), ("aanpak", "Mijn aanpak"), ("faq", "Veelgestelde vragen")],
+        "nav": [("verhaal", "Mijn verhaal"), ("catering", "Focaccia"), ("aanpak", "Mijn aanpak")],
         "band": "• Whole foods • Verse kruiden • Levendig",
-        "f_tag": "Focaccialunch voor bedrijven en events, vanuit Leuven.", "f_aanbod": "Aanbod", "f_links": [("catering", "Focaccialunch"), ("aanpak", "Mijn aanpak"), ("faq", "Veelgestelde vragen")], "f_volg": "Volg Opperdash", "f_contact": "Contact",
+        "f_tag": "Focaccialunch voor bedrijven en events, vanuit Leuven.", "f_aanbod": "Aanbod", "f_links": [("catering", "Focaccialunch"), ("cases", "Cases"), ("faq", "Veelgestelde vragen")], "f_volg": "Volg Opperdash", "f_contact": "Contact",
         "f_off": "Offerte aanvragen", "knop_off": "Gratis offerte", "op": "Opperdash op",
         "home": "Home", "boek_cat": "Vraag een offerte aan", "verstuur": "Verstuur", "niet_invullen": "Niet invullen:",
         "ck_tekst": "Ik gebruik analytische cookies (Google Analytics) om te zien hoe bezoekers deze site gebruiken. Zo kan ik ze verbeteren. Ga je akkoord?",
@@ -72,9 +61,9 @@ C = {  # gedeelde teksten
         "tb_cases": "Cases", "tb_faq": "Meest gestelde vragen", "tb_label": "Extra menu"},
  "en": {"slot": "Plan your event with Opperdash", "skip": "Skip to content", "menu_open": "Open menu", "menu_dicht": "Close menu", "hoofdmenu": "Main menu", "mobiel": "Mobile menu",
         "logo": "Opperdash, go to the home page", "door": "by", "taal": "Choose language",
-        "nav": [("catering", "Focaccia"), ("aanpak", "How I work"), ("faq", "FAQ")],
+        "nav": [("verhaal", "My story"), ("catering", "Focaccia"), ("aanpak", "How I work")],
         "band": "• Whole foods • Fresh herbs • Vibrant",
-        "f_tag": "Focaccia lunches for companies and events, from Leuven.", "f_aanbod": "What I offer", "f_links": [("catering", "Focaccia lunch"), ("aanpak", "How I work"), ("faq", "FAQ")], "f_volg": "Follow Opperdash", "f_contact": "Contact",
+        "f_tag": "Focaccia lunches for companies and events, from Leuven.", "f_aanbod": "What I offer", "f_links": [("catering", "Focaccia lunch"), ("cases", "Cases"), ("faq", "FAQ")], "f_volg": "Follow Opperdash", "f_contact": "Contact",
         "f_off": "Request a quote", "knop_off": "Free quote", "op": "Opperdash on",
         "home": "Home", "boek_cat": "Request a quote", "verstuur": "Send", "niet_invullen": "Do not fill in:",
         "ck_tekst": "I use analytics cookies (Google Analytics) to see how visitors use this site, so I can improve it. Do you agree?",
@@ -82,9 +71,9 @@ C = {  # gedeelde teksten
         "tb_cases": "Cases", "tb_faq": "Frequently asked questions", "tb_label": "Extra menu"},
  "fr": {"slot": "Organisez votre événement avec Opperdash", "skip": "Aller au contenu", "menu_open": "Ouvrir le menu", "menu_dicht": "Fermer le menu", "hoofdmenu": "Menu principal", "mobiel": "Menu mobile",
         "logo": "Opperdash, retour à l’accueil", "door": "par", "taal": "Choisir la langue",
-        "nav": [("catering", "Focaccia"), ("aanpak", "Mon approche"), ("faq", "Questions fréquentes")],
+        "nav": [("verhaal", "Mon histoire"), ("catering", "Focaccia"), ("aanpak", "Mon approche")],
         "band": "• Produits bruts • Herbes fraîches • Plein de vie",
-        "f_tag": "Lunch focaccia pour entreprises et événements, depuis Louvain.", "f_aanbod": "L’offre", "f_links": [("catering", "Lunch focaccia"), ("aanpak", "Mon approche"), ("faq", "Questions fréquentes")], "f_volg": "Suivre Opperdash", "f_contact": "Contact",
+        "f_tag": "Lunch focaccia pour entreprises et événements, depuis Louvain.", "f_aanbod": "L’offre", "f_links": [("catering", "Lunch focaccia"), ("cases", "Références"), ("faq", "Questions fréquentes")], "f_volg": "Suivre Opperdash", "f_contact": "Contact",
         "f_off": "Demander un devis", "knop_off": "Devis gratuit", "op": "Opperdash sur",
         "home": "Accueil", "boek_cat": "Demander un devis", "verstuur": "Envoyer", "niet_invullen": "Ne pas remplir :",
         "ck_tekst": "J’utilise des cookies analytiques (Google Analytics) pour comprendre comment les visiteurs utilisent ce site et l’améliorer. Êtes-vous d’accord ?",
@@ -107,7 +96,7 @@ ORG_DESC = {
 
 def org(L):
     return {"@type": "FoodEstablishment", "@id": ORG_ID, "name": "Opperdash", "url": SITE + "/",
-            "logo": SITE + "/assets/img/og-opperdash.jpg", "image": SITE + "/assets/img/focaccia-hero.webp",
+            "logo": SITE + "/assets/img/og-opperdash.jpg", "image": SITE + "/assets/img/catering-sfeer.webp",
             "description": ORG_DESC[L], "email": "elias@opperdash.be", "telephone": "+32470326332",
             "address": {"@type": "PostalAddress", "addressLocality": "Leuven", "addressCountry": "BE"},
             "servesCuisine": ["Mediterranean"], "founder": {"@type": "Person", "name": "Elias Nys"},
@@ -149,7 +138,7 @@ def header(page, L):
     c = C[L]
     huidig = lambda p: ' aria-current="page"' if p == page else ""
     links = "".join(f'<a href="{url(p, L)}"{huidig(p)}>{lab}</a>' for p, lab in c["nav"])
-    extra = f'<a href="{url("contact", L)}"{huidig("contact")}>Contact</a>'
+    extra = f'<a href="{url("faq", L)}"{huidig("faq")}>{c["tb_faq"]}</a><a href="{url("contact", L)}"{huidig("contact")}>Contact</a>'
     return f'''<a class="skip" href="#inhoud">{c["skip"]}</a>
 <header class="header">
   <div class="header__binnen">
@@ -326,8 +315,6 @@ def met_punt(html):
 
 
 def pagina(page, L, titel, beschrijving, inhoud, index=True, schema=None, ogbeeld="og-opperdash.jpg", hero=None, ogalt="Opperdash: mediterraan geïnspireerde catering"):
-    if is_weg(page):
-        return
     canon = SITE + url(page, L)
     robots = '<meta name="robots" content="index, follow, max-image-preview:large">' if index else '<meta name="robots" content="noindex">'
     alt_links = ""
@@ -417,7 +404,7 @@ HOME = {
     p4="Een bedrijfslunch, opleidingsdag of teamevent: ik kom ter plaatse met verse focaccia, dek de tafel en ruim achteraf alles op.",
     alt_bedr="Gerecht met mediterrane invloeden op een keramisch bord", b_cat="Focaccia",
     alt_k_cat="Bruschetta met tomaat en verse basilicum op keramiek, van het buffet van Opperdash", k_cat="Belegd met Parmaham en comté van 18 maanden."),
- "en": dict(titel="Opperdash | Focaccia lunch for companies, from Leuven",
+ "en": dict(titel="Opperdash | Mediterranean-inspired catering from Leuven",
     desc="Focaccia lunches for company lunches, training days and team events. Nourishing focaccia, baked on the day itself, with Mediterranean fillings.",
     h1="Opperdash: Mediterranean-inspired focaccia lunches for companies and events, from Leuven, Belgium",
     alt_tuin="Chef Elias Nys smelling fresh thyme in a sunny garden",
@@ -433,7 +420,7 @@ HOME = {
     p4="A company lunch, training day or team event: I come to your venue with fresh focaccia, set the table and clear everything away afterwards.",
     alt_bedr="Dish with Mediterranean influences on a ceramic plate", b_cat="Focaccia",
     alt_k_cat="Bruschetta with tomato and fresh basil on ceramic, from the Opperdash buffet", k_cat="Filled with Parma ham and 18-month Comté."),
- "fr": dict(titel="Opperdash | Lunch focaccia pour entreprises, depuis Louvain",
+ "fr": dict(titel="Opperdash | Traiteur d’inspiration méditerranéenne depuis Louvain",
     desc="Lunch focaccia pour lunchs d’entreprise, journées de formation et événements d’équipe. Focaccia nourrissante, cuite le jour même et garnie à la méditerranéenne.",
     h1="Opperdash : lunch focaccia d’inspiration méditerranéenne pour entreprises et événements, depuis Louvain",
     alt_tuin="Le chef Elias Nys sent du thym frais dans un jardin ensoleillé",
@@ -456,7 +443,7 @@ HOME = {
 CAT = {
  "nl": dict(titel="Focaccialunch voor bedrijven | Opperdash",
     desc="Een focaccialunch voor je team, opleidingsdag of bedrijfsevent. Voedzame focaccia, op de dag zelf gebakken en belegd met Parmaham en comté van 18 maanden.",
-    crumb="Focaccia", alt_hero="Open focaccia met basilicumpesto, Parmaham, komkommer en rucola op een houten plank",
+    crumb="Focaccia", alt_hero="Bruschetta met tomaat en verse basilicum op keramiek, van het buffet van Opperdash",
     h1="Focaccia<br>voor je team", lead="Voedzame focaccia, mediterraan geïnspireerd en op de dag zelf gebakken. Klaar wanneer je team pauze neemt.",
     k1="Focaccialunch",
     p1=["De focaccia wordt op de dag zelf gebakken. Ik beleg ze met Parmaham en comté van 18 maanden, huisbereide pesto’s en gepekelde groenten.",
@@ -473,7 +460,7 @@ CAT = {
     svc="Focaccialunch voor bedrijven", svc_desc="Focaccialunch voor bedrijven en events: voedzame focaccia, op de dag zelf gebakken en belegd met Parmaham en comté van 18 maanden."),
  "en": dict(titel="Focaccia lunch for companies | Opperdash",
     desc="A focaccia lunch for your team, training day or company event. Nourishing focaccia, baked on the day itself and filled with Parma ham and 18-month Comté.",
-    crumb="Focaccia", alt_hero="Open focaccia with basil pesto, Parma ham, cucumber and rocket on a wooden board",
+    crumb="Focaccia", alt_hero="Bruschetta with tomato and fresh basil on ceramic, from the Opperdash buffet",
     h1="Focaccia<br>for your team", lead="Nourishing, Mediterranean-inspired focaccia, baked on the day itself. Ready when your team takes a break.",
     k1="Focaccia lunch",
     p1=["The focaccia is baked on the day itself. I fill it with Parma ham and 18-month Comté, homemade pestos and pickled vegetables.",
@@ -490,7 +477,7 @@ CAT = {
     svc="Focaccia lunch for companies", svc_desc="Focaccia lunches for companies and events: nourishing focaccia, baked on the day itself and filled with Parma ham and 18-month Comté."),
  "fr": dict(titel="Lunch focaccia pour entreprises | Opperdash",
     desc="Un lunch focaccia pour votre équipe, journée de formation ou événement d’entreprise. Focaccia nourrissante, cuite le jour même et garnie de jambon de Parme et de comté affiné 18 mois.",
-    crumb="Focaccia", alt_hero="Focaccia ouverte au pesto de basilic, jambon de Parme, concombre et roquette sur une planche en bois",
+    crumb="Focaccia", alt_hero="Bruschetta à la tomate et au basilic frais sur céramique, du buffet Opperdash",
     h1="La focaccia<br>pour votre équipe", lead="Une focaccia nourrissante, d’inspiration méditerranéenne, cuite le jour même. Prête quand votre équipe fait une pause.",
     k1="Lunch focaccia",
     p1=["La focaccia est cuite le jour même. Je la garnis de jambon de Parme et de comté affiné 18 mois, de pestos maison et de légumes au vinaigre.",
@@ -510,7 +497,7 @@ for L in TALEN:
     t = CAT[L]
     pagina("catering", L, t["titel"], t["desc"], f'''
 <section class="hero">
-  {img("focaccia-hero.webp", t["alt_hero"], 2400, 1600, lazy=False)}
+  {img("catering-sfeer.webp", t["alt_hero"], 2312, 1535, lazy=False)}
   <div class="container"><div class="hero__tekst">
     <h1>{t["h1"]}</h1>
     <p>{t["lead"]}</p>
@@ -544,7 +531,7 @@ for L in TALEN:
   </div>
 </section>
 {slotband(L)}
-''', hero="focaccia-hero.webp", ogbeeld="og-focaccia.jpg", ogalt=t["alt_hero"],
+''', hero="catering-sfeer.webp", ogbeeld="og-catering.jpg", ogalt=t["alt_hero"],
        schema=[breadcrumbs("catering", L, t["crumb"]), faq_schema(t["faq"]),
                {"@type": "Service", "name": t["svc"], "serviceType": "Catering", "provider": {"@id": ORG_ID},
                 "areaServed": {"@type": "Country", "name": "Belgium"}, "description": t["svc_desc"]}])
@@ -1179,56 +1166,42 @@ HOME_CASES = {"nl": "Voor wie ik kookte", "en": "Who I cooked for", "fr": "Pour 
 for L in TALEN:
     t = HOME[L]
     vert = f'<figcaption class="citaat__noot">{t["vertaald"]}</figcaption>' if t["vertaald"] else ""
-    f, a = CAT[L], AANPAK[L]
-    stappen = "".join(f'<li class="stap"><span class="stap__nr" aria-hidden="true">{i}</span><h3>{x}</h3><p>{y}</p></li>'
-                      for i, (x, y) in enumerate(a["stappen"], 1))
+    home_cases = "".join(f'''
+      <article class="kookte__item">
+        <a class="kookte__beeld" href="{url("cases", L)}" tabindex="-1" aria-hidden="true">{img(k["beeld"][0], k[L]["alt"], k["beeld"][1], k["beeld"][2], sizes="(max-width: 800px) 100vw, 33vw")}</a>
+        <h3><a href="{url("cases", L)}">{k[L]["naam"]}</a></h3>
+        <p>{k[L]["meta"]}</p>
+      </article>''' for k in [k for k in KORTE_CASES if k["publiceren"]][:3])
     pagina("home", L, t["titel"], t["desc"], f'''
-<section class="hero">
-  {img("focaccia-hero.webp", f["alt_hero"], 2400, 1600, lazy=False)}
+<section class="hero hero--home">
+  {img("home-elias-tuin.webp", t["alt_tuin"], 1280, 853, lazy=False)}
   <div class="container hero__tekst">
     <h1 class="visueel-verborgen">{t["h1"]}</h1>
-    <p class="hero__kop">{f["h1"]}.</p>
-    <p>{f["lead"]}</p>
-    <div class="knoppen"><a class="knop knop--groen knop--klein" href="{url("off_cat", L)}">{C[L]["knop_off"]}</a></div>
-  </div>
-</section>
-
-<section class="sectie sectie--linnen anker" id="focaccia">
-  <div class="container tekstblok">
-      <h2>{f["k1"]}</h2>
-      {"".join(f"<p>{p}</p>" for p in f["p1"])}
-      <div class="knoppen"><a class="knop knop--salie knop--klein" href="{url("off_cat", L)}">{C[L]["boek_cat"]}</a></div>
-  </div>
-</section>
-
-<section class="sectie sectie--split sectie--zand">
-  <div class="duo">
-    <div class="duo__tekst">
-      <h2 class="zwaar">{f["k3"]}</h2>
-      {"".join(f"<p>{p}</p>" for p in f["p3"])}
-      <div class="knoppen"><a class="knop knop--vol knop--klein" href="{url("off_cat", L)}">{C[L]["boek_cat"]}</a></div>
+    <p class="hero__kop">{t["k1"]}</p>
+    <div class="knoppen">
+      <a class="knop knop--groen knop--klein" href="{url("catering", L)}">{t["b_cat"]}</a>
+      <a class="knop knop--accent knop--klein" href="{url("cases", L)}">{AANPAK[L]["c_knop"]}</a>
     </div>
-    <div class="duo__beeld">{img("home-focaccia-hand.webp", f["alt_beeld"], 1500, 2000, sizes="(max-width: 800px) 100vw, 50vw")}</div>
   </div>
 </section>
 
-<section class="sectie sectie--eco anker" id="aanpak">
-  <div class="container midden">
-    <h2 class="kop-groot">{a["k1"]}</h2>
-    <ol class="stappen">{stappen}</ol>
-    <a class="knop knop--groen stappen__knop" href="{url("off_cat", L)}">{C[L]["boek_cat"]}</a>
+<section class="sectie sectie--linnen">
+  <div class="container kopblok">
+    <h2 class="kop-groot">{t["k_seizoen"]}</h2>
+    <div class="kopblok__tekst">{"".join(f"<p>{p}</p>" for p in t["p1"])}</div>
   </div>
 </section>
 
 <section class="sectie sectie--split">
   <div class="duo">
-    <div class="duo__beeld duo__beeld--boven">{img("home-elias-tuin.webp", t["alt_tuin"], 1280, 853, sizes="(max-width: 800px) 100vw, 50vw")}</div>
+    <div class="duo__beeld">{img("home-gerecht.webp", t["alt_visie"], 2000, 1333,sizes="(max-width: 800px) 100vw, 50vw")}</div>
     <div class="duo__tekst">
-      <h2>{t["k_seizoen"]}</h2>
-      {"".join(f"<p>{p}</p>" for p in t["p1"])}
+      <h2>{t["k2"]}</h2>
+      {"".join(f"<p>{p}</p>" for p in t["p2"])}
     </div>
   </div>
 </section>
+
 
 <section class="sectie sectie--eco">
   <div class="container">
@@ -1266,19 +1239,18 @@ for L in TALEN:
   </div>
 </section>
 
-<section class="sectie sectie--linnen anker" id="vragen">
+{keuze_blok(L, "sectie sectie--split sectie--zand")}
+
+<section class="sectie">
   <div class="container">
-    <h2 class="midden">{f["k4"]}</h2>
-    {faq_html(f["faq"])}
+    <h2 class="kop-groot">{HOME_CASES[L]}</h2>
+    <div class="kookte">{home_cases}</div>
+    <div class="knoppen cases-knop"><a class="knop" href="{url("cases", L)}">{AANPAK[L]["c_knop"]}</a></div>
   </div>
 </section>
 {slotband(L)}
-''', hero="focaccia-hero.webp", ogbeeld="og-focaccia.jpg", ogalt=f["alt_hero"],
-           schema=[org(L), {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Opperdash",
-                            "inLanguage": ["nl-BE", "en", "fr-BE"], "publisher": {"@id": ORG_ID}},
-                   faq_schema(f["faq"]),
-                   {"@type": "Service", "name": f["svc"], "serviceType": "Catering", "provider": {"@id": ORG_ID},
-                    "areaServed": {"@type": "Country", "name": "Belgium"}, "description": f["svc_desc"]}])
+''', ogbeeld="og-home.jpg", ogalt=t["alt_tuin"], schema=[org(L), {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Opperdash",
+                      "inLanguage": ["nl-BE", "en", "fr-BE"], "publisher": {"@id": ORG_ID}}])
 
 for c in ZICHTBARE_CASES:
     PAD["case_" + c["id"]] = {L: PAD["cases"][L] + c[L]["slug"] for L in TALEN}
@@ -1591,7 +1563,9 @@ for L in TALEN:
 </section>''', schema=[breadcrumbs("faq", L, t["crumb"]), faq_schema(alle)])
 
 # ============================================================ SITEMAP
-INDEX_PAGES = ["home", "contact", "off_cat"]
+INDEX_PAGES = ["home", "catering", "aanpak", "verhaal", "faq", "contact", "off_cat"]
+if any(c["publiceren"] for c in CASES_LIJST + KORTE_CASES):
+    INDEX_PAGES += ["cases"] +["case_" + c["id"] for c in CASES_LIJST if c["publiceren"]]
 prio = {"home": "1.0", "catering": "0.9", "cases": "0.7"}
 
 # Oude losse cases-pagina's (vóór de cases-map van 20 oktober 2026) opruimen, anders botsen ze met cases/.

@@ -28,6 +28,114 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.opperdash.be/catering</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/catering"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/catering"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/traiteur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/catering"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/en/catering</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/catering"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/catering"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/traiteur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/catering"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/fr/traiteur</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/catering"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/catering"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/traiteur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/catering"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/onze-aanpak</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/onze-aanpak"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/notre-approche"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/onze-aanpak"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/en/how-we-work</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/onze-aanpak"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/notre-approche"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/onze-aanpak"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/fr/notre-approche</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/onze-aanpak"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/notre-approche"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/onze-aanpak"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/ons-verhaal</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/ons-verhaal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/our-story"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/notre-histoire"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/ons-verhaal"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/en/our-story</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/ons-verhaal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/our-story"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/notre-histoire"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/ons-verhaal"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/fr/notre-histoire</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/ons-verhaal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/our-story"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/notre-histoire"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/ons-verhaal"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/veelgestelde-vragen</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/veelgestelde-vragen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/questions-frequentes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/veelgestelde-vragen"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/veelgestelde-vragen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/questions-frequentes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/veelgestelde-vragen"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/fr/questions-frequentes</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/veelgestelde-vragen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/questions-frequentes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/veelgestelde-vragen"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.opperdash.be/contact</loc>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/contact"/>
@@ -80,5 +188,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/offerte-aanvragen-catering"/>
     <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/cases/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/references/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/cases/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/en/cases/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/references/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/cases/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.opperdash.be/fr/references/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://www.opperdash.be/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.opperdash.be/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.opperdash.be/fr/references/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.opperdash.be/cases/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>
