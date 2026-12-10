@@ -88,9 +88,9 @@ SOCIAL = [("instagram", "https://instagram.com/opperdash", "Instagram"),
 
 ORG_ID = SITE + "/#organisatie"
 ORG_DESC = {
-    "nl": "Focaccialunch voor bedrijven en events, met verse focaccia van een Leuvense bakker.",
-    "en": "Focaccia lunches for companies and events, with fresh focaccia from a Leuven bakery.",
-    "fr": "Lunch focaccia pour entreprises et événements, avec une focaccia fraîche d’un boulanger de Louvain.",
+    "nl": "Focaccialunch voor bedrijven en events, met verse focaccia, op de dag zelf gebakken.",
+    "en": "Focaccia lunches for companies and events, with fresh focaccia, baked on the day itself.",
+    "fr": "Lunch focaccia pour entreprises et événements, avec une focaccia fraîche, cuite le jour même.",
 }
 
 
@@ -389,12 +389,12 @@ def pagina(page, L, titel, beschrijving, inhoud, index=True, schema=None, ogbeel
 # ============================================================ HOME
 HOME = {
  "nl": dict(titel="Opperdash | Focaccialunch voor bedrijven, vanuit Leuven",
-    desc="Focaccialunch voor bedrijfslunches, opleidingsdagen en teamevents. Verse focaccia van een Leuvense bakker, mediterraan belegd.",
+    desc="Focaccialunch voor bedrijfslunches, opleidingsdagen en teamevents. Voedzame focaccia, op de dag zelf gebakken en mediterraan belegd.",
     h1="Opperdash: mediterraan geïnspireerde focaccialunch voor bedrijven en events, vanuit Leuven",
     alt_tuin="Chef Elias Nys ruikt aan verse tijm in een zonnige tuin",
     k1="Persoonlijk.<br>Voedend.<br>Mediterraan.", k_seizoen="Welkom bij Opperdash",
     p1=["Mijn naam is Elias. Ik ben chef en oprichter van Opperdash. Ik verzorg mediterraan geïnspireerde focaccialunches voor bedrijven.",
-        "Ik werk met pure producten en met leveranciers uit Leuven, zoals Zout Bakery, Vishandel Wouters en Elsen Kaasambacht."],
+        "Ik werk met pure producten en met leveranciers uit Leuven, zoals Vishandel Wouters en Elsen Kaasambacht."],
     alt_visie="Geroosterde perzik met romige kaas, geroosterde amandel en erwtenscheuten in een witte kom van Opperdash", k2="Waarom mediterraan?",
     p2=["Ik heb Opperdash opgericht vanuit een passie voor smaak en gezondheid. Daarom zijn mijn gerechten mediterraan geïnspireerd. Deze keuken staat bekend om zijn verse producten, intense smaken en voedzaamheid."],
     k3="Wat klanten zeggen", functie="CEO van", vertaald="",
@@ -403,14 +403,14 @@ HOME = {
     k4="Focaccialunch voor bedrijven",
     p4="Een bedrijfslunch, opleidingsdag of teamevent: ik kom ter plaatse met verse focaccia, dek de tafel en ruim achteraf alles op.",
     alt_bedr="Gerecht met mediterrane invloeden op een keramisch bord", b_cat="Focaccia",
-    alt_k_cat="Bruschetta met tomaat en verse basilicum op keramiek, van het buffet van Opperdash", k_cat="Met Parmaham, comté of gerookte zalm. Je kiest uit twee formules."),
+    alt_k_cat="Bruschetta met tomaat en verse basilicum op keramiek, van het buffet van Opperdash", k_cat="Belegd met Parmaham en comté van 18 maanden."),
  "en": dict(titel="Opperdash | Mediterranean-inspired catering from Leuven",
-    desc="Focaccia lunches for company lunches, training days and team events. Fresh focaccia from a Leuven bakery, with Mediterranean fillings.",
+    desc="Focaccia lunches for company lunches, training days and team events. Nourishing focaccia, baked on the day itself, with Mediterranean fillings.",
     h1="Opperdash: Mediterranean-inspired focaccia lunches for companies and events, from Leuven, Belgium",
     alt_tuin="Chef Elias Nys smelling fresh thyme in a sunny garden",
     k1="Personal.<br>Nourishing.<br>Mediterranean.", k_seizoen="Welcome to Opperdash",
     p1=["My name is Elias. I am the chef and founder of Opperdash. I cater Mediterranean-inspired focaccia lunches for companies.",
-        "I work with pure produce and with suppliers from Leuven, such as Zout Bakery, Vishandel Wouters and Elsen Kaasambacht."],
+        "I work with pure produce and with suppliers from Leuven, such as Vishandel Wouters and Elsen Kaasambacht."],
     alt_visie="Roasted peach with creamy cheese, toasted almonds and pea shoots in a white Opperdash bowl", k2="Why Mediterranean?",
     p2=["I founded Opperdash out of a passion for flavour and health. That is why my dishes are Mediterranean-inspired. This cuisine is known for its fresh produce, intense flavours and nourishment."],
     k3="What clients say", functie="CEO of", vertaald="Translated from Dutch",
@@ -419,14 +419,14 @@ HOME = {
     k4="Focaccia lunch for companies",
     p4="A company lunch, training day or team event: I come to your venue with fresh focaccia, set the table and clear everything away afterwards.",
     alt_bedr="Dish with Mediterranean influences on a ceramic plate", b_cat="Focaccia",
-    alt_k_cat="Bruschetta with tomato and fresh basil on ceramic, from the Opperdash buffet", k_cat="With Parma ham, Comté or smoked salmon. You choose between two options."),
+    alt_k_cat="Bruschetta with tomato and fresh basil on ceramic, from the Opperdash buffet", k_cat="Filled with Parma ham and 18-month Comté."),
  "fr": dict(titel="Opperdash | Traiteur d’inspiration méditerranéenne depuis Louvain",
-    desc="Lunch focaccia pour lunchs d’entreprise, journées de formation et événements d’équipe. Focaccia fraîche d’un boulanger de Louvain, garnie à la méditerranéenne.",
+    desc="Lunch focaccia pour lunchs d’entreprise, journées de formation et événements d’équipe. Focaccia nourrissante, cuite le jour même et garnie à la méditerranéenne.",
     h1="Opperdash : lunch focaccia d’inspiration méditerranéenne pour entreprises et événements, depuis Louvain",
     alt_tuin="Le chef Elias Nys sent du thym frais dans un jardin ensoleillé",
     k1="Personnel.<br>Nourrissant.<br>Méditerranéen.", k_seizoen="Bienvenue chez Opperdash",
     p1=["Je m’appelle Elias. Je suis chef et fondateur d’Opperdash. Je prépare des lunchs focaccia d’inspiration méditerranéenne pour les entreprises.",
-        "Je travaille des produits purs, avec des fournisseurs de Louvain, comme Zout Bakery, la poissonnerie Wouters et Elsen Kaasambacht."],
+        "Je travaille des produits purs, avec des fournisseurs de Louvain, comme la poissonnerie Wouters et Elsen Kaasambacht."],
     alt_visie="Pêche rôtie au fromage crémeux, amandes grillées et pousses de pois dans un bol blanc d’Opperdash", k2="Pourquoi méditerranéen ?",
     p2=["J’ai fondé Opperdash par passion pour le goût et la santé. C’est pourquoi mes plats sont d’inspiration méditerranéenne. Cette cuisine est connue pour ses produits frais, ses saveurs intenses et son caractère nourrissant."],
     k3="Ce que disent mes clients", functie="CEO de", vertaald="Traduit du néerlandais",
@@ -435,85 +435,66 @@ HOME = {
     k4="Lunch focaccia pour entreprises",
     p4="Un lunch d’entreprise, une journée de formation ou un événement d’équipe : je viens sur place avec une focaccia fraîche, je dresse la table et je range tout ensuite.",
     alt_bedr="Plat aux influences méditerranéennes sur une assiette en céramique", b_cat="Focaccia",
-    alt_k_cat="Bruschetta à la tomate et au basilic frais sur céramique, du buffet Opperdash", k_cat="Au jambon de Parme, au comté ou au saumon fumé. Vous choisissez entre deux formules."),
+    alt_k_cat="Bruschetta à la tomate et au basilic frais sur céramique, du buffet Opperdash", k_cat="Garnie de jambon de Parme et de comté affiné 18 mois."),
 }
 # ============================================================ FOCACCIA (pagina "catering", adressen ongewijzigd)
-# Sinds 09/12/2026 is dit de focacciapagina: twee formules (focaccialunch en deluxe), geen buffet,
-# catering aan tafel of walking dinner meer. Bron: Context/Herpositionering focaccia.md.
+
+
 CAT = {
  "nl": dict(titel="Focaccialunch voor bedrijven | Opperdash",
-    desc="Een focaccialunch voor je team, opleidingsdag of bedrijfsevent. Verse focaccia van Zout Bakery uit Leuven, belegd met Parmaham, comté of gerookte zalm.",
+    desc="Een focaccialunch voor je team, opleidingsdag of bedrijfsevent. Voedzame focaccia, op de dag zelf gebakken en belegd met Parmaham en comté van 18 maanden.",
     crumb="Focaccia", alt_hero="Bruschetta met tomaat en verse basilicum op keramiek, van het buffet van Opperdash",
-    h1="Focaccia<br>voor je team", lead="Verse focaccia van een Leuvense bakker, royaal belegd en klaar wanneer je team pauze neemt.",
-    k1="Drie focaccia’s, het hele jaar",
-    p1=["De focaccia haal ik vers bij Zout Bakery in Leuven. Ik beleg ze zelf, met huisbereide pesto’s en gepekelde groenten.",
-        "Parmaham met basilicumpesto en gepekelde komkommer. Comté met olijvenpesto en gegrilde courgette. Gerookte zalm van Vishandel Wouters met kruidenkaas en venkel.",
+    h1="Focaccia<br>voor je team", lead="Voedzame focaccia, mediterraan geïnspireerd en op de dag zelf gebakken. Klaar wanneer je team pauze neemt.",
+    k1="Focaccialunch",
+    p1=["De focaccia wordt op de dag zelf gebakken. Ik beleg ze met Parmaham en comté van 18 maanden, huisbereide pesto’s en gepekelde groenten.",
         "Ik kom ter plaatse, dek de tafel en ruim achteraf alles op. Je team schuift gewoon aan."],
-    k2="Twee formules",
-    blokken=[("Focaccialunch", "Twee soorten: Parmaham en comté. Twee stukken per persoon."),
-             ("Focaccialunch deluxe", "Drie soorten: Parmaham, comté en gerookte zalm. Drie stukken per persoon.")],
-    kaart_alt=["Een gerecht met mediterrane invloeden in een keramische schaal", "Bruschetta op een bord aan tafel, tussen glazen en gasten"],
-    alt_beeld="Gesneden rundvlees met geroosterde paprika en kruiden op een keramisch bord", k3="Lokaal",
-    p3=["Ik werk met leveranciers uit Leuven. Het brood komt van Zout Bakery, de gerookte zalm van Vishandel Wouters, de koffie en thee van Koffie Onan.",
-        "Zo weet je precies wat er op tafel komt en waar het vandaan komt."],
+    alt_beeld="Een hand houdt twee driehoeken focaccia vast, belegd met Parmaham, komkommer en rucola", k3="Voedzaam en vers",
+    p3=["Ik werk met pure producten: geen additieven, geen geraffineerde olie en geen geraffineerde suiker.",
+        "Bij elke focaccia horen groenten, zoals gepekelde komkommer, gegrilde courgette en rucola."],
     k4="Praktisch",
     faq=[("Wat brengt Opperdash mee?", "De focaccia, serveerplanken, borden, tafellinnen en servetten. Ik bouw op en ruim achteraf alles op."),
          ("Wat heb je nodig op locatie?", "Een tafel voor het buffet. Voor koffie en thee ook een stopcontact."),
          ("Kan je ook dranken voorzien?", "Ja. Huisgemaakte limonade, plat en bruisend water, koffie en thee."),
          ("Hou je rekening met allergieën?", "Ja. Geef allergieën en het definitieve aantal gasten uiterlijk vijf werkdagen voor het event door. Bij elke focaccia staat een kaartje met de allergenen."),
          ("Tot wanneer kan ik het aantal gasten aanpassen?", "Het definitieve aantal gasten geef je uiterlijk vijf werkdagen voor het event door.")],
-    svc="Focaccialunch voor bedrijven", svc_desc="Focaccialunch voor bedrijven en events: verse focaccia van Zout Bakery uit Leuven, belegd met Parmaham, comté of gerookte zalm."),
+    svc="Focaccialunch voor bedrijven", svc_desc="Focaccialunch voor bedrijven en events: voedzame focaccia, op de dag zelf gebakken en belegd met Parmaham en comté van 18 maanden."),
  "en": dict(titel="Focaccia lunch for companies | Opperdash",
-    desc="A focaccia lunch for your team, training day or company event. Fresh focaccia from Zout Bakery in Leuven, filled with Parma ham, Comté or smoked salmon.",
+    desc="A focaccia lunch for your team, training day or company event. Nourishing focaccia, baked on the day itself and filled with Parma ham and 18-month Comté.",
     crumb="Focaccia", alt_hero="Bruschetta with tomato and fresh basil on ceramic, from the Opperdash buffet",
-    h1="Focaccia<br>for your team", lead="Fresh focaccia from a Leuven bakery, generously filled and ready when your team takes a break.",
-    k1="Three focaccias, all year round",
-    p1=["I pick up the focaccia fresh from Zout Bakery in Leuven. I fill it myself, with homemade pestos and pickled vegetables.",
-        "Parma ham with basil pesto and pickled cucumber. Comté with olive pesto and grilled courgette. Smoked salmon from Vishandel Wouters with herb cheese and fennel.",
+    h1="Focaccia<br>for your team", lead="Nourishing, Mediterranean-inspired focaccia, baked on the day itself. Ready when your team takes a break.",
+    k1="Focaccia lunch",
+    p1=["The focaccia is baked on the day itself. I fill it with Parma ham and 18-month Comté, homemade pestos and pickled vegetables.",
         "I come to your venue, set the table and clear everything away afterwards. Your team simply helps itself."],
-    k2="Two options",
-    blokken=[("Focaccia lunch", "Two kinds: Parma ham and Comté. Two pieces per person."),
-             ("Focaccia lunch deluxe", "Three kinds: Parma ham, Comté and smoked salmon. Three pieces per person.")],
-    kaart_alt=["A dish with Mediterranean influences in a ceramic bowl", "Bruschetta on a plate at the table, between glasses and guests"],
-    alt_beeld="Sliced beef with roasted peppers and herbs on a ceramic plate", k3="Local",
-    p3=["I work with suppliers from Leuven. The bread comes from Zout Bakery, the smoked salmon from Vishandel Wouters, the coffee and tea from Koffie Onan.",
-        "So you know exactly what is on the table and where it comes from."],
+    alt_beeld="A hand holding two triangles of focaccia filled with Parma ham, cucumber and rocket", k3="Nourishing and fresh",
+    p3=["I work with pure produce: no additives, no refined oil and no refined sugar.",
+        "Every focaccia comes with vegetables, such as pickled cucumber, grilled courgette and rocket."],
     k4="Practical",
     faq=[("What does Opperdash bring?", "The focaccia, serving boards, plates, table linen and napkins. I set up and clear everything away afterwards."),
          ("What do you need on site?", "A table for the buffet. For coffee and tea, a power socket as well."),
          ("Can you provide drinks?", "Yes. Homemade lemonade, still and sparkling water, coffee and tea."),
          ("Do you take allergies into account?", "Yes. Let me know about allergies and the final number of guests at least five working days before the event. Every focaccia has a label listing the allergens."),
          ("Until when can I change the number of guests?", "Please confirm the final number of guests no later than five working days before the event.")],
-    svc="Focaccia lunch for companies", svc_desc="Focaccia lunches for companies and events: fresh focaccia from Zout Bakery in Leuven, filled with Parma ham, Comté or smoked salmon."),
+    svc="Focaccia lunch for companies", svc_desc="Focaccia lunches for companies and events: nourishing focaccia, baked on the day itself and filled with Parma ham and 18-month Comté."),
  "fr": dict(titel="Lunch focaccia pour entreprises | Opperdash",
-    desc="Un lunch focaccia pour votre équipe, journée de formation ou événement d’entreprise. Focaccia fraîche de Zout Bakery à Louvain, garnie de jambon de Parme, de comté ou de saumon fumé.",
+    desc="Un lunch focaccia pour votre équipe, journée de formation ou événement d’entreprise. Focaccia nourrissante, cuite le jour même et garnie de jambon de Parme et de comté affiné 18 mois.",
     crumb="Focaccia", alt_hero="Bruschetta à la tomate et au basilic frais sur céramique, du buffet Opperdash",
-    h1="La focaccia<br>pour votre équipe", lead="Une focaccia fraîche d’un boulanger de Louvain, généreusement garnie et prête quand votre équipe fait une pause.",
-    k1="Trois focaccias, toute l’année",
-    p1=["Je vais chercher la focaccia fraîche chez Zout Bakery, à Louvain. Je la garnis moi-même, avec des pestos maison et des légumes au vinaigre.",
-        "Jambon de Parme, pesto de basilic et concombre au vinaigre. Comté, pesto d’olives et courgette grillée. Saumon fumé de la poissonnerie Wouters, fromage aux herbes et fenouil.",
+    h1="La focaccia<br>pour votre équipe", lead="Une focaccia nourrissante, d’inspiration méditerranéenne, cuite le jour même. Prête quand votre équipe fait une pause.",
+    k1="Lunch focaccia",
+    p1=["La focaccia est cuite le jour même. Je la garnis de jambon de Parme et de comté affiné 18 mois, de pestos maison et de légumes au vinaigre.",
         "Je viens sur place, je dresse la table et je range tout ensuite. Votre équipe n’a qu’à se servir."],
-    k2="Deux formules",
-    blokken=[("Lunch focaccia", "Deux sortes : jambon de Parme et comté. Deux morceaux par personne."),
-             ("Lunch focaccia deluxe", "Trois sortes : jambon de Parme, comté et saumon fumé. Trois morceaux par personne.")],
-    kaart_alt=["Un plat aux influences méditerranéennes dans un bol en céramique", "Bruschetta sur une assiette à table, entre verres et convives"],
-    alt_beeld="Bœuf tranché, poivrons rôtis et herbes sur une assiette en céramique", k3="Local",
-    p3=["Je travaille avec des fournisseurs de Louvain. Le pain vient de Zout Bakery, le saumon fumé de la poissonnerie Wouters, le café et le thé de Koffie Onan.",
-        "Vous savez ainsi exactement ce qui arrive sur la table et d’où cela vient."],
+    alt_beeld="Une main tient deux triangles de focaccia garnis de jambon de Parme, de concombre et de roquette", k3="Nourrissante et fraîche",
+    p3=["Je travaille des produits purs : sans additifs, sans huile raffinée et sans sucre raffiné.",
+        "Chaque focaccia est accompagnée de légumes, comme le concombre au vinaigre, la courgette grillée et la roquette."],
     k4="Infos pratiques",
     faq=[("Qu’apporte Opperdash ?", "La focaccia, les planches de service, les assiettes, le linge de table et les serviettes. J’installe tout et je range après."),
          ("De quoi avez-vous besoin sur place ?", "D’une table pour le buffet. Pour le café et le thé, d’une prise électrique également."),
          ("Pouvez-vous fournir des boissons ?", "Oui. Limonade maison, eau plate et pétillante, café et thé."),
          ("Tenez-vous compte des allergies ?", "Oui. Communiquez-moi les allergies et le nombre définitif d’invités au plus tard cinq jours ouvrables avant l’événement. Chaque focaccia est accompagnée d’une étiquette avec les allergènes."),
          ("Jusqu’à quand puis-je modifier le nombre d’invités ?", "Communiquez le nombre définitif d’invités au plus tard cinq jours ouvrables avant l’événement.")],
-    svc="Lunch focaccia pour entreprises", svc_desc="Lunch focaccia pour entreprises et événements : focaccia fraîche de Zout Bakery à Louvain, garnie de jambon de Parme, de comté ou de saumon fumé."),
+    svc="Lunch focaccia pour entreprises", svc_desc="Lunch focaccia pour entreprises et événements : focaccia nourrissante, cuite le jour même et garnie de jambon de Parme et de comté affiné 18 mois."),
 }
 for L in TALEN:
     t = CAT[L]
-    kaart_foto = [("aanpak-buffet-groot.webp", 2400, 1479), ("home-visie.webp", 2304, 1535)]
-    blokken = "".join(f'<article class="fotokaart"><div class="fotokaart__beeld">{img(f, alt, w, h, sizes="(max-width: 800px) 100vw, 50vw")}</div>'
-                      f'<div class="fotokaart__tekst"><h3>{a}</h3><p>{b}</p></div></article>'
-                      for (a, b), (f, w, h), alt in zip(t["blokken"], kaart_foto, t["kaart_alt"]))
     pagina("catering", L, t["titel"], t["desc"], f'''
 <section class="hero">
   {img("catering-sfeer.webp", t["alt_hero"], 2312, 1535, lazy=False)}
@@ -532,13 +513,6 @@ for L in TALEN:
 </section>
 
 
-<section class="sectie">
-  <div class="container">
-    <h2 class="midden">{t["k2"]}</h2>
-    <div class="fotokaarten fotokaarten--twee">{blokken}</div>
-  </div>
-</section>
-
 <section class="sectie sectie--split sectie--zand">
   <div class="duo">
     <div class="duo__tekst">
@@ -546,7 +520,7 @@ for L in TALEN:
       {"".join(f"<p>{p}</p>" for p in t["p3"])}
       <div class="knoppen"><a class="knop knop--vol knop--klein" href="{url("off_cat", L)}">{C[L]["boek_cat"]}</a></div>
     </div>
-    <div class="duo__beeld">{img("verhaal-doel-groot.webp", t["alt_beeld"], 2304, 1536, sizes="(max-width: 800px) 100vw, 50vw")}</div>
+    <div class="duo__beeld">{img("home-focaccia-hand.webp", t["alt_beeld"], 1500, 2000, sizes="(max-width: 800px) 100vw, 50vw")}</div>
   </div>
 </section>
 
@@ -568,7 +542,7 @@ AANPAK = {
     desc="Een gesprek, een helder voorstel en een zorgeloze dag. Eén vast aanspreekpunt en duidelijke afspraken. Zo verzorgt Opperdash de focaccialunch van je bedrijf.",
     crumb="Mijn aanpak", alt_hero="Een kok van Opperdash dresseert gerechten op keramiek", alt_bord="Een gerecht van Opperdash met bulgur en rodekoolsla op een keramisch bord", h1="Zo pak ik het aan.", lead="Eerst een gesprek, dan een helder voorstel. Op de dag zelf dek ik de tafel, serveer ik de focaccia en laat ik alles proper achter.", k1="Zo ga ik te werk",
     stappen=[("Eerst een gesprek", "We maken kennis. Ik luister naar je wensen en naar wat voor jou belangrijk is op het evenement."),
-             ("Een helder voorstel", "Je kiest de focaccialunch of de deluxe, met of zonder dranken. Je krijgt een offerte met één totaalprijs."),
+             ("Een helder voorstel", "Na ons gesprek krijg je een offerte met één totaalprijs, met of zonder dranken."),
              ("Zorgeloos", "Op de dag zelf voorzie je enkel een tafel. Ik dek ze, serveer de focaccia en laat alles proper achter.")],
     boek="Boek Opperdash", alt_sfeer="Menukaart van Opperdash tussen verse tomaten en basilicum",
     v_titel="Voordelen van werken<br>met Opperdash",
@@ -576,13 +550,13 @@ AANPAK = {
                ("Op maat", "Elke offerte stel ik samen met jou op."),
                ("Persoonlijk", "Je spreekt rechtstreeks met mij. Zo weet je altijd waar je aan toe bent."),
                ("Duidelijke prijzen", "Geen verrassingen achteraf: heldere afspraken en één overzichtelijke totaalprijs bij de start."),
-               ("Lokaal", "Het brood komt van Zout Bakery, de gerookte zalm van Vishandel Wouters, de koffie en thee van Koffie Onan. Alle drie uit Leuven.")],
+               ("Lokaal", "De kaas komt van Elsen Kaasambacht, de koffie en thee van Koffie Onan. Allebei uit Leuven.")],
     alt_buf="Buffet met mediterrane gerechten van Opperdash", c_kop="Cases", c_tekst="Een kijk achter de schermen van enkele events die ik verzorgde: voor wie ik kookte, wat er op het bord kwam en hoe ik het aanpakte.", c_knop="Cases", alt_cases="Bruschetta met tomaat en basilicum op een bord, tussen gasten aan tafel", k3="Buffet", p3="Een royaal buffet met mediterrane invloeden, op keramiek en met echt bestek.", b_cat="Catering"),
  "en": dict(titel="How I work: your focaccia lunch from start to finish | Opperdash",
     desc="A conversation, a clear proposal and a carefree day. One point of contact and clear agreements. This is how Opperdash caters your company’s focaccia lunch.",
     crumb="How I work", alt_hero="An Opperdash cook plating dishes on ceramic", alt_bord="An Opperdash dish with bulgur and red cabbage slaw on a ceramic plate", h1="This is how I work.", lead="First a conversation, then a tailored menu. On the day itself I take care of everything else, from tableware to furniture if needed, and leave everything clean.", k1="How I work",
     stappen=[("First a conversation", "We get to know each other. I listen to your wishes and to what matters to you at the event."),
-             ("A clear proposal", "You choose the focaccia lunch or the deluxe, with or without drinks. You receive a quote with one total price."),
+             ("A clear proposal", "After our conversation you receive a quote with one total price, with or without drinks."),
              ("Carefree", "On the day itself, all you do is open the doors and provide electricity. I take care of everything else, from tableware to furniture if needed, and leave everything clean.")],
     boek="Book Opperdash", alt_sfeer="Opperdash menu card among fresh tomatoes and basil",
     v_titel="Why work<br>with Opperdash",
@@ -590,13 +564,13 @@ AANPAK = {
                ("Tailored", "I draw up every quote together with you."),
                ("Personal", "You talk to me directly, so you always know where you stand."),
                ("Clear pricing", "No surprises afterwards: clear agreements and one transparent total price from the start."),
-               ("Local", "The bread comes from Zout Bakery, the smoked salmon from Vishandel Wouters, the coffee and tea from Koffie Onan. All three from Leuven.")],
+               ("Local", "The cheese comes from Elsen Kaasambacht, the coffee and tea from Koffie Onan. Both from Leuven.")],
     alt_buf="Buffet of Mediterranean dishes by Opperdash", c_kop="Cases", c_tekst="A look behind the scenes of some of the events I catered: who I cooked for, what ended up on the plate and how I approached it.", c_knop="Cases", alt_cases="Bruschetta with tomato and basil on a plate, between guests at a table", k3="Buffet", p3="A generous buffet with Mediterranean influences, on ceramic and with real cutlery.", b_cat="Catering"),
  "fr": dict(titel="Mon approche pour votre lunch focaccia | Opperdash",
     desc="Un échange, une proposition claire et une journée sans souci. Un seul interlocuteur et des accords clairs. Voici comment Opperdash organise votre lunch focaccia.",
     crumb="Mon approche", alt_hero="Un cuisinier d’Opperdash dresse des plats en céramique", alt_bord="Un plat d’Opperdash avec boulgour et salade de chou rouge dans une assiette en céramique", h1="Voilà comment je travaille.", lead="D’abord un échange, puis un menu sur mesure. Le jour même, je m’occupe de tout le reste, de la vaisselle au mobilier si nécessaire, et je laisse tout propre derrière moi.", k1="Ma façon de travailler",
     stappen=[("D’abord un échange", "Nous faisons connaissance. J’écoute vos souhaits et ce qui compte pour vous lors de l’événement."),
-             ("Une proposition claire", "Vous choisissez le lunch focaccia ou le deluxe, avec ou sans boissons. Vous recevez un devis avec un seul prix total."),
+             ("Une proposition claire", "Après notre échange, vous recevez un devis avec un seul prix total, avec ou sans boissons."),
              ("Sans souci", "Le jour même, vous n’avez qu’à ouvrir les portes et à prévoir l’électricité. Je m’occupe de tout le reste, de la vaisselle au mobilier si nécessaire, et je laisse tout propre derrière moi.")],
     boek="Réservez", alt_sfeer="Carte du menu Opperdash parmi des tomates fraîches et du basilic",
     v_titel="Les avantages<br>d’Opperdash",
@@ -604,7 +578,7 @@ AANPAK = {
                ("Sur mesure", "J’établis chaque devis avec vous."),
                ("Personnel", "Vous parlez directement avec moi et savez toujours où vous en êtes."),
                ("Des prix clairs", "Pas de surprise après coup : des accords clairs et un prix total transparent dès le départ."),
-               ("Local", "Le pain vient de Zout Bakery, le saumon fumé de la poissonnerie Wouters, le café et le thé de Koffie Onan. Tous les trois de Louvain.")],
+               ("Local", "Le fromage vient d’Elsen Kaasambacht, le café et le thé de Koffie Onan. Tous les deux de Louvain.")],
     alt_buf="Buffet de plats méditerranéens d’Opperdash", c_kop="Références", c_tekst="Les coulisses de quelques événements que j’ai servis : pour qui j’ai cuisiné, ce qui s’est retrouvé dans l’assiette et comment je m’y suis pris.", c_knop="Références", alt_cases="Bruschetta à la tomate et au basilic sur une assiette, entre des convives à table", k3="Buffet", p3="Un buffet généreux aux influences méditerranéennes, en céramique et avec de vrais couverts.", b_cat="Traiteur"),
 }
 # Waarom mensen voor Opperdash kiezen (Mijn aanpak). Vijf punten van Elias (14/11/2026), elk met een eigen icoon:
@@ -859,11 +833,11 @@ for L in TALEN:
 
 OFF = {
  "off_cat": {
-  "nl": dict(titel="Offerte aanvragen voor een focaccialunch | Opperdash", desc="Vraag een offerte aan voor een focaccialunch of een focaccialunch deluxe. Vertel me datum, locatie en aantal gasten.",
+  "nl": dict(titel="Offerte aanvragen voor een focaccialunch | Opperdash", desc="Vraag een offerte aan voor een focaccialunch. Vertel me datum, locatie en aantal gasten.",
              crumb="Offerte", h1="Offerte aanvragen", p="Vertel me wat je plant: de datum, de locatie, het aantal gasten en het soort moment. Ik neem binnen de 24 uur contact met je op.", vh="Offerteformulier"),
-  "en": dict(titel="Request a quote for a focaccia lunch | Opperdash", desc="Request a quote for a focaccia lunch or a focaccia lunch deluxe. Tell me the date, location and number of guests.",
+  "en": dict(titel="Request a quote for a focaccia lunch | Opperdash", desc="Request a quote for a focaccia lunch. Tell me the date, location and number of guests.",
              crumb="Quote", h1="Request a quote", p="Tell me what you are planning: the date, the location, the number of guests and the kind of occasion. I will get back to you within 24 hours.", vh="Quote form"),
-  "fr": dict(titel="Demander un devis pour un lunch focaccia | Opperdash", desc="Demandez un devis pour un lunch focaccia ou un lunch focaccia deluxe. Indiquez la date, le lieu et le nombre d’invités.",
+  "fr": dict(titel="Demander un devis pour un lunch focaccia | Opperdash", desc="Demandez un devis pour un lunch focaccia. Indiquez la date, le lieu et le nombre d’invités.",
              crumb="Devis", h1="Demander un devis", p="Dites-moi ce que vous préparez : la date, le lieu, le nombre d’invités et le type d’événement. Je vous recontacte dans les 24 heures.", vh="Formulaire de devis")},
 }
 # Wat er gebeurt na een aanvraag. Alleen stappen die al op de site staan (formulier, 24 uur, Mijn aanpak).
@@ -871,17 +845,17 @@ OFF_STAPPEN = {
  "nl": ("Zo gaat het verder", [
     ("Je aanvraag", "Vul het formulier in. Vertel me de datum, de locatie, het aantal gasten en het soort moment."),
     ("Binnen 24 uur", "Ik neem binnen de 24 uur contact met je op."),
-    ("Een helder voorstel", "Je kiest de focaccialunch of de deluxe, met of zonder dranken. Je krijgt een offerte met één totaalprijs."),
+    ("Een helder voorstel", "Na ons gesprek krijg je een offerte met één totaalprijs, met of zonder dranken."),
     ("Zorgeloos", "Op de dag zelf voorzie je enkel een tafel. Ik dek ze, serveer de focaccia en ruim alles op.")]),
  "en": ("Next steps", [
     ("Your request", "Fill in the form. Tell me the date, the location, the number of guests and the kind of occasion."),
     ("Within 24 hours", "I will get back to you within 24 hours."),
-    ("A clear proposal", "You choose the focaccia lunch or the deluxe, with or without drinks. You receive a quote with one total price."),
+    ("A clear proposal", "After our conversation you receive a quote with one total price, with or without drinks."),
     ("Carefree", "On the day itself, all you provide is a table. I set it, serve the focaccia and clear everything away.")]),
  "fr": ("La suite", [
     ("Votre demande", "Remplissez le formulaire. Indiquez-moi la date, le lieu, le nombre d’invités et le type d’événement."),
     ("Dans les 24 heures", "Je vous recontacte dans les 24 heures."),
-    ("Une proposition claire", "Vous choisissez le lunch focaccia ou le deluxe, avec ou sans boissons. Vous recevez un devis avec un seul prix total."),
+    ("Une proposition claire", "Après notre échange, vous recevez un devis avec un seul prix total, avec ou sans boissons."),
     ("Sans souci", "Le jour même, vous prévoyez seulement une table. Je la dresse, je sers la focaccia et je range tout.")]),
 }
 
@@ -1467,24 +1441,19 @@ for L in TALEN:
 # Alleen feiten die in Context/Product.md en Context/brand.md bevestigd zijn.
 FAQ = {
  "nl": dict(titel="Veelgestelde vragen over de focaccialunch | Opperdash",
-    desc="Antwoorden op wat klanten mij vaak vragen: formules, allergieën, wat ik meebreng, wat ik nodig heb op locatie, de offerte en de betaling.",
+    desc="Antwoorden op wat klanten mij vaak vragen: het aanbod, allergieën, wat ik meebreng, wat ik nodig heb op locatie, de offerte en de betaling.",
     crumb="Veelgestelde vragen", h1="Meest gestelde vragen",
     intro="Hier vind je antwoorden op wat klanten mij vaak vragen. Staat je vraag er niet bij? Neem gerust contact op.",
     groepen=[
      ("Het aanbod", [
-      ("Wat biedt Opperdash aan?", ["Een focaccialunch voor bedrijven en events. Je kiest uit twee formules:",
-       [("Focaccialunch:", "twee soorten, Parmaham en comté. Twee stukken per persoon."),
-        ("Focaccialunch deluxe:", "drie soorten, Parmaham, comté en gerookte zalm. Drie stukken per persoon.")],
-       "Elke formule kan je aanvullen met koffie, thee, huisgemaakte limonade en water."]),
+      ("Wat biedt Opperdash aan?", "Een focaccialunch voor bedrijven en events, aan te vullen met koffie, thee, huisgemaakte limonade en water."),
       ("Bied je nog buffetten of walking dinners aan?", "Nee. Ik kies voluit voor de focaccialunch."),
       ("Voor wie is de focaccialunch?", "Voor bedrijven: een bedrijfslunch, opleidingsdag, vergadering of teamevent."),
      ]),
      ("Het eten", [
       ("Wat ligt er op de focaccia?", [[
        ("Parmaham:", "met huisbereide basilicumpesto, gepekelde komkommer en rucola."),
-       ("Comté:", "met olijvenpesto, gegrilde courgette en gepekelde rode ui."),
-       ("Gerookte zalm:", "met kruidenkaas, venkel en rode ui. Enkel in de deluxe.")]]),
-      ("Waar komt de focaccia vandaan?", "Van Zout Bakery in Leuven. Ik haal ze vers op en beleg ze zelf. De gerookte zalm komt van Vishandel Wouters."),
+       ("Comté van 18 maanden:", "met olijvenpesto, gegrilde courgette en gepekelde rode ui.")]]),
       ("Is er een focaccia zonder vlees of vis?", "Ja, de focaccia met comté. Een vegan of glutenvrije focaccia heb ik vandaag niet."),
       ("Hou je rekening met allergieën?", "Ja. Geef allergieën uiterlijk vijf werkdagen voor het event door, samen met het definitieve aantal gasten. Bij elke focaccia staat een kaartje met de allergenen."),
       ("Kan je ook dranken voorzien?", "Ja. Huisgemaakte limonade, plat en bruisend water, koffie en thee."),
@@ -1496,30 +1465,25 @@ FAQ = {
      ]),
      ("Offerte en betaling", [
       ("Hoe vraag ik een offerte aan?", "Via het offerteformulier, per mail of telefonisch. Ik bekijk je wensen en stel de offerte samen met jou op."),
-      ("Wat staat er in een offerte?", "De prijs per persoon voor de gekozen formule, een vaste opstartkost en de verplaatsing. Alle prijzen zijn exclusief btw."),
+      ("Wat staat er in een offerte?", "De prijs per persoon, een vaste opstartkost en de verplaatsing. Alle prijzen zijn exclusief btw."),
       ("Hoe werkt de betaling?", "Bij bevestiging betaal je een voorschot van 20% van de totaalfactuur, met een minimum van € 500. Het voorschot betaal je uiterlijk vijf werkdagen voor het event."),
       ("Tot wanneer kan ik het aantal gasten aanpassen?", "Het definitieve aantal gasten geef je uiterlijk vijf werkdagen voor het event door."),
      ]),
     ], slot="Nog een vraag?", b1="Neem contact op", b2="Vraag offerte aan"),
  "en": dict(titel="Frequently asked questions about the focaccia lunch | Opperdash",
-    desc="Answers to what clients often ask me: formats, allergies, what I bring, what I need on site, the quote and payment.",
+    desc="Answers to what clients often ask me: what I offer, allergies, what I bring, what I need on site, the quote and payment.",
     crumb="FAQ", h1="Frequently asked questions",
     intro="Here you will find answers to what clients often ask me. Can’t find your question? Feel free to get in touch.",
     groepen=[
      ("What I offer", [
-      ("What does Opperdash offer?", ["A focaccia lunch for companies and events. You choose between two options:",
-       [("Focaccia lunch:", "two kinds, Parma ham and Comté. Two pieces per person."),
-        ("Focaccia lunch deluxe:", "three kinds, Parma ham, Comté and smoked salmon. Three pieces per person.")],
-       "Either option can be extended with coffee, tea, homemade lemonade and water."]),
+      ("What does Opperdash offer?", "A focaccia lunch for companies and events, which you can extend with coffee, tea, homemade lemonade and water."),
       ("Do you still offer buffets or walking dinners?", "No. I focus entirely on the focaccia lunch."),
       ("Who is the focaccia lunch for?", "For companies: a company lunch, training day, meeting or team event."),
      ]),
      ("The food", [
       ("What is on the focaccia?", [[
        ("Parma ham:", "with homemade basil pesto, pickled cucumber and rocket."),
-       ("Comté:", "with olive pesto, grilled courgette and pickled red onion."),
-       ("Smoked salmon:", "with herb cheese, fennel and red onion. Deluxe only.")]]),
-      ("Where does the focaccia come from?", "From Zout Bakery in Leuven. I pick it up fresh and fill it myself. The smoked salmon comes from Vishandel Wouters."),
+       ("18-month Comté:", "with olive pesto, grilled courgette and pickled red onion.")]]),
       ("Is there a focaccia without meat or fish?", "Yes, the focaccia with Comté. I do not have a vegan or gluten-free focaccia today."),
       ("Do you take allergies into account?", "Yes. Let me know about allergies at least five working days before the event, together with the final number of guests. Every focaccia has a label listing the allergens."),
       ("Can you provide drinks?", "Yes. Homemade lemonade, still and sparkling water, coffee and tea."),
@@ -1531,30 +1495,25 @@ FAQ = {
      ]),
      ("Quote and payment", [
       ("How do I request a quote?", "Use the quote form, or contact me by email or phone. I look at your wishes and put the quote together with you."),
-      ("What is in a quote?", "The price per person for the chosen option, a fixed start-up fee and travel. All prices exclude VAT."),
+      ("What is in a quote?", "The price per person, a fixed start-up fee and travel. All prices exclude VAT."),
       ("How does payment work?", "On confirmation you pay a deposit of 20% of the total invoice, with a minimum of €500. The deposit is due no later than five working days before the event."),
       ("Until when can I change the number of guests?", "Please confirm the final number of guests no later than five working days before the event."),
      ]),
     ], slot="Another question?", b1="Get in touch", b2="Request a quote"),
  "fr": dict(titel="Questions fréquentes sur le lunch focaccia | Opperdash",
-    desc="Les réponses à ce que mes clients demandent souvent : formules, allergies, ce que j’apporte, ce qu’il faut sur place, le devis et le paiement.",
+    desc="Les réponses à ce que mes clients demandent souvent : l’offre, allergies, ce que j’apporte, ce qu’il faut sur place, le devis et le paiement.",
     crumb="Questions fréquentes", h1="Questions fréquentes",
     intro="Vous trouverez ici les réponses aux questions que mes clients posent souvent. Votre question n’y figure pas ? N’hésitez pas à me contacter.",
     groepen=[
      ("L’offre", [
-      ("Que propose Opperdash ?", ["Un lunch focaccia pour entreprises et événements. Vous choisissez entre deux formules :",
-       [("Lunch focaccia :", "deux sortes, jambon de Parme et comté. Deux morceaux par personne."),
-        ("Lunch focaccia deluxe :", "trois sortes, jambon de Parme, comté et saumon fumé. Trois morceaux par personne.")],
-       "Chaque formule peut être complétée de café, de thé, de limonade maison et d’eau."]),
+      ("Que propose Opperdash ?", "Un lunch focaccia pour entreprises et événements, à compléter de café, de thé, de limonade maison et d’eau."),
       ("Proposez-vous encore des buffets ou des walking dinners ?", "Non. Je me consacre entièrement au lunch focaccia."),
       ("À qui s’adresse le lunch focaccia ?", "Aux entreprises : un lunch d’entreprise, une journée de formation, une réunion ou un événement d’équipe."),
      ]),
      ("La cuisine", [
       ("Que trouve-t-on sur la focaccia ?", [[
        ("Jambon de Parme :", "avec pesto de basilic maison, concombre au vinaigre et roquette."),
-       ("Comté :", "avec pesto d’olives, courgette grillée et oignon rouge au vinaigre."),
-       ("Saumon fumé :", "avec fromage aux herbes, fenouil et oignon rouge. Uniquement dans le deluxe.")]]),
-      ("D’où vient la focaccia ?", "De Zout Bakery, à Louvain. Je vais la chercher fraîche et je la garnis moi-même. Le saumon fumé vient de la poissonnerie Wouters."),
+       ("Comté affiné 18 mois :", "avec pesto d’olives, courgette grillée et oignon rouge au vinaigre.")]]),
       ("Y a-t-il une focaccia sans viande ni poisson ?", "Oui, la focaccia au comté. Je n’ai pas de focaccia végane ou sans gluten aujourd’hui."),
       ("Tenez-vous compte des allergies ?", "Oui. Communiquez-moi les allergies au plus tard cinq jours ouvrables avant l’événement, avec le nombre définitif d’invités. Chaque focaccia est accompagnée d’une étiquette avec les allergènes."),
       ("Pouvez-vous fournir des boissons ?", "Oui. Limonade maison, eau plate et pétillante, café et thé."),
@@ -1566,7 +1525,7 @@ FAQ = {
      ]),
      ("Devis et paiement", [
       ("Comment demander un devis ?", "Via le formulaire de devis, par e-mail ou par téléphone. J’étudie vos souhaits et j’établis le devis avec vous."),
-      ("Que contient un devis ?", "Le prix par personne pour la formule choisie, des frais de démarrage fixes et le déplacement. Tous les prix s’entendent hors TVA."),
+      ("Que contient un devis ?", "Le prix par personne, des frais de démarrage fixes et le déplacement. Tous les prix s’entendent hors TVA."),
       ("Comment se passe le paiement ?", "À la confirmation, vous payez un acompte de 20 % de la facture totale, avec un minimum de 500 €. L’acompte est à régler au plus tard cinq jours ouvrables avant l’événement."),
       ("Jusqu’à quand puis-je modifier le nombre d’invités ?", "Communiquez le nombre définitif d’invités au plus tard cinq jours ouvrables avant l’événement."),
      ]),
