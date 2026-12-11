@@ -37,7 +37,16 @@ HTML_LANG = {"nl": "nl-BE", "en": "en", "fr": "fr-BE"}
 OG_LOCALE = {"nl": "nl_BE", "en": "en_GB", "fr": "fr_BE"}
 
 
+# Voorlopige landingspagina (Elias, 11/12/2026): Mijn verhaal, Foodtruck, Catering en Mijn aanpak
+# staan even niet online. Teksten en opbouw blijven hieronder volledig staan; links ernaar wijzen naar home.
+# Terugzetten: haal de pagina uit PAUZE, zet ze terug in "nav" en "f_links" (C, drie talen)
+# en verwijder het blok "Voorlopige landingspagina" in public/_redirects.
+PAUZE = {"verhaal", "foodtruck", "catering", "aanpak", "off_truck"}
+
+
 def url(page, L):
+    if page in PAUZE:
+        return "/" + PAD["home"][L]
     return "/" + PAD[page][L]
 
 
@@ -53,9 +62,9 @@ def bestand(page, L):
 C = {  # gedeelde teksten
  "nl": {"slot": "Plan je event met Opperdash", "skip": "Naar de inhoud", "menu_open": "Menu openen", "menu_dicht": "Menu sluiten", "hoofdmenu": "Hoofdmenu", "mobiel": "Mobiel menu",
         "logo": "Opperdash, naar de startpagina", "door": "door", "taal": "Taal kiezen",
-        "nav": [("verhaal", "Mijn verhaal"), ("foodtruck", "Foodtruck"), ("catering", "Catering"), ("aanpak", "Mijn aanpak")],
+        "nav": [],  # op pauze: ("verhaal", "Mijn verhaal"), ("foodtruck", "Foodtruck"), ("catering", "Catering"), ("aanpak", "Mijn aanpak")
         "band": "• Whole foods • Verse kruiden • Levendig",
-        "f_tag": "Catering en foodtruck voor bedrijven en events, vanuit Leuven.", "f_aanbod": "Aanbod", "f_links": [("catering", "Bedrijfscatering &amp; buffet"), ("foodtruck", "Foodtruck huren"), ("cases", "Cases"), ("faq", "Veelgestelde vragen")], "f_volg": "Volg Opperdash", "f_contact": "Contact",
+        "f_tag": "Mediterrane focaccia's voor bedrijven en events, vanuit Leuven.", "f_aanbod": "Aanbod", "f_links": [("cases", "Cases"), ("faq", "Veelgestelde vragen")], "f_volg": "Volg Opperdash", "f_contact": "Contact",
         "f_off": "Offerte catering", "knop_off": "Gratis offerte", "f_truck": "Foodtruck aanvragen", "op": "Opperdash op",
         "home": "Home", "boek_cat": "Boek de catering", "boek_truck": "Boek de foodtruck", "verstuur": "Verstuur", "niet_invullen": "Niet invullen:",
         "ck_tekst": "Ik gebruik analytische cookies (Google Analytics) om te zien hoe bezoekers deze site gebruiken. Zo kan ik ze verbeteren. Ga je akkoord?",
@@ -63,9 +72,9 @@ C = {  # gedeelde teksten
         "tb_cases": "Cases", "tb_faq": "Meest gestelde vragen", "tb_label": "Extra menu"},
  "en": {"slot": "Plan your event with Opperdash", "skip": "Skip to content", "menu_open": "Open menu", "menu_dicht": "Close menu", "hoofdmenu": "Main menu", "mobiel": "Mobile menu",
         "logo": "Opperdash, go to the home page", "door": "by", "taal": "Choose language",
-        "nav": [("verhaal", "My story"), ("foodtruck", "Food truck"), ("catering", "Catering"), ("aanpak", "How I work")],
+        "nav": [],  # op pauze: ("verhaal", "My story"), ("foodtruck", "Food truck"), ("catering", "Catering"), ("aanpak", "How I work")
         "band": "• Whole foods • Fresh herbs • Vibrant",
-        "f_tag": "Catering and food truck for companies and events, from Leuven.", "f_aanbod": "What I offer", "f_links": [("catering", "Catering &amp; buffets"), ("foodtruck", "Food truck hire"), ("cases", "Cases"), ("faq", "FAQ")], "f_volg": "Follow Opperdash", "f_contact": "Contact",
+        "f_tag": "Mediterranean focaccia for companies and events, from Leuven.", "f_aanbod": "What I offer", "f_links": [("cases", "Cases"), ("faq", "FAQ")], "f_volg": "Follow Opperdash", "f_contact": "Contact",
         "f_off": "Catering quote", "knop_off": "Free quote", "f_truck": "Book the food truck", "op": "Opperdash on",
         "home": "Home", "boek_cat": "Book the catering", "boek_truck": "Book the food truck", "verstuur": "Send", "niet_invullen": "Do not fill in:",
         "ck_tekst": "I use analytics cookies (Google Analytics) to see how visitors use this site, so I can improve it. Do you agree?",
@@ -73,9 +82,9 @@ C = {  # gedeelde teksten
         "tb_cases": "Cases", "tb_faq": "Frequently asked questions", "tb_label": "Extra menu"},
  "fr": {"slot": "Organisez votre événement avec Opperdash", "skip": "Aller au contenu", "menu_open": "Ouvrir le menu", "menu_dicht": "Fermer le menu", "hoofdmenu": "Menu principal", "mobiel": "Menu mobile",
         "logo": "Opperdash, retour à l’accueil", "door": "par", "taal": "Choisir la langue",
-        "nav": [("verhaal", "Mon histoire"), ("foodtruck", "Food truck"), ("catering", "Traiteur"), ("aanpak", "Mon approche")],
+        "nav": [],  # op pauze: ("verhaal", "Mon histoire"), ("foodtruck", "Food truck"), ("catering", "Traiteur"), ("aanpak", "Mon approche")
         "band": "• Produits bruts • Herbes fraîches • Plein de vie",
-        "f_tag": "Traiteur et food truck pour entreprises et événements, depuis Louvain.", "f_aanbod": "L’offre", "f_links": [("catering", "Traiteur d’entreprise &amp; buffet"), ("foodtruck", "Location de food truck"), ("cases", "Références"), ("faq", "Questions fréquentes")], "f_volg": "Suivre Opperdash", "f_contact": "Contact",
+        "f_tag": "Des focaccias méditerranéennes pour entreprises et événements, depuis Louvain.", "f_aanbod": "L’offre", "f_links": [("cases", "Références"), ("faq", "Questions fréquentes")], "f_volg": "Suivre Opperdash", "f_contact": "Contact",
         "f_off": "Devis traiteur", "knop_off": "Devis gratuit", "f_truck": "Réserver le food truck", "op": "Opperdash sur",
         "home": "Accueil", "boek_cat": "Réserver le traiteur", "boek_truck": "Réserver le food truck", "verstuur": "Envoyer", "niet_invullen": "Ne pas remplir :",
         "ck_tekst": "J’utilise des cookies analytiques (Google Analytics) pour comprendre comment les visiteurs utilisent ce site et l’améliorer. Êtes-vous d’accord ?",
@@ -179,7 +188,7 @@ def footer(L):
       </div>
       <div>
         <h2>{c["f_contact"]}</h2>
-        <p><a href="mailto:elias@opperdash.be">elias@opperdash.be</a><br><a href="tel:+32470326332">+32 470 32 63 32</a><br><a href="{url("off_cat", L)}">{c["f_off"]}</a><br><a href="{url("off_truck", L)}">{c["f_truck"]}</a></p>
+        <p><a href="mailto:elias@opperdash.be">elias@opperdash.be</a><br><a href="tel:+32470326332">+32 470 32 63 32</a><br><a href="{url("off_cat", L)}">{c["f_off"]}</a></p>
       </div>
     </div>
     <a class="footer__woordmerk" href="{url("home", L)}" aria-label="{c["logo"]}"><img src="/assets/img/logo-linnen.svg" alt="Opperdash" width="753" height="154" loading="lazy"></a>
@@ -317,6 +326,8 @@ def met_punt(html):
 
 
 def pagina(page, L, titel, beschrijving, inhoud, index=True, schema=None, ogbeeld="og-opperdash.jpg", hero=None, ogalt="Opperdash: mediterraan geïnspireerde catering en foodtruck"):
+    if page in PAUZE:
+        return
     canon = SITE + url(page, L)
     robots = '<meta name="robots" content="index, follow, max-image-preview:large">' if index else '<meta name="robots" content="noindex">'
     alt_links = ""
@@ -390,14 +401,17 @@ def pagina(page, L, titel, beschrijving, inhoud, index=True, schema=None, ogbeel
 
 # ============================================================ HOME
 HOME = {
- "nl": dict(titel="Opperdash | Mediterraan geïnspireerde catering en foodtruck vanuit Leuven",
-    desc="Catering, buffet en foodtruck voor personeelsfeesten, teamevents en bedrijfslunches. Mediterraan geïnspireerde gerechten, vanuit Leuven.",
-    h1="Opperdash: mediterraan geïnspireerde bedrijfscatering, buffet en foodtruck voor events, vanuit Leuven",
+ "nl": dict(titel="Opperdash | Mediterrane focaccia's voor bedrijven, vanuit Leuven",
+    desc="Mediterraan geïnspireerde focaccia's met sides voor bedrijfslunches en events. Met producten van lokale leveranciers uit Leuven.",
+    h1="Opperdash: mediterraan geïnspireerde focaccia's voor bedrijfslunches en events, vanuit Leuven",
     alt_hero="Chef Elias Nys en een collega dresseren borden in de keuken van de Opperdash-foodtruck",
     alt_tuin="Chef Elias Nys ruikt aan verse tijm in een zonnige tuin",
     k1="Persoonlijk.<br>Voedzaam.<br>Mediterraan.", k_seizoen="Welkom bij Opperdash",
-    p1=["Mijn naam is Elias. Ik ben chef en oprichter van Opperdash. Ik bereid mediterraan geïnspireerde gerechten met producten van het seizoen.",
-        "Ik werk uitsluitend met whole foods en pure producten. Dat doe ik vanuit de foodtruck of in cateringvorm."],
+    p1=["Mijn naam is Elias. Ik ben oprichter van Opperdash. Ik bereid mediterraan geïnspireerde focaccia's met eventuele sides, in het ritme van het seizoen.",
+        "Ik werk uitsluitend met whole foods en pure producten."],
+    k_aanbod="Aanbod", alt_focaccia="Doorgesneden focaccia met Parmaham, komkommer en rucola, in de hand boven een houten plank",
+    p_aanbod=["Ik verzorg mediterrane focaccia's, belegd met onder meer Parmaham, comté van 18 maanden en gerookte zalm. Ik werk met lokale leveranciers uit Leuven, zoals Zout Bakery, Elsen Kaasambacht en Vishandel Wouters.",
+        "Bij de focaccia's kan ik sides serveren, zoals een bietensalade of andere salades. Daarnaast zorg ik voor water, huisbereide ice tea, koffie of thee."],
     alt_visie="Geroosterde perzik met romige kaas, geroosterde amandel en erwtenscheuten in een witte kom van Opperdash", k2="Waarom mediterraan?",
     p2=["Ik heb Opperdash opgericht vanuit een passie voor smaak en gezondheid. Daarom zijn mijn gerechten mediterraan geïnspireerd. Deze keuken staat bekend om zijn verse producten, intense smaken en voedzaamheid."],
     k3="Wat mensen zeggen", functie="CEO van", vertaald="",
@@ -408,14 +422,17 @@ HOME = {
     alt_bedr="Gerecht met mediterrane invloeden op een keramisch bord", b_truck="Foodtruck", b_cat="Catering",
     alt_k_truck="De foodtruck van Opperdash serveert gasten op een bedrijfsevent", k_truck="Vanuit de foodtruck kook en serveer ik ter plaatse, van een bedrijfslunch tot een groot event met tot 250 gasten. Altijd op keramiek met echt bestek.",
     alt_k_cat="Bruschetta met tomaat en verse basilicum op keramiek, van het buffet van Opperdash", k_cat="Een royaal buffet, catering aan tafel of een walking dinner. Altijd op keramiek en met echt bestek."),
- "en": dict(titel="Opperdash | Mediterranean-inspired catering and food truck from Leuven",
-    desc="Catering, buffets and a food truck for staff parties, team events and company lunches. Mediterranean-inspired dishes, from Leuven.",
-    h1="Opperdash: Mediterranean-inspired catering, buffets and food truck for company events, from Leuven, Belgium",
+ "en": dict(titel="Opperdash | Mediterranean focaccia for companies, from Leuven",
+    desc="Mediterranean-inspired focaccia with sides for company lunches and events. Made with produce from local suppliers in Leuven.",
+    h1="Opperdash: Mediterranean-inspired focaccia for company lunches and events, from Leuven, Belgium",
     alt_hero="Chef Elias Nys and a colleague plating dishes in the Opperdash food truck kitchen",
     alt_tuin="Chef Elias Nys smelling fresh thyme in a sunny garden",
     k1="Personal.<br>Nourishing.<br>Mediterranean.", k_seizoen="Welcome to Opperdash",
-    p1=["My name is Elias. I am the chef and founder of Opperdash. I prepare Mediterranean-inspired dishes with seasonal produce.",
-        "I work exclusively with whole foods and pure produce. I do this from the food truck or as catering."],
+    p1=["My name is Elias. I am the founder of Opperdash. I prepare Mediterranean-inspired focaccia with optional sides, following the rhythm of the seasons.",
+        "I work exclusively with whole foods and pure produce."],
+    k_aanbod="What I offer", alt_focaccia="Focaccia cut in half with Parma ham, cucumber and rocket, held above a wooden board",
+    p_aanbod=["I serve Mediterranean focaccia, topped with Parma ham, 18-month comté and smoked salmon, among others. I work with local suppliers from Leuven, such as Zout Bakery, Elsen Kaasambacht and Vishandel Wouters.",
+        "Alongside the focaccia I can serve sides, such as a beetroot salad or other salads. I also provide water, homemade iced tea, coffee or tea."],
     alt_visie="Roasted peach with creamy cheese, toasted almonds and pea shoots in a white Opperdash bowl", k2="Why Mediterranean?",
     p2=["I founded Opperdash out of a passion for flavour and health. That is why my dishes are Mediterranean-inspired. This cuisine is known for its fresh produce, intense flavours and nourishment."],
     k3="What people say", functie="CEO of", vertaald="Translated from Dutch",
@@ -426,14 +443,17 @@ HOME = {
     alt_bedr="Dish with Mediterranean influences on a ceramic plate", b_truck="Food truck", b_cat="Catering",
     alt_k_truck="The Opperdash food truck serving guests at a company event", k_truck="From the food truck I cook and serve on site, from a company lunch to a large event of up to 250 guests. Always on ceramic with real cutlery.",
     alt_k_cat="Bruschetta with tomato and fresh basil on ceramic, from the Opperdash buffet", k_cat="A generous buffet, seated catering or a walking dinner. Always on ceramic and with real cutlery."),
- "fr": dict(titel="Opperdash | Traiteur d’inspiration méditerranéenne et food truck depuis Louvain",
-    desc="Traiteur, buffet et food truck pour fêtes du personnel, événements d’équipe et lunchs d’entreprise. Des plats d’inspiration méditerranéenne, depuis Louvain.",
-    h1="Opperdash : traiteur d’entreprise d’inspiration méditerranéenne, buffet et food truck pour vos événements, depuis Louvain",
+ "fr": dict(titel="Opperdash | Focaccias méditerranéennes pour entreprises, depuis Louvain",
+    desc="Des focaccias d’inspiration méditerranéenne avec accompagnements pour les lunchs et événements d’entreprise. Avec des produits de fournisseurs locaux de Louvain.",
+    h1="Opperdash : focaccias d’inspiration méditerranéenne pour lunchs et événements d’entreprise, depuis Louvain",
     alt_hero="Le chef Elias Nys et un collègue dressent des assiettes dans la cuisine du food truck Opperdash",
     alt_tuin="Le chef Elias Nys sent du thym frais dans un jardin ensoleillé",
     k1="Personnel.<br>Nourrissant.<br>Méditerranéen.", k_seizoen="Bienvenue chez Opperdash",
-    p1=["Je m’appelle Elias. Je suis chef et fondateur d’Opperdash. Je prépare des plats d’inspiration méditerranéenne avec des produits de saison.",
-        "Je travaille uniquement des aliments bruts et des produits purs. Je le fais depuis le food truck ou en formule traiteur."],
+    p1=["Je m’appelle Elias. Je suis le fondateur d’Opperdash. Je prépare des focaccias d’inspiration méditerranéenne, avec des accompagnements en option, au rythme des saisons.",
+        "Je travaille uniquement des aliments bruts et des produits purs."],
+    k_aanbod="L’offre", alt_focaccia="Focaccia coupée en deux au jambon de Parme, concombre et roquette, tenue au-dessus d’une planche en bois",
+    p_aanbod=["Je propose des focaccias méditerranéennes, garnies entre autres de jambon de Parme, de comté affiné 18 mois et de saumon fumé. Je travaille avec des fournisseurs locaux de Louvain, comme Zout Bakery, Elsen Kaasambacht et Vishandel Wouters.",
+        "Avec les focaccias, je peux servir des accompagnements, comme une salade de betteraves ou d’autres salades. Je propose aussi de l’eau, du thé glacé maison, du café ou du thé."],
     alt_visie="Pêche rôtie au fromage crémeux, amandes grillées et pousses de pois dans un bol blanc d’Opperdash", k2="Pourquoi méditerranéen ?",
     p2=["J’ai fondé Opperdash par passion pour le goût et la santé. C’est pourquoi mes plats sont d’inspiration méditerranéenne. Cette cuisine est connue pour ses produits frais, ses saveurs intenses et son caractère nourrissant."],
     k3="Ce que disent les gens", functie="CEO de", vertaald="Traduit du néerlandais",
@@ -1060,9 +1080,9 @@ BEDANKT = {
  "fr": ("Merci pour votre message | Opperdash", "Merci !", "Votre message a bien été envoyé. Je vous recontacte dans les 24 heures.", "Retour à l’accueil"),
 }
 NIETGEVONDEN = {
- "nl": ("Pagina niet gevonden | Opperdash", "Pagina niet gevonden", 'Deze pagina bestaat niet (meer). Bekijk de <a href="/catering">catering</a>, de <a href="/foodtruck">foodtruck</a> of <a href="/contact">neem contact op</a>.', "Ga naar de startpagina"),
- "en": ("Page not found | Opperdash", "Page not found", 'This page does not exist (anymore). Have a look at the <a href="/en/catering">catering</a>, the <a href="/en/food-truck">food truck</a> or <a href="/en/contact">get in touch</a>.', "Go to the home page"),
- "fr": ("Page introuvable | Opperdash", "Page introuvable", 'Cette page n’existe pas (ou plus). Découvrez le <a href="/fr/traiteur">service traiteur</a>, le <a href="/fr/food-truck">food truck</a> ou <a href="/fr/contact">contactez-moi</a>.', "Retour à l’accueil"),
+ "nl": ("Pagina niet gevonden | Opperdash", "Pagina niet gevonden", 'Deze pagina bestaat niet (meer). Ga naar de <a href="/">startpagina</a> of <a href="/contact">neem contact op</a>.', "Ga naar de startpagina"),
+ "en": ("Page not found | Opperdash", "Page not found", 'This page does not exist (anymore). Go to the <a href="/en/">home page</a> or <a href="/en/contact">get in touch</a>.', "Go to the home page"),
+ "fr": ("Page introuvable | Opperdash", "Page introuvable", 'Cette page n’existe pas (ou plus). Retournez à l’<a href="/fr/">accueil</a> ou <a href="/fr/contact">contactez-moi</a>.', "Retour à l’accueil"),
 }
 for L in TALEN:
     ti, h, p, k = BEDANKT[L]
@@ -1326,8 +1346,7 @@ for L in TALEN:
     <h1 class="visueel-verborgen">{t["h1"]}</h1>
     <p class="hero__kop">{t["k1"]}</p>
     <div class="knoppen">
-      <a class="knop knop--groen knop--klein" href="{url("foodtruck", L)}">{t["b_truck"]}</a>
-      <a class="knop knop--accent knop--klein" href="{url("catering", L)}">{t["b_cat"]}</a>
+      <a class="knop knop--groen knop--klein" href="{url("off_cat", L)}">{C[L]["knop_off"]}</a>
     </div>
   </div>
 </section>
@@ -1341,10 +1360,11 @@ for L in TALEN:
 
 <section class="sectie sectie--split">
   <div class="duo">
-    <div class="duo__beeld">{img("home-gerecht.webp", t["alt_visie"], 2000, 1333,sizes="(max-width: 800px) 100vw, 50vw")}</div>
+    <div class="duo__beeld duo__beeld--hoog">{img("home-focaccia.webp", t["alt_focaccia"], 998, 1575, sizes="(max-width: 800px) 100vw, 50vw")}</div>
     <div class="duo__tekst">
-      <h2>{t["k2"]}</h2>
-      {"".join(f"<p>{p}</p>" for p in t["p2"])}
+      <h2>{t["k_aanbod"]}</h2>
+      {"".join(f"<p>{p}</p>" for p in t["p_aanbod"])}
+      <div class="knoppen"><a class="knop knop--groen" href="{url("off_cat", L)}">{C[L]["knop_off"]}</a></div>
     </div>
   </div>
 </section>
@@ -1386,7 +1406,16 @@ for L in TALEN:
   </div>
 </section>
 
-{keuze_blok(L, "sectie sectie--linnen")}
+<section class="sectie sectie--split">
+  <div class="duo duo--omgekeerd">
+    <div class="duo__beeld">{img("home-gerecht.webp", t["alt_visie"], 2000, 1333,sizes="(max-width: 800px) 100vw, 50vw")}</div>
+    <div class="duo__tekst">
+      <h2>{t["k2"]}</h2>
+      {"".join(f"<p>{p}</p>" for p in t["p2"])}
+    </div>
+  </div>
+</section>
+
 
 <section class="sectie">
   <div class="container">
@@ -1742,7 +1771,13 @@ for L in TALEN:
 INDEX_PAGES = ["home", "catering", "foodtruck", "aanpak", "verhaal", "faq", "contact", "off_cat", "off_truck"]
 if any(c["publiceren"] for c in CASES_LIJST + KORTE_CASES):
     INDEX_PAGES += ["cases"] +["case_" + c["id"] for c in CASES_LIJST if c["publiceren"]]
-prio = {"home": "1.0", "catering": "0.9", "foodtruck": "0.9", "cases": "0.7"}
+INDEX_PAGES = [p for p in INDEX_PAGES if p not in PAUZE]
+# Pagina's op pauze niet laten rondslingeren in public/ (de bron blijft in dit bestand).
+for p in PAUZE:
+    for L in TALEN:
+        if os.path.exists(os.path.join(OUT, bestand(p, L))):
+            os.remove(os.path.join(OUT, bestand(p, L)))
+prio ={"home": "1.0", "catering": "0.9", "foodtruck": "0.9", "cases": "0.7"}
 
 # Oude losse cases-pagina's (vóór de cases-map van 20 oktober 2026) opruimen, anders botsen ze met cases/.
 for oud in ["cases.html", "en/cases.html", "fr/references.html"]:

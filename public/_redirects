@@ -23,6 +23,23 @@
 /website/social/facebook   https://www.facebook.com/profile.php?id=61572850222575  301
 /website/social/linkedin   https://www.linkedin.com/in/elias-nys-a01702294/  301
 
+# Voorlopige landingspagina (11 december 2026): deze pagina's staan even niet online (PAUZE in bouw.py)
+/ons-verhaal                   /                      302
+/onze-aanpak                   /                      302
+/foodtruck                     /                      302
+/catering                      /                      302
+/offerte-aanvragen-foodtruck   /offerte-aanvragen-catering     302
+/en/our-story                  /en/                   302
+/en/how-we-work                /en/                   302
+/en/food-truck                 /en/                   302
+/en/catering                   /en/                   302
+/en/quote-food-truck           /en/quote-catering     302
+/fr/notre-histoire             /fr/                   302
+/fr/notre-approche             /fr/                   302
+/fr/food-truck                 /fr/                   302
+/fr/traiteur                   /fr/                   302
+/fr/devis-food-truck           /fr/devis-traiteur     302
+
 # Taalspecifieke 404-pagina's
 /en/*                 /en/404.html                   404
 /fr/*                 /fr/404.html                   404
