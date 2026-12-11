@@ -1309,7 +1309,7 @@ ZICHTBARE_CASES = [c for c in CASES_LIJST if c["publiceren"] or CONCEPT]
 
 # ============================================================ HOME (wegschrijven)
 # Staat hier, na de cases, zodat de homepage de drie nieuwste gepubliceerde korte cases kan tonen.
-HOME_CASES = {"nl": "Voor wie ik kookte", "en": "Who I cooked for", "fr": "Pour qui j’ai cuisiné"}
+HOME_CASES = {"nl": "Recente realisaties", "en": "Recent work", "fr": "Réalisations récentes"}
 for L in TALEN:
     t = HOME[L]
     vert = f'<figcaption class="citaat__noot">{t["vertaald"]}</figcaption>' if t["vertaald"] else ""
