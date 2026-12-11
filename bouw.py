@@ -307,7 +307,7 @@ def met_punt(html):
     import re as _re
     def zet(m):
         attrs, binnen = m.group(2), m.group(3)
-        if any(k in attrs for k in ("visueel-verborgen", "case-kaart__titel", "teken__eventnaam")):
+        if any(k in attrs for k in ("visueel-verborgen", "case-kaart__titel", "teken__eventnaam", "geen-punt")):
             return m.group(0)
         tekst = _re.sub(r"<[^>]+>", "", binnen).strip()
         if not tekst or "{" in tekst or tekst[-1] in ".?!:…":
@@ -1381,7 +1381,7 @@ for L in TALEN:
 
 <section class="sectie">
   <div class="container">
-    <h2 class="kop-groot">{t["k_trots"]}</h2>
+    <h2 class="kop-groot geen-punt">{t["k_trots"]}</h2>
     {logoband(t)}
   </div>
 </section>
