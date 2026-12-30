@@ -13,7 +13,7 @@ if CONCEPT:
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(BRON, OUT, ignore=shutil.ignore_patterns("*.html", "sitemap.xml"))
 SITE = "https://www.opperdash.be"
-DATUM = "2026-10-20"
+DATUM = "2026-12-29"
 TALEN = ["nl", "en", "fr"]
 
 # Paginasleutel -> pad per taal ("" = startpagina van die taal)
@@ -99,15 +99,15 @@ SOCIAL = [("instagram", "https://instagram.com/opperdash", "Instagram"),
 
 ORG_ID = SITE + "/#organisatie"
 ORG_DESC = {
-    "nl": "Mediterraan geïnspireerde gerechten. Catering, buffet en foodtruck voor bedrijven en events.",
-    "en": "Mediterranean-inspired dishes. Catering, buffets and a food truck for companies and events.",
-    "fr": "Des plats d’inspiration méditerranéenne. Traiteur, buffet et food truck pour entreprises et événements.",
+    "nl": "Mediterrane focaccia in buffetvorm voor bedrijven, met sides, huisgemaakte ice tea en dessert. Vanuit Leuven, in heel België.",
+    "en": "Mediterranean focaccia served as a buffet for companies, with sides, homemade iced tea and dessert. From Leuven, throughout Belgium.",
+    "fr": "Focaccia méditerranéenne servie en buffet pour les entreprises, avec accompagnements, thé glacé maison et dessert. Depuis Louvain, dans toute la Belgique.",
 }
 
 
 def org(L):
     return {"@type": "FoodEstablishment", "@id": ORG_ID, "name": "Opperdash", "url": SITE + "/",
-            "logo": SITE + "/assets/img/og-opperdash.jpg", "image": SITE + "/assets/img/catering-sfeer.webp",
+            "logo": SITE + "/assets/img/og-opperdash.jpg", "image": SITE + "/assets/img/case-aexis.webp",
             "description": ORG_DESC[L], "email": "elias@opperdash.be", "telephone": "+32470326332",
             "address": {"@type": "PostalAddress", "addressLocality": "Leuven", "addressCountry": "BE"},
             "servesCuisine": ["Mediterranean"], "founder": {"@type": "Person", "name": "Elias Nys"},
@@ -325,7 +325,7 @@ def met_punt(html):
     return _re.sub(r"<h([12])([^>]*)>(.*?)</h\1>", zet, html, flags=_re.S)
 
 
-def pagina(page, L, titel, beschrijving, inhoud, index=True, schema=None, ogbeeld="og-opperdash.jpg", hero=None, ogalt="Opperdash: mediterraan geïnspireerde catering en foodtruck"):
+def pagina(page, L, titel, beschrijving, inhoud, index=True, schema=None, ogbeeld="og-opperdash.jpg", hero=None, ogalt="Opperdash: mediterrane focaccia voor bedrijven"):
     if page in PAUZE:
         return
     canon = SITE + url(page, L)
@@ -966,11 +966,11 @@ LAB = {
             ph_cat="Bonjour ! Nous cherchons un traiteur pour notre événement d’entreprise.", ph_truck="Bonjour ! Nous cherchons un food truck pour notre anniversaire, mariage ou festival en soirée."),
 }
 CONTACT = {
- "nl": dict(titel="Contact: catering of foodtruck aanvragen | Opperdash", desc="Neem contact op met Opperdash voor catering, een buffet of de foodtruck. Mail elias@opperdash.be, bel +32 470 32 63 32 of stuur je vraag via het formulier.",
+ "nl": dict(titel="Contact: focaccialunch aanvragen | Opperdash", desc="Neem contact op met Opperdash voor een focaccialunch met je team of op je event. Mail elias@opperdash.be, bel +32 470 32 63 32 of stuur je vraag via het formulier.",
             crumb="Contact", h1="Neem contact op", p="Vertel me over je event of stel je vraag. Ik antwoord binnen 24 uur.", vh="Contactformulier"),
- "en": dict(titel="Get in touch about catering or the food truck | Opperdash", desc="Contact Opperdash for catering, a buffet or the food truck. Email elias@opperdash.be, call +32 470 32 63 32 or send your question using the form.",
+ "en": dict(titel="Get in touch about a focaccia lunch | Opperdash", desc="Contact Opperdash for a focaccia lunch with your team or at your event. Email elias@opperdash.be, call +32 470 32 63 32 or send your question using the form.",
             crumb="Contact", h1="Get in touch", p="Tell me about your event or ask your question. I reply within 24 hours. I speak Dutch, English and French.", vh="Contact form"),
- "fr": dict(titel="Contact : traiteur ou food truck | Opperdash", desc="Contactez Opperdash pour un traiteur, un buffet ou le food truck. Écrivez à elias@opperdash.be, appelez le +32 470 32 63 32 ou utilisez le formulaire.",
+ "fr": dict(titel="Contact : demander un lunch focaccia | Opperdash", desc="Contactez Opperdash pour un lunch focaccia avec votre équipe ou lors de votre événement. Écrivez à elias@opperdash.be, appelez le +32 470 32 63 32 ou utilisez le formulaire.",
             crumb="Contact", h1="Contactez-moi", p="Parlez-moi de votre événement ou posez votre question. Je réponds dans les 24 heures. Je parle français, néerlandais et anglais.", vh="Formulaire de contact"),
 }
 for L in TALEN:
@@ -999,11 +999,11 @@ for L in TALEN:
 
 OFF = {
  "off_cat": {
-  "nl": dict(titel="Offerte aanvragen voor catering of buffet | Opperdash", desc="Vraag een offerte aan voor een buffet, catering aan tafel of een walking dinner. Vertel me datum, locatie en aantal gasten.",
+  "nl": dict(titel="Offerte aanvragen voor een focaccialunch | Opperdash", desc="Vraag een offerte aan voor een koud buffet met mediterrane focaccia voor je bedrijf. Vertel me de datum, de locatie en het aantal gasten.",
              crumb="Offerte catering", h1="Offerte aanvragen", p="Vertel me wat je plant: de datum, de locatie, het aantal gasten en het soort moment. Ik neem binnen de 24 uur contact met je op.", vh="Offerteformulier catering"),
-  "en": dict(titel="Request a quote for catering or a buffet | Opperdash", desc="Request a quote for a buffet, seated catering or a walking dinner. Tell me the date, location and number of guests.",
+  "en": dict(titel="Request a quote for a focaccia lunch | Opperdash", desc="Request a quote for a cold buffet of Mediterranean focaccia for your company. Tell me the date, location and number of guests.",
              crumb="Catering quote", h1="Request a quote", p="Tell me what you are planning: the date, the location, the number of guests and the kind of occasion. I will get back to you within 24 hours.", vh="Catering quote form"),
-  "fr": dict(titel="Demander un devis traiteur ou buffet | Opperdash", desc="Demandez un devis pour un buffet, un service à table ou un walking dinner. Indiquez la date, le lieu et le nombre d’invités.",
+  "fr": dict(titel="Demander un devis pour un lunch focaccia | Opperdash", desc="Demandez un devis pour un buffet froid de focaccia méditerranéenne pour votre entreprise. Indiquez la date, le lieu et le nombre d’invités.",
              crumb="Devis traiteur", h1="Demander un devis", p="Dites-moi ce que vous préparez : la date, le lieu, le nombre d’invités et le type d’événement. Je vous recontacte dans les 24 heures.", vh="Formulaire de devis traiteur")},
  "off_truck": {
   "nl": dict(titel="Foodtruck aanvragen voor je event | Opperdash", desc="Vraag een voorstel op maat aan voor de foodtruck van Opperdash. Ik bekijk locatie, aantal gasten en timing en bezorg je een duidelijke offerte.",
@@ -1019,17 +1019,17 @@ OFF_STAPPEN = {
     ("Je aanvraag", "Vul het formulier in. Vertel me de datum, de locatie, het aantal gasten en het soort moment."),
     ("Binnen 24 uur", "Ik neem binnen de 24 uur contact met je op."),
     ("Een voorstel op maat", "Ik luister naar je wensen, je gasten en het moment, en doe een voorstel dat daarbij past."),
-    ("Zorgeloos", "Op de dag zelf open je enkel de deuren en voorzie je elektriciteit. Ik zorg voor al de rest, van servies tot eventueel meubilair.")]),
+    ("Zorgeloos", "Jij voorziet een tafel en elektriciteit. Ik breng borden, planken, tafeldecoratie en servetten mee, blijf tot na de lunch en ruim alles op.")]),
  "en": ("Next steps", [
     ("Your request", "Fill in the form. Tell me the date, the location, the number of guests and the kind of occasion."),
     ("Within 24 hours", "I will get back to you within 24 hours."),
     ("A tailored proposal", "I listen to your wishes, your guests and the occasion, and make a proposal that fits."),
-    ("Carefree", "On the day itself, all you do is open the doors and provide electricity. I take care of everything else, from tableware to furniture if needed.")]),
+    ("Carefree", "You provide a table and electricity. I bring plates, boards, table decoration and napkins, stay until after lunch and clear everything away.")]),
  "fr": ("La suite", [
     ("Votre demande", "Remplissez le formulaire. Indiquez-moi la date, le lieu, le nombre d’invités et le type d’événement."),
     ("Dans les 24 heures", "Je vous recontacte dans les 24 heures."),
     ("Une proposition sur mesure", "J’écoute vos souhaits, vos invités et le moment, puis je fais une proposition adaptée."),
-    ("Sans souci", "Le jour même, vous n’avez qu’à ouvrir les portes et à prévoir l’électricité. Je m’occupe de tout le reste, de la vaisselle au mobilier si nécessaire.")]),
+    ("Sans souci", "Vous prévoyez une table et l’électricité. J’apporte les assiettes, les planches, la décoration de table et les serviettes, je reste jusqu’à la fin du lunch et je range tout.")]),
 }
 
 
@@ -1072,7 +1072,7 @@ for page, formnaam, onderwerp, verplicht_extra, ph in [
     </div>
   </div>
 </section>
-''', ogbeeld=("og-catering.jpg" if page == "off_cat" else "og-foodtruck.jpg"), ogalt=t["titel"].split(" | ")[0], schema=[breadcrumbs(page, L, t["crumb"])])
+''', ogbeeld=("og-focaccia.jpg" if page == "off_cat" else "og-foodtruck.jpg"), ogalt=t["titel"].split(" | ")[0], schema=[breadcrumbs(page, L, t["crumb"])])
 
 BEDANKT = {
  "nl": ("Bedankt voor je bericht | Opperdash", "Bedankt!", "Je bericht is verstuurd. Ik neem binnen de 24 uur contact met je op.", "Ga naar de startpagina"),
@@ -1262,56 +1262,56 @@ for c in ZICHTBARE_CASES:
 KORTE_CASES = [
  dict(id="aexis-medical", publiceren=True, nb="", beeld=("case-aexis.webp", 1500, 1000),
       beelden=[("case-aexis-1.webp", 900, 1200), ("case-aexis-2.webp", 900, 1200), ("case-aexis-3.webp", 900, 1200)],
-      nl=dict(naam="Aexis Medical", meta="Buffet · Bouge · ± 35 gasten", alt="Focaccia met basilicumpesto, Parmaham, komkommer en rucola",
+      nl=dict(naam="Aexis Medical", meta="Focaccialunch · Bouge · ± 35 gasten", alt="Focaccia met basilicumpesto, Parmaham, komkommer en rucola",
               alts=["Focaccia met Parmaham en basilicumpesto, van bovenaf", "Focaccia met basilicumpesto, Parmaham, komkommer en rucola", "Twee stukken belegde focaccia in de hand"],
-              tekst="Voor een opleidingsdag van Franstalige verpleegkundigen in Bouge zette ik van 8 uur tot de laatste pauze koffie, thee en huisgemaakte limonade klaar. ’s Middags een focaccialunch à volonté: Parmaham met huisbereide basilicumpesto en gepekelde komkommer, comté met olijvenpesto en gegrilde courgette, en gerookte zalm met kruidenkaas en venkel. Alle kaartjes in het Frans, met de allergenen erbij."),
-      en=dict(naam="Aexis Medical", meta="Buffet · Bouge · ± 35 guests", alt="Focaccia with basil pesto, Parma ham, cucumber and rocket",
+              tekst="Voor een opleidingsdag van Franstalige verpleegkundigen in Bouge zette ik van 8 uur tot de laatste pauze koffie, thee en huisgemaakte limonade klaar. ’s Middags een focaccialunch: Parmaham met huisbereide basilicumpesto en gepekelde komkommer, comté met olijvenpesto en gegrilde courgette, en gerookte zalm met kruidenkaas en venkel. Alle kaartjes in het Frans, met de allergenen erbij."),
+      en=dict(naam="Aexis Medical", meta="Focaccia lunch · Bouge · ± 35 guests", alt="Focaccia with basil pesto, Parma ham, cucumber and rocket",
               alts=["Focaccia with Parma ham and basil pesto, from above", "Focaccia with basil pesto, Parma ham, cucumber and rocket", "Two pieces of filled focaccia held in a hand"],
-              tekst="For a training day for French-speaking nurses in Bouge, I had coffee, tea and homemade lemonade ready from 8 am until the last break. At lunchtime, all-you-can-eat focaccia: Parma ham with homemade basil pesto and pickled cucumber, Comté with olive pesto and grilled courgette, and smoked salmon with herb cheese and fennel. Every label in French, with the allergens listed."),
-      fr=dict(naam="Aexis Medical", meta="Buffet · Bouge · ± 35 invités", alt="Focaccia au pesto de basilic, jambon de Parme, concombre et roquette",
+              tekst="For a training day for French-speaking nurses in Bouge, I had coffee, tea and homemade lemonade ready from 8 am until the last break. At lunchtime, a focaccia lunch: Parma ham with homemade basil pesto and pickled cucumber, Comté with olive pesto and grilled courgette, and smoked salmon with herb cheese and fennel. Every label in French, with the allergens listed."),
+      fr=dict(naam="Aexis Medical", meta="Lunch focaccia · Bouge · ± 35 invités", alt="Focaccia au pesto de basilic, jambon de Parme, concombre et roquette",
               alts=["Focaccia au jambon de Parme et pesto de basilic, vue de dessus", "Focaccia au pesto de basilic, jambon de Parme, concombre et roquette", "Deux morceaux de focaccia garnie tenus en main"],
-              tekst="Pour une journée de formation d’infirmiers et d’infirmières à Bouge, j’ai préparé café, thé et limonade maison de 8 h jusqu’à la dernière pause. À midi, un lunch focaccia à volonté : jambon de Parme, pesto de basilic maison et concombre au vinaigre, comté, pesto d’olives et courgette grillée, et saumon fumé, fromage aux herbes et fenouil. Toutes les étiquettes en français, avec les allergènes.")),
+              tekst="Pour une journée de formation d’infirmiers et d’infirmières à Bouge, j’ai préparé café, thé et limonade maison de 8 h jusqu’à la dernière pause. À midi, un lunch focaccia : jambon de Parme, pesto de basilic maison et concombre au vinaigre, comté, pesto d’olives et courgette grillée, et saumon fumé, fromage aux herbes et fenouil. Toutes les étiquettes en français, avec les allergènes.")),
  dict(id="asmodee", publiceren=True, nb="", beeld=("case-asmodee.webp", 1200, 800),
-      nl=dict(naam="Asmodee", meta="Foodtruck · Kortenberg · ± 160 gasten", alt="De rode foodtruck van Opperdash ’s avonds bij Asmodee, met twee koks aan het werk",
+      nl=dict(naam="Asmodee", meta="Kortenberg · ± 160 gasten", alt="Twee koks van Opperdash aan het werk tijdens het avondevent bij Asmodee",
               tekst="Voor de showroomavond serveerde ik citroen-tijm kippendij of curryseitan met kruidige bulgur, geroosterde pompoen, champignonduxelles, rodekoolsalade en za’atar-yoghurt."),
-      en=dict(naam="Asmodee", meta="Food truck · Kortenberg · ± 160 guests", alt="The red Opperdash food truck in the evening at Asmodee, with two cooks at work",
+      en=dict(naam="Asmodee", meta="Kortenberg · ± 160 guests", alt="Two Opperdash cooks at work during the evening event at Asmodee",
               tekst="For their showroom evening I served lemon-thyme chicken thigh or curried seitan with herby bulgur, roasted pumpkin, mushroom duxelles, red cabbage salad and za’atar yoghurt."),
-      fr=dict(naam="Asmodee", meta="Food truck · Kortenberg · ± 160 invités", alt="Le food truck rouge d’Opperdash en soirée chez Asmodee, avec deux cuisiniers au travail",
+      fr=dict(naam="Asmodee", meta="Kortenberg · ± 160 invités", alt="Deux cuisiniers d’Opperdash au travail pendant la soirée chez Asmodee",
               tekst="Pour leur soirée showroom, j’ai servi de la cuisse de poulet citron-thym ou du seitan au curry, avec boulgour aux herbes, potiron rôti, duxelles de champignons, salade de chou rouge et yaourt au za’atar.")),
  dict(id="xandres", publiceren=True, nb="", beeld=("case-xandres.webp", 1440, 960),
-      nl=dict(naam="Xandres", meta="Foodtruck · Destelbergen · ± 50 gasten", alt="Elias en een collega van Opperdash aan de ontvangstbalie van Xandres",
+      nl=dict(naam="Xandres", meta="Destelbergen · ± 50 gasten", alt="Elias en een collega van Opperdash aan de ontvangstbalie van Xandres",
               tekst="Voor het jubilarisfeest serveerde ik lemon-pepper chicken en curryseitan, met huisbereide limonades en pinda-chocotaart. Bijna 50 medewerkers aten binnen 30 minuten en gingen daarna terug aan het werk."),
-      en=dict(naam="Xandres", meta="Food truck · Destelbergen · ± 50 guests", alt="Elias and an Opperdash colleague at the Xandres reception desk",
+      en=dict(naam="Xandres", meta="Destelbergen · ± 50 guests", alt="Elias and an Opperdash colleague at the Xandres reception desk",
               tekst="For their anniversary celebration I served lemon-pepper chicken and curried seitan, with homemade lemonades and peanut chocolate tart. Almost 50 employees ate within 30 minutes and went straight back to work."),
-      fr=dict(naam="Xandres", meta="Food truck · Destelbergen · ± 50 invités", alt="Elias et un collègue d’Opperdash à l’accueil de Xandres",
+      fr=dict(naam="Xandres", meta="Destelbergen · ± 50 invités", alt="Elias et un collègue d’Opperdash à l’accueil de Xandres",
               tekst="Pour la fête des jubilaires, j’ai servi du poulet citron-poivre et du seitan au curry, avec des limonades maison et une tarte chocolat cacahuète. Près de 50 collaborateurs ont mangé en 30 minutes avant de reprendre le travail.")),
  dict(id="kul", publiceren=True, nb="", beeld=("case-kul.webp", 2302, 1535),
-      nl=dict(naam="KU Leuven", meta="Foodtruck · Leuven · 26 gasten", alt="Pulled beef met spitskool-appelslaw en lente-ui in een witte keramische kom",
+      nl=dict(naam="KU Leuven", meta="Leuven · 26 gasten", alt="Pulled beef met spitskool-appelslaw en lente-ui in een witte keramische kom",
               tekst="Een bedankmoment voor de collega’s na het academiejaar. Twee amuses, pulled beef met spitskool-appelslaw of gegrilde perzik met burrata, en daarna rosé chateaubriand of curryseitan met parelcouscous en ratatouille. Met huisgemaakte limonades en pinda-chocotaart."),
-      en=dict(naam="KU Leuven", meta="Food truck · Leuven · 26 guests", alt="Pulled beef with pointed cabbage and apple slaw and spring onion in a white ceramic bowl",
+      en=dict(naam="KU Leuven", meta="Leuven · 26 guests", alt="Pulled beef with pointed cabbage and apple slaw and spring onion in a white ceramic bowl",
               tekst="A thank-you to colleagues at the end of the academic year. Two amuse-bouches, pulled beef with pointed cabbage and apple slaw or grilled peach with burrata, then pink chateaubriand or curried seitan with pearl couscous and ratatouille. With homemade lemonades and peanut chocolate tart."),
-      fr=dict(naam="KU Leuven", meta="Food truck · Louvain · 26 invités", alt="Effiloché de bœuf, salade de chou pointu et pomme et oignon nouveau dans un bol en céramique blanche",
+      fr=dict(naam="KU Leuven", meta="Louvain · 26 invités", alt="Effiloché de bœuf, salade de chou pointu et pomme et oignon nouveau dans un bol en céramique blanche",
               tekst="Un moment pour remercier les collègues à la fin de l’année académique. Deux amuse-bouches, effiloché de bœuf avec une salade de chou pointu et pomme ou pêche grillée et burrata, puis chateaubriand rosé ou seitan au curry avec couscous perlé et ratatouille. Avec des limonades maison et une tarte chocolat cacahuète.")),
  dict(id="3p", publiceren=True, nb="", beeld=("case-3p.webp", 1536, 1024),
-      nl=dict(naam="3P", meta="Foodtruck · ± 40 gasten", alt="Elias werkt een gerecht af in de foodtruck van Opperdash",
+      nl=dict(naam="3P", meta="± 40 gasten", alt="Elias werkt een gerecht af",
               tekst="Lunch voor het hele team: kip met citroen en peper of seitancurry, met kruidige bulgur, gegrilde courgette, kerstomaten met rodewijnazijn, een yoghurt-komkommersalade en een licht pittige hummusdressing."),
-      en=dict(naam="3P", meta="Food truck · ± 40 guests", alt="Elias finishing a dish in the Opperdash food truck",
+      en=dict(naam="3P", meta="± 40 guests", alt="Elias finishing a dish",
               tekst="Lunch for the whole team: lemon-pepper chicken or seitan curry, with spiced bulgur, grilled courgette, cherry tomatoes with red wine vinegar, a yoghurt and cucumber salad and a lightly spicy hummus dressing."),
-      fr=dict(naam="3P", meta="Food truck · ± 40 invités", alt="Elias termine un plat dans le food truck Opperdash",
+      fr=dict(naam="3P", meta="± 40 invités", alt="Elias termine un plat",
               tekst="Un lunch pour toute l’équipe : poulet citron-poivre ou curry de seitan, avec boulgour épicé, courgette grillée, tomates cerises au vinaigre de vin rouge, une salade yaourt-concombre et une sauce houmous légèrement relevée.")),
  dict(id="couleur-cafe", publiceren=True, nb="", beeld=("case-couleur-cafe.webp", 2304, 1536),
-      nl=dict(naam="Couleur Café", meta="Foodtruck · Festival · Brussel", alt="De tent van Opperdash met gasten",
+      nl=dict(naam="Couleur Café", meta="Festival · Brussel", alt="De tent van Opperdash met gasten",
               tekst="Een festivalweekend aan het Atomium in Brussel. Kippendij of seitancurry met krieltjes, zoete aardappel, komkommer, radijs, feta en hummus. Zonder rundvlees en zonder ingevlogen producten."),
-      en=dict(naam="Couleur Café", meta="Food truck · Festival · Brussels", alt="The Opperdash tent with guests",
+      en=dict(naam="Couleur Café", meta="Festival · Brussels", alt="The Opperdash tent with guests",
               tekst="A festival weekend at the Atomium in Brussels. Chicken thigh or seitan curry with baby potatoes, sweet potato, cucumber, radish, feta and hummus. No beef and no air-freighted produce."),
-      fr=dict(naam="Couleur Café", meta="Food truck · Festival · Bruxelles", alt="La tente Opperdash avec des invités",
+      fr=dict(naam="Couleur Café", meta="Festival · Bruxelles", alt="La tente Opperdash avec des invités",
               tekst="Un week-end de festival à l’Atomium, à Bruxelles. Cuisse de poulet ou curry de seitan avec pommes grenaille, patate douce, concombre, radis, feta et houmous. Sans bœuf et sans produits importés par avion.")),
  dict(id="veritas", publiceren=True, nb="", beeld=("case-veritas.webp", 2400, 1597),
-      nl=dict(naam="Veritas", meta="Foodtruck · Kontich · ± 100 gasten", alt="Elias aan de toonbank van de foodtruck van Opperdash",
+      nl=dict(naam="Veritas", meta="Kontich · ± 100 gasten", alt="Elias aan het werk aan de toonbank van Opperdash",
               tekst="Lunch voor zo’n 100 medewerkers, in twee shifts. Kippendij of seitancurry met zoete aardappel, krieltjes, boontjes, rode biet, feta en hummus."),
-      en=dict(naam="Veritas", meta="Food truck · Kontich · ± 100 guests", alt="Elias at the counter of the Opperdash food truck",
+      en=dict(naam="Veritas", meta="Kontich · ± 100 guests", alt="Elias at work at the Opperdash counter",
               tekst="Lunch for around 100 employees, in two sittings. Chicken thigh or seitan curry with sweet potato, baby potatoes, green beans, beetroot, feta and hummus."),
-      fr=dict(naam="Veritas", meta="Food truck · Kontich · ± 100 invités", alt="Elias au comptoir du food truck Opperdash",
+      fr=dict(naam="Veritas", meta="Kontich · ± 100 invités", alt="Elias au travail au comptoir d’Opperdash",
               tekst="Un lunch pour une centaine de collaborateurs, en deux services. Cuisse de poulet ou curry de seitan avec patate douce, pommes grenaille, haricots verts, betterave, feta et houmous.")),
 ]
 # Conceptcases en interne notities staan in concepten.py naast dit script. Dat bestand staat NIET in git
@@ -1425,38 +1425,38 @@ for L in TALEN:
   </div>
 </section>
 {slotband(L)}
-''', ogbeeld="og-home.jpg", ogalt=t["alt_hero"], schema=[org(L), {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Opperdash",
+''', ogbeeld="og-home-tuin.jpg", ogalt=t["alt_tuin"], schema=[org(L), {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Opperdash",
                       "inLanguage": ["nl-BE", "en", "fr-BE"], "publisher": {"@id": ORG_ID}}])
 
 for c in ZICHTBARE_CASES:
     PAD["case_" + c["id"]] = {L: PAD["cases"][L] + c[L]["slug"] for L in TALEN}
 
 CASES = {
- "nl": dict(titel="Cases: catering en foodtruck op bedrijfsevents | Opperdash",
-            desc="Bekijk enkele events die Opperdash verzorgde: personeelsfeesten, teamevents en bedrijfslunches met foodtruck of buffet. Wat ik serveerde en hoe ik het aanpakte.",
+ "nl": dict(titel="Cases: lunches en events voor bedrijven | Opperdash",
+            desc="Bekijk enkele lunches en events die ik voor bedrijven verzorgde, van een opleidingsdag met focaccia tot een personeelsfeest. Wat ik serveerde en voor hoeveel gasten.",
             leeg_desc="Binnenkort toon ik hier events die Opperdash verzorgde voor bedrijven en privéfeesten.",
             crumb="Cases", h1="Cases", alt_hero="Bruschetta met tomaat en basilicum op een bord, tussen gasten aan tafel",
-            intro="Een kijk achter de schermen van enkele events die ik verzorgde: voor wie ik kookte, wat er op het bord kwam en hoe ik het aanpakte.",
+            intro="Een kijk achter de schermen van enkele events die ik verzorgde. Vandaag serveer ik mediterrane focaccia in buffetvorm. Bij de oudere events lees je wat ik toen kookte.",
             leeg="Deze pagina komt binnenkort. Hier toon ik straks events die ik verzorgde voor bedrijven en privéfeesten.",
             p2="Benieuwd wat ik voor jouw event kan doen?", b1="Catering", b2="Contact",
             meer="Lees de case", terug="Alle cases", k_vraag="De vraag", k_menu="Wat ik serveerde", k_aanpak="Hoe ik het aanpakte",
             cta="Ook zo’n event in gedachten?", gasten="gasten", truck="Foodtruck", cat="Catering",
             concept="Concept: niet gepubliceerd. Gegevens tussen [ ] nog te bevestigen."),
- "en": dict(titel="Cases: catering and food truck at company events | Opperdash",
-            desc="See some of the events Opperdash catered: staff parties, team events and company lunches with the food truck or a buffet. What I served and how I did it.",
+ "en": dict(titel="Cases: lunches and events for companies | Opperdash",
+            desc="See some of the lunches and events I catered for companies, from a training day with focaccia to a staff party. What I served and for how many guests.",
             leeg_desc="Coming soon: events Opperdash catered for companies and private parties.",
             crumb="Cases", h1="Cases", alt_hero="Bruschetta with tomato and basil on a plate, between guests at a table",
-            intro="A look behind the scenes of some of the events I catered: who I cooked for, what ended up on the plate and how I approached it.",
+            intro="A look behind the scenes of some of the events I catered. Today I serve Mediterranean focaccia as a buffet. For the earlier events, you can read what I cooked at the time.",
             leeg="This page is coming soon. Here I will show events I catered for companies and private parties.",
             p2="Curious what I can do for your event?", b1="Catering", b2="Contact",
             meer="Read the case", terug="All cases", k_vraag="The brief", k_menu="What I served", k_aanpak="How I did it",
             cta="Planning an event like this?", gasten="guests", truck="Food truck", cat="Catering",
             concept="Draft: not published. Details in [ ] still to be confirmed."),
- "fr": dict(titel="Références : traiteur et food truck en entreprise | Opperdash",
-            desc="Découvrez quelques événements servis par Opperdash : fêtes du personnel, événements d’équipe et lunchs d’entreprise, en food truck ou en buffet.",
+ "fr": dict(titel="Références : lunchs et événements d’entreprise | Opperdash",
+            desc="Découvrez quelques lunchs et événements que j’ai servis pour des entreprises, d’une journée de formation avec focaccia à une fête du personnel.",
             leeg_desc="Bientôt : les événements qu’Opperdash a servis pour des entreprises et des fêtes privées.",
             crumb="Références", h1="Références", alt_hero="Bruschetta à la tomate et au basilic sur une assiette, entre des convives à table",
-            intro="Les coulisses de quelques événements que j’ai servis : pour qui j’ai cuisiné, ce qui s’est retrouvé dans l’assiette et comment je m’y suis pris.",
+            intro="Les coulisses de quelques événements que j’ai servis. Aujourd’hui, je sers de la focaccia méditerranéenne en buffet. Pour les événements plus anciens, vous lisez ce que j’ai cuisiné à l’époque.",
             leeg="Cette page arrive bientôt. Vous y découvrirez les événements que j’ai servis pour des entreprises et des fêtes privées.",
             p2="Envie de savoir ce que je peux faire pour votre événement ?", b1="Traiteur", b2="Contact",
             meer="Lire la référence", terug="Toutes les références", k_vraag="La demande", k_menu="Ce que j’ai servi", k_aanpak="Mon approche",
@@ -1537,8 +1537,8 @@ for L in TALEN:
   <div class="container cta">
     <h2>{t["cta"]}</h2>
     <div class="knoppen cta__knoppen">
-      <a class="knop knop--linnen" href="{url("off_cat", L)}">{C[L]["boek_cat"]}</a>
-      <a class="knop" href="{url("off_truck", L)}">{C[L]["boek_truck"]}</a>
+      <a class="knop knop--linnen" href="{url("off_cat", L)}">{C[L]["knop_off"]}</a>
+      <a class="knop" href="{url("contact", L)}">{t["b2"]}</a>
     </div>
   </div>
 </section>''', hero="cases-hero.webp", index=not CONCEPT or any(c["publiceren"] for c in CASES_LIJST + KORTE_CASES),
@@ -1618,120 +1618,108 @@ for L in TALEN:
 # ============================================================ VEELGESTELDE VRAGEN
 # Alleen feiten die in Context/Product.md en Context/brand.md bevestigd zijn.
 FAQ = {
- "nl": dict(titel="Veelgestelde vragen over catering en foodtruck | Opperdash",
-    desc="Antwoorden op wat klanten mij vaak vragen: formules, allergieën, wat ik meebreng, wat ik nodig heb op locatie, de offerte en de betaling.",
+ "nl": dict(titel="Veelgestelde vragen over de focaccialunch | Opperdash",
+    desc="Antwoorden op wat klanten mij vaak vragen over de focaccialunch: het aanbod, allergieën, wat ik meebreng, wat ik nodig heb op locatie, de offerte en de betaling.",
     crumb="Veelgestelde vragen", h1="Meest gestelde vragen",
     intro="Hier vind je antwoorden op wat klanten mij vaak vragen. Staat je vraag er niet bij? Neem gerust contact op.",
     groepen=[
      ("Het aanbod", [
-      ("Wat biedt Opperdash aan?", ["Ik kook mediterraan geïnspireerde gerechten. Je kiest uit vier formules:",
-       [("Foodtruck:", "hoofdgerechten, efficiënt geserveerd vanuit de truck."),
-        ("Buffet:", "gerechten mooi gepresenteerd in schalen, waar je gasten zelf van nemen."),
-        ("Catering aan tafel:", "een menu van meerdere gangen, aan tafel geserveerd."),
-        ("Walking dinner:", "meerdere kleine gerechten die je gasten staand eten.")],
-       "Elke formule kan je aanvullen met hapjes, desserts en dranken."]),
-      ("Wat is het verschil tussen de foodtruck en een buffet?", "Bij de foodtruck dresseer ik ieder bord ter plaatse en serveer ik vanuit de truck. Bij een buffet presenteer ik de gerechten in mooie serveerschalen en nemen je gasten zelf."),
-      ("Kan je in de keuken op onze locatie koken?", "Ja. Voor catering aan tafel en een walking dinner kook ik ter plaatse. Daarvoor raad ik een volledig uitgeruste keuken aan, met oven, kookvuur, voldoende koelruimte en werkruimte. Is er geen keuken op je locatie? Dan denk ik graag mee en bekijken we samen wat mogelijk is."),
-      ("Voor wie kook je?", "Voor bedrijven, teamevents, personeelsfeesten en privéfeesten."),
+      ("Wat biedt Opperdash aan?", ["Ik serveer mediterrane focaccia in buffetvorm, voor bedrijven die met een grote groep eten. Het buffet kan je aanvullen met:",
+       [("Sides:", "keuze uit drie salades, afhangend van het seizoen."),
+        ("Dranken:", "water, huisgemaakte ice tea, koffie en thee."),
+        ("Dessert:", "een brownie of appelcrème met yoghurt.")]]),
+      ("Welke focaccia’s zijn er?", "Verse focaccia met Parma, met comté en met gerookte zalm. Elke focaccia krijgt een spread, een eiwit en twee groenten."),
+      ("Is het een koud of een warm buffet?", "Altijd een koud buffet. De focaccia komt op kamertemperatuur en in stukken op tafel."),
+      ("Voor wie is de focaccialunch?", "Voor bedrijven die met een groep samen eten, bijvoorbeeld op een opleidingsdag, een teamdag of een event."),
      ]),
      ("Het eten", [
-      ("Wat maakt je gerechten anders?", "Op veel events kies je tussen burgers, frieten en pizza, of een lichte salade. Ik kook wat daartussen ontbreekt: mediterraan geïnspireerde gerechten met producten van het seizoen."),
-      ("Verandert het menu?", "Ja, mijn menu volgt het seizoen. Producten kies ik op smaak, herkomst en seizoen."),
-      ("Zijn er vegetarische of vegan gerechten?", "Ja. Ik bereid zowel vegetarische als niet-vegetarische gerechten, en vegan is mogelijk. Geef je wensen mee bij je aanvraag."),
-      ("Hou je rekening met allergieën?", "Ja. Geef allergieën uiterlijk vijf werkdagen voor het event door, samen met het definitieve aantal gasten. Dan hou ik er in de bereiding rekening mee."),
-      ("Kan het ook met vis in plaats van vlees?", "Ja, vis is mogelijk in plaats van vlees, tegen een meerprijs."),
-      ("Kan je ook dranken voorzien?", "Ja. Ik kan huisgemaakte limonade, mocktails en plat of bruisend water voorzien."),
+      ("Wat maakt deze lunch anders?", "Veel bedrijven kennen de broodjes die altijd hetzelfde zijn. Bij mij komt er mediterrane focaccia op planken op tafel, met sides, ice tea en dessert erbij als je dat wil."),
+      ("Verandert het menu?", "Ja, het beleg volgt het seizoen. Producten kies ik op smaak, herkomst en seizoen."),
+      ("Zijn er vegetarische of vegan opties?", "De focaccia met comté is zonder vlees of vis. Eet iemand vegan of zijn er andere wensen? Geef het mee bij je aanvraag, dan bekijken we samen wat mogelijk is."),
+      ("Hou je rekening met allergieën?", "Ja. Geef allergieën uiterlijk vijf werkdagen voor het event door, samen met het definitieve aantal gasten. Bij elke focaccia staat een kaartje met de allergenen. Focaccia bevat gluten, en kruiscontact is nooit volledig uit te sluiten."),
+      ("Kan je ook dranken voorzien?", "Ja: water, huisgemaakte ice tea, koffie en thee."),
      ]),
      ("Praktisch", [
-      ("Wat breng je mee?", "Keramisch servies en echt bestek. Tafels en stoelen kan ik in de offerte opnemen, en zaalpersoneel kan op aanvraag."),
-      ("Wat heb je nodig op locatie?", [[
-       ("Foodtruck:", "een standplaats van 3 bij 3 meter en twee normale stopcontacten op een apart circuit."),
-       ("Buffet:", "tafels en één normaal stopcontact."),
-       ("Catering aan tafel of walking dinner:", "ik raad een volledig uitgeruste keuken aan. Is die er niet, dan denk ik graag mee.")]]),
-      ("Waar ben je actief?", "Ik kook vanuit Leuven en kom naar je locatie, overal in België. De verplaatsing reken ik per kilometer, heen en terug."),
+      ("Wat breng je mee?", "Borden, planken, tafeldecoratie en servetten."),
+      ("Wat heb je nodig op locatie?", "Een tafel voor het buffet en elektriciteit. Heb je geen tafel? Dan kan ik die ook voorzien."),
+      ("Is er een keuken nodig op onze locatie?", "Nee. Ik bereid alles vooraf en bouw het buffet bij jullie op."),
+      ("Blijf je ter plaatse?", "Ja. Ik blijf tot na de lunch en ruim alles op."),
+      ("Waar ben je actief?", "Ik werk vanuit Leuven en kom naar je locatie, overal in België. De verplaatsing reken ik per kilometer, heen en terug."),
      ]),
      ("Offerte en betaling", [
-      ("Hoe vraag ik een offerte aan?", "Via het offerteformulier voor catering of foodtruck, per mail of telefonisch. Ik bekijk je wensen en stel de offerte samen met jou op."),
-      ("Wat staat er in een offerte?", "De prijs per persoon voor de gekozen gerechten, een vaste opstartkost en de verplaatsing. Alle prijzen zijn exclusief btw."),
-      ("Hoe werkt de betaling?", "Bij bevestiging betaal je een voorschot van 20% van de totaalfactuur, met een minimum van € 500. Het voorschot betaal je uiterlijk vijf werkdagen voor het event."),
+      ("Hoe vraag ik een offerte aan?", "Via het offerteformulier, per mail of telefonisch. Ik bekijk je wensen en stel de offerte op maat op."),
+      ("Wat staat er in een offerte?", "De prijs per persoon voor wat je kiest, een vaste opstartkost en de verplaatsing. Alle prijzen zijn exclusief btw."),
+      ("Hoe werkt de betaling?", "Bij bevestiging betaal je een voorschot van 20% van de totaalfactuur, met een minimum van € 500. Het voorschot betaal je uiterlijk vijf werkdagen voor het event. De factuur is betaalbaar tot 30 dagen na ontvangst."),
       ("Tot wanneer kan ik het aantal gasten aanpassen?", "Het definitieve aantal gasten geef je uiterlijk vijf werkdagen voor het event door."),
      ]),
     ], slot="Nog een vraag?", b1="Neem contact op", b2="Vraag offerte aan"),
- "en": dict(titel="Frequently asked questions about the catering | Opperdash",
-    desc="Answers to what clients often ask me: formats, allergies, what I bring, what I need on site, the quote and payment.",
+ "en": dict(titel="Frequently asked questions about the focaccia lunch | Opperdash",
+    desc="Answers to what clients often ask me about the focaccia lunch: what I offer, allergies, what I bring, what I need on site, the quote and payment.",
     crumb="FAQ", h1="Frequently asked questions",
     intro="Here you will find answers to what clients often ask me. Can’t find your question? Feel free to get in touch.",
     groepen=[
      ("What I offer", [
-      ("What does Opperdash offer?", ["I cook Mediterranean-inspired dishes. You choose from four formats:",
-       [("Food truck:", "main courses, served efficiently from the truck."),
-        ("Buffet:", "dishes beautifully presented in serving dishes, where your guests help themselves."),
-        ("Seated catering:", "a menu of several courses, served at the table."),
-        ("Walking dinner:", "several small dishes that your guests eat standing up.")],
-       "Every format can be extended with appetisers, desserts and drinks."]),
-      ("What is the difference between the food truck and a buffet?", "With the food truck I plate every dish on site and serve from the truck. With a buffet I present the dishes in beautiful serving dishes and your guests help themselves."),
-      ("Can you cook in the kitchen at our venue?", "Yes. For seated catering and walking dinners I cook on site. I recommend a fully equipped kitchen, with an oven, hob, enough cold storage and work space. No kitchen at your venue? I am happy to think along and look at what is possible together."),
-      ("Who do you cook for?", "For companies, team events, staff parties and private parties."),
+      ("What does Opperdash offer?", ["I serve Mediterranean focaccia as a buffet, for companies eating with a large group. You can extend the buffet with:",
+       [("Sides:", "a choice of three salads, depending on the season."),
+        ("Drinks:", "water, homemade iced tea, coffee and tea."),
+        ("Dessert:", "a brownie or apple cream with yoghurt.")]]),
+      ("Which focaccias are there?", "Fresh focaccia with Parma ham, with Comté and with smoked salmon. Every focaccia gets a spread, a protein and two vegetables."),
+      ("Is it a cold or a hot buffet?", "Always a cold buffet. The focaccia is served at room temperature and in pieces."),
+      ("Who is the focaccia lunch for?", "For companies eating together as a group, for example at a training day, a team day or an event."),
      ]),
      ("The food", [
-      ("What makes your dishes different?", "At many events you choose between burgers, fries and pizza, or a light salad. I cook what is missing in between: Mediterranean-inspired dishes with seasonal produce."),
-      ("Does the menu change?", "Yes, my menu follows the seasons. I choose produce for taste, origin and season."),
-      ("Do you have vegetarian or vegan dishes?", "Yes. I prepare both vegetarian and non-vegetarian dishes, and vegan is possible. Let me know your wishes in your request."),
-      ("Do you take allergies into account?", "Yes. Let me know about allergies at least five working days before the event, together with the final number of guests, and I will take them into account."),
-      ("Can you serve fish instead of meat?", "Yes, fish is possible instead of meat, at an extra cost."),
-      ("Can you provide drinks?", "Yes. I can provide homemade lemonade, mocktails and still or sparkling water."),
+      ("What makes this lunch different?", "Many companies know the sandwiches that are always the same. I put Mediterranean focaccia on the table, served on boards, with sides, iced tea and dessert if you like."),
+      ("Does the menu change?", "Yes, the toppings follow the seasons. I choose produce for taste, origin and season."),
+      ("Are there vegetarian or vegan options?", "The focaccia with Comté contains no meat or fish. Is someone vegan, or are there other wishes? Mention it in your request and we will look at what is possible together."),
+      ("Do you take allergies into account?", "Yes. Let me know about allergies at least five working days before the event, together with the final number of guests. Every focaccia has a card listing the allergens. Focaccia contains gluten, and cross-contact can never be fully ruled out."),
+      ("Can you provide drinks?", "Yes: water, homemade iced tea, coffee and tea."),
      ]),
      ("Practical", [
-      ("What do you bring?", "Ceramic tableware and real cutlery. Tables and chairs can be included in the quote, and serving staff is available on request."),
-      ("What do you need on site?", [[
-       ("Food truck:", "a 3 by 3 metre pitch and two standard power sockets on a separate circuit."),
-       ("Buffet:", "tables and one standard power socket."),
-       ("Seated catering or walking dinner:", "I recommend a fully equipped kitchen. If there is none, I am happy to think along.")]]),
-      ("Where do you work?", "I cook from Leuven and come to your venue, anywhere in Belgium. Travel is charged per kilometre, there and back."),
+      ("What do you bring?", "Plates, boards, table decoration and napkins."),
+      ("What do you need on site?", "A table for the buffet and electricity. No table? I can provide one as well."),
+      ("Do we need a kitchen at our venue?", "No. I prepare everything in advance and set up the buffet at your venue."),
+      ("Do you stay on site?", "Yes. I stay until after lunch and clear everything away."),
+      ("Where do you work?", "I work from Leuven and come to your venue, anywhere in Belgium. Travel is charged per kilometre, there and back."),
      ]),
      ("Quote and payment", [
-      ("How do I request a quote?", "Use the quote form for catering or the food truck, or contact me by email or phone. I look at your wishes and put the quote together with you."),
-      ("What is in a quote?", "The price per person for the chosen dishes, a fixed start-up fee and travel. All prices exclude VAT."),
-      ("How does payment work?", "On confirmation you pay a deposit of 20% of the total invoice, with a minimum of €500. The deposit is due no later than five working days before the event."),
+      ("How do I request a quote?", "Use the quote form, or contact me by email or phone. I look at your wishes and put together a tailored quote."),
+      ("What is in a quote?", "The price per person for what you choose, a fixed start-up fee and travel. All prices exclude VAT."),
+      ("How does payment work?", "On confirmation you pay a deposit of 20% of the total invoice, with a minimum of €500. The deposit is due no later than five working days before the event. The invoice is payable within 30 days of receipt."),
       ("Until when can I change the number of guests?", "Please confirm the final number of guests no later than five working days before the event."),
      ]),
     ], slot="Another question?", b1="Get in touch", b2="Request a quote"),
- "fr": dict(titel="Questions fréquentes sur le service traiteur | Opperdash",
-    desc="Les réponses à ce que mes clients demandent souvent : formules, allergies, ce que j’apporte, ce qu’il faut sur place, le devis et le paiement.",
+ "fr": dict(titel="Questions fréquentes sur le lunch focaccia | Opperdash",
+    desc="Les réponses à ce que mes clients demandent souvent sur le lunch focaccia : l’offre, les allergies, ce que j’apporte, ce qu’il faut sur place, le devis et le paiement.",
     crumb="Questions fréquentes", h1="Questions fréquentes",
     intro="Vous trouverez ici les réponses aux questions que mes clients posent souvent. Votre question n’y figure pas ? N’hésitez pas à me contacter.",
     groepen=[
      ("L’offre", [
-      ("Que propose Opperdash ?", ["Je cuisine des plats d’inspiration méditerranéenne. Vous choisissez parmi quatre formules :",
-       [("Food truck :", "des plats principaux, servis efficacement depuis le truck."),
-        ("Buffet :", "des mets joliment présentés dans des plats de service, où vos invités se servent eux-mêmes."),
-        ("Service à table :", "un menu de plusieurs services, servi à table."),
-        ("Walking dinner :", "plusieurs petits plats que vos invités mangent debout.")],
-       "Chaque formule peut être complétée de bouchées, de desserts et de boissons."]),
-      ("Quelle différence entre le food truck et un buffet ?", "Avec le food truck, je dresse chaque assiette sur place et je sers depuis le truck. Avec un buffet, je présente les mets dans de beaux plats de service et vos invités se servent eux-mêmes."),
-      ("Pouvez-vous cuisiner dans la cuisine de notre lieu ?", "Oui. Pour le service à table et le walking dinner, je cuisine sur place. Je recommande une cuisine entièrement équipée, avec four, feux de cuisson, assez d’espace frigorifique et de plan de travail. Pas de cuisine sur votre lieu ? Je réfléchis volontiers avec vous à ce qui est possible."),
-      ("Pour qui cuisinez-vous ?", "Pour les entreprises, les événements d’équipe, les fêtes du personnel et les fêtes privées."),
+      ("Que propose Opperdash ?", ["Je sers de la focaccia méditerranéenne en buffet, pour les entreprises qui mangent en grand groupe. Vous pouvez compléter le buffet avec :",
+       [("Accompagnements :", "trois salades au choix, selon la saison."),
+        ("Boissons :", "de l’eau, du thé glacé maison, du café et du thé."),
+        ("Dessert :", "un brownie ou une crème de pommes au yaourt.")]]),
+      ("Quelles focaccias proposez-vous ?", "De la focaccia fraîche au jambon de Parme, au comté et au saumon fumé. Chaque focaccia reçoit une tartinade, une protéine et deux légumes."),
+      ("Est-ce un buffet froid ou chaud ?", "Toujours un buffet froid. La focaccia est servie à température ambiante et en morceaux."),
+      ("À qui s’adresse le lunch focaccia ?", "Aux entreprises qui mangent en groupe, par exemple lors d’une journée de formation, d’une journée d’équipe ou d’un événement."),
      ]),
      ("La cuisine", [
-      ("Qu’est-ce qui rend vos plats différents ?", "Lors de nombreux événements, on choisit entre burgers, frites et pizza, ou une salade légère. Je cuisine ce qui manque entre les deux : des plats d’inspiration méditerranéenne avec des produits de saison."),
-      ("Le menu change-t-il ?", "Oui, mon menu suit les saisons. Je choisis mes produits pour leur goût, leur origine et leur saison."),
-      ("Proposez-vous des plats végétariens ou végans ?", "Oui. Je prépare des plats végétariens comme non végétariens, et le végan est possible. Indiquez vos souhaits dans votre demande."),
-      ("Tenez-vous compte des allergies ?", "Oui. Communiquez-moi les allergies au plus tard cinq jours ouvrables avant l’événement, avec le nombre définitif d’invités, et j’en tiens compte en cuisine."),
-      ("Est-ce possible avec du poisson plutôt que de la viande ?", "Oui, le poisson est possible à la place de la viande, avec un supplément."),
-      ("Pouvez-vous fournir des boissons ?", "Oui. Je peux prévoir de la limonade maison, des mocktails et de l’eau plate ou pétillante."),
+      ("Qu’est-ce qui rend ce lunch différent ?", "Beaucoup d’entreprises connaissent les sandwichs toujours identiques. Chez moi, c’est de la focaccia méditerranéenne qui arrive sur la table, servie sur des planches, avec accompagnements, thé glacé et dessert si vous le souhaitez."),
+      ("Le menu change-t-il ?", "Oui, la garniture suit les saisons. Je choisis mes produits pour leur goût, leur origine et leur saison."),
+      ("Y a-t-il des options végétariennes ou véganes ?", "La focaccia au comté est sans viande ni poisson. Quelqu’un mange végan ou vous avez d’autres souhaits ? Indiquez-le dans votre demande et nous verrons ensemble ce qui est possible."),
+      ("Tenez-vous compte des allergies ?", "Oui. Communiquez-moi les allergies au plus tard cinq jours ouvrables avant l’événement, avec le nombre définitif d’invités. Une carte indique les allergènes de chaque focaccia. La focaccia contient du gluten, et une contamination croisée ne peut jamais être totalement exclue."),
+      ("Pouvez-vous fournir des boissons ?", "Oui : de l’eau, du thé glacé maison, du café et du thé."),
      ]),
      ("Infos pratiques", [
-      ("Qu’apportez-vous ?", "La vaisselle en céramique et de vrais couverts. Tables et chaises peuvent être incluses dans le devis, et du personnel de salle est possible sur demande."),
-      ("De quoi avez-vous besoin sur place ?", [[
-       ("Food truck :", "un emplacement de 3 mètres sur 3 et deux prises électriques standard sur un circuit séparé."),
-       ("Buffet :", "des tables et une prise électrique standard."),
-       ("Service à table ou walking dinner :", "je recommande une cuisine entièrement équipée. S’il n’y en a pas, je réfléchis volontiers avec vous.")]]),
-      ("Où travaillez-vous ?", "Je cuisine depuis Louvain et viens jusqu’à vous, partout en Belgique. Le déplacement est facturé au kilomètre, aller et retour."),
+      ("Qu’apportez-vous ?", "Les assiettes, les planches, la décoration de table et les serviettes."),
+      ("De quoi avez-vous besoin sur place ?", "D’une table pour le buffet et de l’électricité. Vous n’avez pas de table ? Je peux aussi en prévoir une."),
+      ("Faut-il une cuisine sur place ?", "Non. Je prépare tout à l’avance et j’installe le buffet chez vous."),
+      ("Restez-vous sur place ?", "Oui. Je reste jusqu’à la fin du lunch et je range tout."),
+      ("Où travaillez-vous ?", "Je travaille depuis Louvain et viens jusqu’à vous, partout en Belgique. Le déplacement est facturé au kilomètre, aller et retour."),
      ]),
      ("Devis et paiement", [
-      ("Comment demander un devis ?", "Via le formulaire de devis pour le traiteur ou le food truck, par e-mail ou par téléphone. J’étudie vos souhaits et j’établis le devis avec vous."),
-      ("Que contient un devis ?", "Le prix par personne pour les plats choisis, des frais de démarrage fixes et le déplacement. Tous les prix s’entendent hors TVA."),
-      ("Comment se passe le paiement ?", "À la confirmation, vous payez un acompte de 20 % de la facture totale, avec un minimum de 500 €. L’acompte est à régler au plus tard cinq jours ouvrables avant l’événement."),
+      ("Comment demander un devis ?", "Via le formulaire de devis, par e-mail ou par téléphone. J’étudie vos souhaits et j’établis un devis sur mesure."),
+      ("Que contient un devis ?", "Le prix par personne pour ce que vous choisissez, des frais de démarrage fixes et le déplacement. Tous les prix s’entendent hors TVA."),
+      ("Comment se passe le paiement ?", "À la confirmation, vous payez un acompte de 20 % de la facture totale, avec un minimum de 500 €. L’acompte est à régler au plus tard cinq jours ouvrables avant l’événement. La facture est payable dans les 30 jours suivant sa réception."),
       ("Jusqu’à quand puis-je modifier le nombre d’invités ?", "Communiquez le nombre définitif d’invités au plus tard cinq jours ouvrables avant l’événement."),
      ]),
     ], slot="Une autre question ?", b1="Contactez-moi", b2="Demander un devis"),
